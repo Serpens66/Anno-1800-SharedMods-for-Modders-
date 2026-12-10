@@ -35,7 +35,8 @@ Copy [local.example.json](local.example.json) to ignored `local.json` in this fo
 | vanillaPath | Your extracted root containing the five files above |
 | modsPath | Optional installed-mod folder; may remain blank |
 | workPath / outputPath | Separate generated-mod and audit/output directories; defaults work and out |
-| tools.xmltest | Optional actual Anno 1800 xmltest.exe |
+| tools.annomod | Optional annomod executable for Anno 1800 patch testing and mod checks |
+| tools.xmltest | Optional actual Anno 1800 xmltest.exe for historical validation scripts |
 | tools.lua / tools.python | Optional interpreter paths |
 | workspacePath | Optional root for research scans and historical workspace-relative identities |
 | researchPath | Optional directory containing explicitly obtained upstream research checkouts |
@@ -53,6 +54,8 @@ From this folder, run the read-only Windows setup check:
 
 Use an approved local PowerShell execution route; no machine-wide execution-policy change is required. Exit 0 means required presence/type/path checks passed; exit 1 means errors. WARN identifies unavailable optional checks. The check does not launch tools, create files, establish freshness or prove game compatibility.
 
-## Optional offline evaluator
+## Optional offline evaluators
 
-[Anno Modding Tools](https://github.com/anno-mods/vscode-anno/tree/19cda8edc73d65a622c9c5c588953a0170c337c6) includes an evaluator. Select its actual `external/xmltest.exe` for Anno 1800, not Anno 117's `xmltest2.exe`. Version 2.3.1 was the historical reviewed installation; verify the version/provenance of your own executable. VS Code is optional. Missing xmltest leaves actual loader checks unavailable; it does not block reading the documentation.
+Use [Annomod](modding-tools/annomod.md) for new command-line patch checks and diffs. The CLI works independently of VS Code. Configure the executable as `tools.annomod` and check its version before relying on its output.
+
+[Anno Modding Tools](https://github.com/anno-mods/vscode-anno/tree/19cda8edc73d65a622c9c5c588953a0170c337c6) includes an evaluator. Select its actual `external/xmltest.exe` for Anno 1800, not Anno 117's `xmltest2.exe`. Version 2.3.1 was the historical reviewed installation; verify the version/provenance of your own executable. VS Code is optional. The existing validation scripts that invoke `xmltest.exe` still require that executable.

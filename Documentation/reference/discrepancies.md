@@ -138,3 +138,7 @@ Q009 follow-up, 2026-10-25: Campaign 1.022 includes the bounded current-source c
 
 - In the Persian localization test, both the patch structure and file size changed. The screenshot supports a visible text patch with a separate glyph issue. A general language-file size limit remains unestablished. [Packages and screenshot](../community-research/code-and-xml.md#lua-ui-and-diagnostics).
 - The historical status-chain screenshot shows simultaneous status icons. It supplies no hit count or independent confirmation on GU18.4. Reported ship HP thresholds likewise varied with the test. [Combat reports](../community-research/code-and-xml.md#asset-schema-gameplay-and-save-state).
+
+## Annomod 3.3.0 offline output and coverage (2026-12-09)
+
+An Anno 1800 infotip patch writes decoded XML even to an output named `.bin`. With `--no-guidranges`, `check --json` can report `summary.complete: false` while `summary.checked` confirms patch execution. See the [CLI workflow and probe scope](../modding-tools/annomod.md#verification-scope).

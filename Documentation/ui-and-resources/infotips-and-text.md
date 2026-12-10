@@ -144,6 +144,20 @@ A bare property expression is not a normally invertible Boolean. In Serp's tests
 
 `TextGUID` can pass tooltip variables to a localized text; replacing it with `Text` containing `[AssetData(GUID) Text]` may lose variables such as `{ItemGuid}`. `#index0#` is a loop context; its source and parent container must exist. A literal item GUID, reference asset GUID, runtime object ID and iterator index are different inputs.
 
+### Appending text and FileDB serialization
+
+In the inspected 1800 loader, `Type="add"` appends a second character-data node to an existing text leaf. The FileDB writer reads only the first such node when it writes the infotip field. A serialized XML preview can show both pieces together even though the game-side binary writer only uses the original text. A round trip through FileDBReader after saving that XML tests the reparsed string and bypasses this node boundary.
+
+Use a leaf replacement whose payload is one complete text node. For the two matching build-menu title branches in layout `25000020`, the following replacement uses the existing name expression and adds the referenced GUID.
+
+```xml
+<ModOp Type="replace" Path="//InfoTipData[Guid='25000020']//InfoElement/Text/Text[.='[AssetData([RefGuid]) Text]']">
+  <Text>[AssetData([RefGuid]) Text] [RefGuid]</Text>
+</ModOp>
+```
+
+2026-12-09 evidence: Anno 1800 `annomod` 3.3.0 applied the installed RefGuid `add` patch to the matching vanilla infotip archive. XPath probes matched both build-menu title branches with `count(text())=2` after `add`, and with `count(text())=1` containing the full string after the explicit replacement. The startup log confirmed the mod was selected but gave no operation-level confirmation. The first-node behavior is from the published loader source. The replacement was checked offline and awaits an in-game rendering test. [Add implementation](https://github.com/jakobharder/anno-mod-loader/blob/8326b7c5a7648787c52f1252cd6e8ae60e593d1c/libs/xml-operations/src/xml_operations.cc#L667-L670) | [FileDB writer](https://github.com/jakobharder/anno-mod-loader/blob/8326b7c5a7648787c52f1252cd6e8ae60e593d1c/libs/xml-operations/src/xml_filedb_reader.cc#L366-L373)
+
 ## Text formatting and reuse
 
 XML must escape markup intended for the text renderer:

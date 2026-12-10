@@ -111,11 +111,13 @@ try {
     }
     if (-not $paths.modsPath) { Report 'INFO' 'modsPath is blank; installation is not configured or authorized.' }
     elseif (-not (Test-Path -LiteralPath $paths.modsPath -PathType Container)) { Report 'WARN' 'modsPath does not exist; this does not block local creation.' }
-    $xmltestReady = $false
+    $evaluatorReady = $false
     if ($null -eq $config.tools -or $config.tools -isnot [PSCustomObject]) {
         Report 'ERROR' 'tools must be an object with xmltest, lua and python strings.'
     } else {
-        foreach ($key in @('xmltest','lua','python')) {
+        $toolKeys = @('xmltest','lua','python')
+        if ($null -ne $config.tools.PSObject.Properties['annomod']) { $toolKeys += 'annomod' }
+        foreach ($key in $toolKeys) {
             if (-not (Has-String $config.tools $key)) { Report 'ERROR' "tools.$key must be a JSON string."; continue }
             $tool = Resolve-LocalPath $config.tools.$key $base
             if (-not $tool) { Report 'WARN' "$key is not configured; related checks are unavailable. No tool was installed." }
@@ -123,13 +125,13 @@ try {
             elseif (-not (Test-Path -LiteralPath $tool -PathType Leaf)) { Report 'WARN' "$key executable is missing; related checks are unavailable." }
             else {
                 Report 'OK' "$key executable is present; inspect version/provenance before execution."
-                if ($key -eq 'xmltest') { $xmltestReady = $true }
+                if ($key -in @('xmltest','annomod')) { $evaluatorReady = $true }
             }
         }
     }
     if ($script:Issues -gt 0) { Report 'INFO' 'Resolve setup errors before game-dependent work.'; exit 1 }
     Report 'OK' 'Required file-presence checks passed. Audit content/freshness before choosing a patch.'
-    if (-not $xmltestReady) { Report 'WARN' 'Offline loader validation is unavailable; do not report it as passed.' }
+    if (-not $evaluatorReady) { Report 'WARN' 'Offline loader validation is unavailable; do not report it as passed.' }
     Report 'INFO' 'No files written, tools launched, or game/multiplayer tests run.'
     exit 0
 } catch { Report 'ERROR' ('Could not inspect configuration or paths: ' + $_.Exception.Message); exit 1 }

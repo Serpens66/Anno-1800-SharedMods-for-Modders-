@@ -6,6 +6,7 @@
   "workPath": "work",
   "outputPath": "out",
   "tools": {
+    "annomod": "",
     "xmltest": "",
     "lua": "",
     "python": ""

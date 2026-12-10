@@ -2,6 +2,10 @@
 
 This section describes external tools and practical workflows for Anno 1800. It is separate from the knowledge base's own [research and validation scripts](../tools/README.md). Start with the [setup](../setup.md); native feature audits and the project's allocation rules still apply before creating game-dependent changes.
 
+## Annomod CLI
+
+Use [Annomod](annomod.md) to run Anno 1800 ModOps offline, compare patched output, check whole mods, extract game data, or build local packages.
+
 ## Anno Toolbox
 
 For a code-backed answer about custom buttons, new widgets, existing UI edits and end-user requirements, read [UI editor capabilities](ui-editor.md).

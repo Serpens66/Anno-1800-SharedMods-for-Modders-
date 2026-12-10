@@ -1,5 +1,7 @@
 # Offline validation and its limits
 
+For new offline checks, see the [Annomod CLI workflow and 2026-12-09 probes](../modding-tools/annomod.md). The GU17.1 results below retain their original executable and scope.
+
 Checks performed on 2026-10-03. No game or multiplayer session was started.
 
 ## Actual Anno 1800 XML evaluator
