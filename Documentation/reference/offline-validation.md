@@ -39,6 +39,12 @@ The final two arguments are positional. `-p` means **prepatch mod directory**, n
 
 Inspect both the log and output. A successful process exit alone does not imply every ModOp matched or was applied; the scalar-condition case reports an error while the command itself returns zero.
 
+## Shared Pools 10.16 Cinema target
+
+The installed GU17.1 XML evaluator applied the Cinema and Monastery groups from both the official Shared Pools and Definitions 10.16 ZIP and the local Community Patch 1.0263 candidate. The fixtures contained exact records from the current Vanilla extraction. The schema declares `ItemEffect/EffectTargets` and `ItemEffectTargetPool/EffectTargetGUIDs` as vectors of asset references. The ten Vanilla town hall items with a direct Cinema target `6018` were redirected to pool `1500303173`, which contains `6018`. All four Vanilla direct Monastery targets `114520` were redirected to pool `1500303171`, which contains `114520`. The output retained all other entries in those 14 effect-target lists. Both pool groups inserted at the Vanilla anchor `119`.
+
+The official v10.16 ZIP SHA-256 is `fca09d2a3de72810f35aa0547e60cb0b42de8a0e8a67809e44c4f03d7bad9cc9`. This was a targeted archive and offline evaluator check on 2026-12-11. Game, save and multiplayer behavior remain outside its scope. [Upstream fix and validation](https://github.com/anno-mods/shared-resources/pull/85) · [Official release](https://github.com/anno-mods/shared-resources/releases/tag/v10.16)
+
 ## Other validation layers
 
 The complete upstream XML fixture corpus was also read and 54 unchanged, well-formed cases passed in the same standalone evaluator. Seven cases have explicit non-execution reasons: six malformed original XML inputs and one supplied active-ModID context unavailable in the inspected CLI call. See [corpus results](validation/upstream-corpus/results.json) and [loader history and tests](loader-history-and-tests.md). This is not a rebuilt upstream Catch2 suite.

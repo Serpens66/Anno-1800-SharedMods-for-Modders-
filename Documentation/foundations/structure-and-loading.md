@@ -77,6 +77,12 @@ Shared nested copies with the same `ModID` are deduplicated by version. The high
 
 Source: [loading order](https://jakobharder.github.io/anno-mod-loader/loading-order/), [nested/shared mods](https://jakobharder.github.io/anno-mod-loader/file-structure/).
 
+## Release archives and linked submods
+
+A Windows development tree can use directory junctions to keep one source for both a standalone mod and its bundled copy. A release must contain ordinary files under each intended submod path. Compare the finished archive's file paths and bytes with the resolved source tree before upload. For submods promised in a public description, also check their ModIDs against an explicit list so that a directory missing from the source tree is detected. Give an unreadable target or a junction cycle an actionable build error.
+
+The Community Patch downloads demonstrate this distinction. Releases 1.025 and 1.0261 each contain 36 mod manifests. Release 1.0262 contains 18 and omits exactly the 16 local junction subtrees, including two nested manifests. The Windows Python 3.12.8 copy-and-ZIP test reached all 36 manifests. This identifies the omission pattern and a working local pack path. The historical step that generated the incomplete archive is unverified. These are archive and filesystem observations. [Download 1.0261](https://g-4169.modapi.io/v1/games/4169/mods/5121313/files/7945356/download) · [Download 1.0262](https://g-4169.modapi.io/v1/games/4169/mods/5121313/files/8220476/download)
+
 ## Installation, activation and diagnostics
 
 The current 1800 reference lists the user's `Anno 1800/mods` folder and the installation's `mods` folder. This workspace is a development collection, not automatically the folder the running game reads. Inspect the user's chosen installation and deployment configuration before copying a finished mod.
