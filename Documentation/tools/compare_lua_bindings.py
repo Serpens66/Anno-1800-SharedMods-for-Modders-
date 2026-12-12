@@ -15,6 +15,7 @@ from capstone import Cs, CS_ARCH_X86, CS_MODE_64
 import pefile
 
 from extract_lua_bindings import EXPECTED_HASH
+from inspect_script_bindings import inspect_script_bindings
 from workspace_paths import configured_path, output_path
 
 
@@ -271,12 +272,71 @@ def describe_lua_checks(checks):
     return " | ".join(sorted(descriptions))
 
 
-def write_runtime_table(live, compared, prototypes, old_classes, old_names):
+def embedded_script_parameters(native):
+    source = native.pe.get_data(0x5090930, 0x475)
+    definitions = {}
+    types = {"entryPoint": "function", "label": "optional table key",
+             "absTime": "number", "relTime": "number"}
+    for match in re.finditer(rb"function (system\.\w+)\(([^)]*)\)", source):
+        names = match[2].decode("ascii").split(", ") if match[2] else []
+        definitions[match[1].decode("ascii")] = (
+            "(" + ", ".join(f"{name}: {types[name]}" for name in names) + ")",
+            hex(0x5090930 + match.start()),
+        )
+    return definitions
+
+
+def vanilla_call_examples():
+    root = configured_path("vanillaPath") / "data/script"
+    sources = {
+        "benchmark/benchmark.lua": {
+            "render.benchmarkStarted": [("render.benchmarkStarted()", "()")],
+            "render.benchmarkStopped": [("render.benchmarkStopped()", "()")],
+        },
+        "benchmark/bench.lua": {
+            "game.setBenchTag": [
+                ('game.setBenchTag("end seq ", tostring(sequenceInfo.cameraSequenceID))', "(string, string)"),
+                ('game.setBenchTag("start seq ", playlist[nextSequence])', "(string, integer)"),
+            ],
+        },
+        "automation/visitallmarkets.lua": {
+            "session.getObjectGroupByProperty": [("session.getObjectGroupByProperty(735)", "(propertyID: integer)")],
+            "session.selectNextObjectInWorld": [("session.selectNextObjectInWorld(true)", "(boolean)")],
+        },
+    }
+    examples = {}
+    for relative, members in sources.items():
+        path = root / relative
+        if not path.is_file():
+            continue
+        lines = path.read_text(encoding="utf-8-sig").splitlines()
+        for name, calls in members.items():
+            for call, signature in calls:
+                for number, line in enumerate(lines, 1):
+                    if line.lstrip().startswith(call):
+                        signatures, positions = examples.setdefault(name, ([], []))
+                        signatures.append(signature)
+                        positions.append(f"data/script/{relative}:{number}")
+    return examples
+
+
+def write_runtime_table(live, compared, prototypes, old_classes, old_names, native):
     by_path = defaultdict(list)
     for entry in compared:
         for path in entry["live_same_metatable_and_name"]:
             by_path[path].append(entry)
 
+    path_counts = defaultdict(int)
+    for item in live:
+        if item["kind"] == "function" and not item["path"].startswith("registry."):
+            path_counts[item["path"].split(".")[-1]] += 1
+    names = {path.split(".")[-1] for path in (item["path"] for item in live)
+             if not path.startswith("registry.") and path.split(".")[-1] not in old_names
+             and re.fullmatch(r"[A-Za-z]\w*", path.split(".")[-1])
+             and path_counts[path.split(".")[-1]] == 1}
+    external_metadata, marshalers = inspect_script_bindings(native, names)
+    scripted = embedded_script_parameters(native)
+    vanilla_examples = vanilla_call_examples()
     table = []
     for item in live:
         if item["kind"] != "function":
@@ -298,10 +358,35 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names):
         checks = [row["lua_wrapper_parameter_evidence"] for row in by_path[path]
                   if row["lua_wrapper_parameter_evidence"]]
         metadata = prototypes.get((metadata_scope(scope), name), [])
+        lua_parameters = describe_lua_checks(checks)
+        parameter_rvas = {row["lua_wrapper_rva"] for row in by_path[path]}
+        source_positions = []
+        native_candidates = []
         if checks:
             evidence = "lua-wrapper-and-native-metadata" if metadata else "lua-wrapper"
         else:
             evidence = "native-metadata-only" if metadata else "unknown"
+        if scope is None and name in names:
+            native_candidates = list(external_metadata.get(name, {}).values())
+            scripts = list(marshalers.get(name, {}).values())
+            if native_candidates:
+                # The generated Python interface can expose a different shape.
+                # Keep same-name counterpart evidence apart from the Lua column.
+                evidence = "parallel-engine-binding"
+            if len(scripts) == 1:
+                script = scripts[0]
+                lua_parameters = "(" + ", ".join(script["parameters"]) + ")"
+                parameter_rvas.add(script["handler_reference_rva"])
+                evidence = "lua-stack-conversion"
+            if path in scripted:
+                lua_parameters, source_rva = scripted[path]
+                parameter_rvas.add(source_rva)
+                evidence = "embedded-lua-source"
+            example_path = path.removeprefix("_G.").replace(".<metatable>", "")
+            if not lua_parameters and example_path in vanilla_examples:
+                signatures, source_positions = vanilla_examples[example_path]
+                lua_parameters = " | ".join(signatures)
+                evidence = "vanilla-lua-call"
 
         parts = path.split(".")
         if name.startswith("__") or "__type" in parts or name in {"class_cast", "class_check"}:
@@ -318,13 +403,16 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names):
             "runtime_kind": kind,
             "area": area,
             "old_catalogue": old_status,
-            "lua_parameters": describe_lua_checks(checks),
+            "lua_parameters": lua_parameters,
             "native_signatures": " | ".join(sorted({
-                row["cpp_pointer_type"] or row["prototype"] for row in metadata
+                row["cpp_pointer_type"] or row["prototype"] for row in [*metadata, *native_candidates]
             })),
             "parameter_evidence": evidence,
-            "lua_wrapper_rvas": " | ".join(sorted({row["lua_wrapper_rva"] for row in by_path[path]})),
-            "native_signature_rvas": " | ".join(sorted({row["prototype_reference_rva"] for row in metadata})),
+            "lua_wrapper_rvas": " | ".join(sorted(parameter_rvas)),
+            "native_signature_rvas": " | ".join(sorted({
+                row["prototype_reference_rva"] for row in [*metadata, *native_candidates]
+            })),
+            "vanilla_lua_sources": " | ".join(source_positions),
         })
 
     def sort_key(row):
@@ -344,7 +432,10 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names):
         "runtime_game_paths_absent_from_old_catalogue": len(new_game_functions),
         "runtime_game_paths_with_lua_parameter_evidence": sum(bool(r["lua_parameters"]) for r in new_game_functions),
         "runtime_game_paths_with_only_native_parameter_evidence": sum(
-            r["parameter_evidence"] == "native-metadata-only" for r in new_game_functions
+            r["parameter_evidence"] in {"native-metadata-only", "parallel-engine-binding"} for r in new_game_functions
+        ),
+        "runtime_game_paths_without_parameter_evidence": sum(
+            r["parameter_evidence"] == "unknown" for r in new_game_functions
         ),
     }
 
@@ -366,6 +457,7 @@ def main():
         native = NativeEvidence(pe)
         prototypes = native.textsource_prototypes()
         compared = list(compare(static["entries"], prototypes, old_classes, old_names, live, native))
+        runtime_summary = write_runtime_table(live, compared, prototypes, old_classes, old_names, native) if live else {}
     missing = [row for row in compared if row["name"] not in old_names]
     missing.sort(key=lambda row: (
         row["old_catalogue"] != "exact name absent",
@@ -392,8 +484,7 @@ def main():
         "missing_with_live_same_metatable_and_name": sum(bool(r["live_same_metatable_and_name"]) for r in missing),
         "runtime_without_scoped_static_match_or_old_name": len(unmatched),
     }
-    if live:
-        summary.update(write_runtime_table(live, compared, prototypes, old_classes, old_names))
+    summary.update(runtime_summary)
     path = output_path("lua/lua-bindings-missing-from-old.json")
     document = {**summary, "entries": missing, "runtime_without_scoped_static_match": unmatched}
     path.write_text(json.dumps(document, indent=2) + "\n", encoding="utf-8", newline="\r\n")

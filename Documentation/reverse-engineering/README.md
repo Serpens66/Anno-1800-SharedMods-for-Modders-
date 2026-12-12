@@ -1,4 +1,4 @@
-# Reverse engineering Anno 1800
+﻿# Reverse engineering Anno 1800
 
 Use this chapter to investigate a gameplay, UI or rendering defect that needs a native patch or hook because the available XML, Lua or resource interfaces cannot reach the relevant behavior. The [tool inventory](tools.md) covers local tooling. [Public projects](public-projects.md) point to reviewed Anno 1800 examples, including a historical runtime patch and a loader hook.
 
@@ -6,7 +6,11 @@ The [native call logging example](native-call-logging.md) shows the debugger set
 
 The [Lua binding catalogue](lua-binding-catalogue.md) extracts known registration patterns from the executable and provides a companion Lua inventory script. The [ConditionEvaluateTextSource audit](condition-evaluate-textsource.md) follows a Vanilla condition into the native parser and comparison branches.
 
+The [native Lua multiplayer audit](lua-multiplayer-audit.md) follows Lua wrappers into direct mutations and typed message producers and receivers. It includes examples without a `Net` suffix and records participant and session scope.
+
 [The integrated modloader startup audit](modloader-startup.md) traces the account feature switches, mod.io initialization and the shared load pass on PC build 18.4.
+
+[Season and EcoSystem in Sandbox](season-and-ecosystem-sandbox.md) traces the scenario checks, manager initialization and Lua enable or pause bindings on the inspected PC build.
 
 ## Trace the defect to its owner
 
@@ -28,6 +32,76 @@ A function name, decompiler type, signature hit or published offset is a researc
 Confirm the Windows x64 ABI at the target, including implicit object arguments, return representation and register or stack behavior. For a detour and its original-call trampoline, verify that both use the same signature and calling convention as the target. Account for re-entry and callbacks before enabling the detour. Keep an unmodified path for calls outside the defect case and verify its original side effects and call count. [Windows x64 calling convention](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention?view=msvc-170) Â· [Microsoft Detours transaction and signature documentation](https://github.com/microsoft/Detours/wiki/Using-Detours/9d7f9116d70729a26b759dc8e188f22a3d05909d)
 
 Resolve a target only inside the expected module. Check the build identity and original bytes before applying a change. If a signature is used, require a unique match and verify the surrounding instructions and expected target independently. A matching byte pattern can survive an update that changes the behavior. Skip the patch and log the cause on an unreviewed build, a mismatch or ambiguous ownership. Validate all targets before changing a multi-part feature, and restore any partial change on failure. Use the hook library's supported transaction and thread handling. Stage the first test with a runtime-only change and a way to disable it on the next launch.
+
+## Shared native hooks
+
+A shared hook host can own each audited native target and expose named, typed events to multiple bugfix modules. Keep
+the host API version separate from the per-build target table. Modules declare a unique ID, a supported host API range
+and their required hook capabilities. A verified capability means the host recognized the executable, checked the target
+and successfully installed the hook. An unavailable capability disables dependent modules. Each hook contract documents
+its call phase, thread, re-entry behavior, data lifetime and permitted changes.
+
+**Comparison source.** The Stronghold Crusader Definitive Edition Script Extender uses BepInEx to start a C# host. In
+the local source snapshot inspected on 2026-12-12, its NativeHooks/DetourManager.cs installs and publishes native patch
+ranges. Detours/BulkBuildingDetours.cs raises the same OnBuildStructure event before and after the original call. The
+pre-event supplies mutable parameters used by the original. The post-event in this example is built from the incoming
+values. EventAPI/R3EventHook.cs gives multiple subscribers one observable and documents callback-scoped event data.
+LUA/EventSystem/LUAHookManager.cs exposes named hooks and LUAR3Hook.cs catches Lua callback exceptions. The sample
+plugin declares a hard BepInEx dependency. These are source findings from that snapshot. SHA-256 for
+NativeHooks/DetourManager.cs is
+`70803a3593be22aefa588ed966c1ad9e66019a620c8e08aa33e9b0ff59c8a38d`. Anno's audited executable has no CLR header,
+and the reviewed integrated loader exposes no native plugin entry point in a mod folder. [Stronghold project](https://gitlab.com/rawra-stronghold-crusader/shcde-script-extender) · [Anno loader evidence](native-call-logging.md)
+
+**Bootstrap candidate for Anno 18.4.** A read-only PE inspection with pefile 2023.2.7 found three ordinary imports
+from version.dll in the executable identified in the [startup audit](modloader-startup.md). They are
+GetFileVersionInfoSizeA, VerQueryValueA and GetFileVersionInfoA. The inspected executable directory contained no local
+version.dll, and the machine's KnownDLLs registry list did not contain that name. Ultimate ASI Loader documents a
+Win64 version.dll variant and initialization after DLL loading. The import and directory checks establish a candidate
+for an explicitly installed native host. Actual module selection, export forwarding, initialization time and normal
+Anno startup still need a game test. The installed python35.dll is separately imported for 141 symbols, some of
+which are data symbols. The old Python wrapper is historical evidence. [ASI Loader documentation](https://github.com/ThirteenAG/Ultimate-ASI-Loader#ultimate-asi-loader) · [Windows DLL search order](https://learn.microsoft.com/en-us/windows/win32/dlls/dynamic-link-library-search-order) · [External loader history](../reference/loader-history-and-tests.md)
+
+**Proposed composition rules.** Begin with observation events and stable subscriber ordering by module ID and handler
+ID. Catch callback errors at the handler boundary and log the owner's ID. Call the original exactly once for each
+observed invocation. For future mutation hooks, define allowed edits per field. Allow independent edits to compose and
+reject competing claims to an exclusive field or operation unless the hook defines a specific combination rule. Commit
+only validated edits returned by a successful handler. Reserve return replacement and original-call suppression for
+hooks whose contracts explicitly support those operations. Validate each feature's targets before installing its
+hooks. Log unavailable targets and conflicts, including overlapping native patch ranges. Use owned copies if event data
+crosses thread boundaries. A Lua bridge can follow once a specific game Lua state, its lifetime and its owning thread
+are verified.
+
+**First integration test.** Check host initialization with a log-only module and verify the normal loader pass and
+game startup on the audited build. Then use the [attack warning dispatch trace](native-call-logging.md#log-the-attack-notification-dispatch)
+as a reference for an observation-only hook. Two independent subscribers should see the same dispatch attempts
+while one native interception leaves Vanilla behavior intact. Test one subscriber failing, either subscriber disabled,
+a build mismatch and restoration by starting without the host. Distinguish dispatch attempts from visible warnings
+and queue insertions. Choosing the actual bugfix still needs the in-game failing and control traces described in the
+[attack side-notification audit](attack-notification-audit.md). The first live
+compatibility test used the mod-loader entry instead of an attack.
+
+### Live prototype test on 18.4
+
+The 2026-12-12 Windows test used the audited executable and Ultimate ASI Loader v10.1.2 x64. The official
+NoPDB x64 archive matched SHA-256 `b0ba9ddb919ea41f206c3acfbb016264bfecbb4a1683a8c3529ce02eec330c9f`.
+The loader used the version.dll proxy name and reported loading AnnoHookHost.asi. The prototype used
+MinHook v1.3.4 at commit `c3fcafdc10146beb5919319d0683e44e3c30d537`. The host verified the executable
+and loaded instruction bytes before installing the two detours. The direct game start used a separate inactive
+Win32 desktop and an already-running Ubisoft Connect session. The run did not load a save.
+
+The live compatibility check used the integrated mod loader's patch-pass entry at RVA `0xA5160`.
+Two independently loaded observer DLLs each logged event 1 for the same final Anno process, PID 61624.
+The game's own log still reported `Startup Complete (A)`, and the integrated loader reported `Loading complete`,
+as in a control launch. The observed startup flow and completion are unchanged by this test. The attack notification
+detour also installed. A live attack, visible warning, queue behavior, reload and multiplayer remain unverified.
+The added proxy files, host and temporary observer modules were removed from the game directory after the run.
+
+The project now lives under `NativeModBase` in SharedMods. The current host bundles
+callback registrations per module and rejects competing module IDs or duplicate hook subscriptions. In an isolated
+Windows test, two DLLs received the same synthetic callback. A third DLL that claimed an existing module ID was
+rejected. A fourth attempted a duplicate registration, and the host removed its earlier subscription before
+unloading the DLL. This checks module registration and delivery. The earlier in-game result applies to the
+prototype build under its then-current name.
 
 ## Verify and record the result
 

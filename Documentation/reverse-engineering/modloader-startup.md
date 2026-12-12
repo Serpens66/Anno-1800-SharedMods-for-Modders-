@@ -24,6 +24,26 @@ The logs do not identify the manager state at the first UI marker, the two featu
 
 For a future failing and control startup, log the switch writes at `0x3B52C7`, `0x3B52D2`, `0x3B6269`, `0x3B627E`, and `0x3B62A8`; the initialization enqueue at `0x3C12DA`; the callback state writes at `0x3C06E3` and `0x451FCD`; the common patch entry and actual loader call; and the UI marker at `0x23BE9FA`. Pair them on the same timeline before selecting a fix. No live debugger trace or game modification was performed for this audit.
 
+## Deterministic isolated dispatcher test
+
+On 2026-12-12, a Windows x64 Python harness checked the executable hash, copied the entire native dispatcher at `0x3C10C0–0x3C1305` into private memory, and executed its original instructions with a synthetic manager. External calls were stubbed. The harness counted entry to `InitModio`, shared loader setup and the `ListMods` job constructor. It injected the states written by the online callbacks instead of running their code.
+
+| Synthetic input or transition | Calls to shared loader setup |
+| --- | ---: |
+| State 2 with both feature switches enabled | 0. One `InitModio` call. |
+| State 3 for two successive updates | 0 in both updates. |
+| Transition from state 3 to state 4 | 1. One `ListMods` constructor call. |
+| Next update still in state 4 | 0. |
+| Transition from state 3 to state 5 | 1. |
+| State 2 with the online switch off | 0 on the first update, which selects state 4. One call on the next update, without calling `InitModio`. |
+| General loader switch disabled or unknown, or manager readiness guard closed | 0 in each case. |
+
+All eleven assertions passed. This executes the native decisions and demonstrates that a pending state withholds shared setup, while either completion state releases that gate. It does not execute the loader worker or apply patches, start the UI, contact mod.io, or establish which state occurred in the historical failed boot.
+
+## Candidate intervention boundary
+
+The normal initialization path calls the common patch function at `0x3C1058` and sets manager byte `+0x62` at `0x3C105D` on return. The common patch function also has early returns. The byte therefore identifies an initialization attempt and cannot alone prove that the patch work ran or that its consumers finished. The UI code at `0x23BE9FA` emits telemetry and then commits the UI state transition at `0x23BEA06`. A native readiness gate would need to defer the transition or the affected game actions while the update loop continues. It would also need explicit terminal handling when mod loading is intentionally disabled or startup fails. Which earlier data consumers should be gated, as well as native bootstrap and safe integration, remain to be verified before an implementation.
+
 ## Activation filename on this build
 
 The reference describes `activation.json`. This executable's parser at `0xAAE40` constructs `activations.json` at `0xAAE83` and is reached twice from the actual loader function. Both filename variants were absent in both manual mod roots in this investigation. This filename observation is for the inspected build. [Mod activation reference](https://jakobharder.github.io/anno-mod-loader/profiles/)

@@ -1,4 +1,4 @@
-# Coverage and continuation ledger
+﻿# Coverage and continuation ledger
 
 Current entry point: [README](../README.md); [setup](../setup.md) uses each user's own paths and extracted game data. Historical research counts, paths and checks below retain their original scope and dates. See [consolidation](consolidation.md).
 
@@ -28,16 +28,27 @@ This is a working knowledge base, **not yet the fully completed documentation re
 - The [native investigation and patch workflow](../reverse-engineering/README.md) covers feature audit, target identification, ABI, build checks and rollback verification. The [local tool inventory](../reverse-engineering/tools.md) records tool presence and available version metadata.
 - [Public project findings](../reverse-engineering/public-projects.md) cover historical native patches and hooks, Python interface probing and binary-format research. Five public GitLab projects were screened, with an XML mod retained as a data-level reference. Current-build native behavior, patch execution and rendering capture remain unverified.
 
+- [Shared native hooks](../reverse-engineering/README.md#shared-native-hooks) compare the local Stronghold
+  Script Extender source and record a PE-backed bootstrap candidate and multi-subscriber test design.
+  Anno 18.4 loaded the host through Ultimate ASI Loader. Two observers recorded the same mod-loader pass in game.
+  A live attack-notification event and multiplayer behavior remain unverified.
 - The [attack-notification audit](../reverse-engineering/attack-notification-audit.md) traces the current local PC executable from the positive-hit caller through native GUID selection and the duration-based blocking path. The [logging example](../reverse-engineering/native-call-logging.md) was validated structurally against the executable and tested in CDB with a local control call. Serp subsequently confirmed the repeated warnings outside diplomatic war and reported that the tested XML changes had no effect. Game attachment, the actual queue-insertion count and the native cause remain open.
 
 - The [ConditionEvaluateTextSource audit](../reverse-engineering/condition-evaluate-textsource.md) follows the three schema fields into the runtime evaluator and identifies Boolean and unhandled-result paths that bypass numeric comparison. The historical expressions have not been traced in the game.
 - The [Lua binding catalogue](../reverse-engineering/lua-binding-catalogue.md) records 3,210 direct C-function sites, 376 named C-closure registrations, 367 field assignments followed by a C closure, and 7,901 other field assignments for the audited executable. Serp's live dump captured 3,581 C-function paths. Lua wrapper checks and native signature metadata are marked separately in the generated comparison. Coverage for dynamic getters, all Lua states, and full argument contracts remains open.
+- The [native Lua multiplayer audit](../reverse-engineering/lua-multiplayer-audit.md) traces selected Lua operations into direct writes, queries and typed gameplay message producers and receivers. Client entry-point behavior and multiplayer outcomes use existing tests. The full command inventory and every transport route remain outside the audit.
 
 - The [integrated modloader startup audit](../reverse-engineering/modloader-startup.md) traces the startup gates, async mod.io dependency, common load pass and independent UI marker in the PC build. The state actually reached during the recorded failed start remains unobserved.
 
+- [Season and EcoSystem in Sandbox](../reverse-engineering/season-and-ecosystem-sandbox.md) traces the native scenario predicates and initialization paths against the scenario assets and Lua bindings. Sandbox activation and save reload remain unverified.
+
 ## In-game automation groundwork (2026-12-12)
 
-- [The automation workflow](../workflow.md#local-in-game-automation-groundwork) records Ubisoft Connect and game log milestones plus an inactive-desktop control test. Anno's actual hidden start, automatic save loading and end-to-end single-player automation remain unverified.
+- [The automation workflow](../workflow.md#local-in-game-automation-groundwork) records Ubisoft Connect and game log milestones plus an inactive-desktop control test. A subsequent live launch with Ubisoft Connect already running reached game startup on the input desktop. A direct `Anno1800.exe` launch with an already-running Connect session reached the main menu on the inactive desktop. A named single-player fixture was loaded on that desktop using window-targeted messages and screenshot checks. The game rewrote the profile's session backup. An unattended runner and simulation assertions remain unverified.
+
+## Script manager interpreter selection (2026-12-12)
+
+- [The SetEnablePython audit](../lua/api-and-timing.md#setenablepython-in-the-script-manager) follows the installed PC build's Lua binding, native flag and Python/Lua text-input dispatch. Live switching and other script entry points remain unverified.
 
 ## Trigger-topic addition (2026-10-03)
 
