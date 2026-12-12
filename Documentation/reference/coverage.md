@@ -23,6 +23,22 @@ This is a working knowledge base, **not yet the fully completed documentation re
 - Missing README destinations have been supplied: foundations, Lua lifecycle/API, multiplayer, infotips/text, CFG/FC and basic recipes. Shared helper implementation chapters and personal-test register are also present.
 - AGENTS.md received only the authorized short entry-point hint, appended without re-encoding existing bytes.
 
+## Reverse engineering addition (2026-12-12)
+
+- The [native investigation and patch workflow](../reverse-engineering/README.md) covers feature audit, target identification, ABI, build checks and rollback verification. The [local tool inventory](../reverse-engineering/tools.md) records tool presence and available version metadata.
+- [Public project findings](../reverse-engineering/public-projects.md) cover historical native patches and hooks, Python interface probing and binary-format research. Five public GitLab projects were screened, with an XML mod retained as a data-level reference. Current-build native behavior, patch execution and rendering capture remain unverified.
+
+- The [attack-notification audit](../reverse-engineering/attack-notification-audit.md) traces the current local PC executable from the positive-hit caller through native GUID selection and the duration-based blocking path. The [logging example](../reverse-engineering/native-call-logging.md) was validated structurally against the executable and tested in CDB with a local control call. Serp subsequently confirmed the repeated warnings outside diplomatic war and reported that the tested XML changes had no effect. Game attachment, the actual queue-insertion count and the native cause remain open.
+
+- The [ConditionEvaluateTextSource audit](../reverse-engineering/condition-evaluate-textsource.md) follows the three schema fields into the runtime evaluator and identifies Boolean and unhandled-result paths that bypass numeric comparison. The historical expressions have not been traced in the game.
+- The [Lua binding catalogue](../reverse-engineering/lua-binding-catalogue.md) records 3,210 direct C-function sites, 376 named C-closure registrations, 367 field assignments followed by a C closure, and 7,901 other field assignments for the audited executable. Serp's live dump captured 3,581 C-function paths. Lua wrapper checks and native signature metadata are marked separately in the generated comparison. Coverage for dynamic getters, all Lua states, and full argument contracts remains open.
+
+- The [integrated modloader startup audit](../reverse-engineering/modloader-startup.md) traces the startup gates, async mod.io dependency, common load pass and independent UI marker in the PC build. The state actually reached during the recorded failed start remains unobserved.
+
+## In-game automation groundwork (2026-12-12)
+
+- [The automation workflow](../workflow.md#local-in-game-automation-groundwork) records Ubisoft Connect and game log milestones plus an inactive-desktop control test. Anno's actual hidden start, automatic save loading and end-to-end single-player automation remain unverified.
+
 ## Trigger-topic addition (2026-10-03)
 
 - Added design/lifecycle, condition selection, native field/dataset lookup and complete recipe chapters; see [trigger audit](trigger-audit.md).

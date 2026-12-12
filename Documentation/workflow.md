@@ -9,3 +9,9 @@
 7. Record reusable new/corrected knowledge once through [maintenance](maintenance.md). Without write access, return a proposed edit with sources and uncertainty.
 
 Lua, triggers, quests, graphics, binary resources and multiplayer have full reference chapters where available, but this workflow is not a complete specialist wizard or certification of those systems. Unknown essential contracts require research rather than a plausible default. A configured modsPath is not installation or publication authorization.
+
+## Local in-game automation groundwork
+
+An external runner can track the launcher handoff, the actual game process, a disposable fixture and the test's own result. In the 2026-12-09 Ubisoft Connect logs from the inspected PC, the game reported UPlayGoldmaster `v18.4.1412158.165275`. The loader's `Loading complete`, the game's `Startup Complete`, `Loading saved game` and `PublishSession: Finished loading` are distinct milestones. A session-specific assertion must still verify the fixture and simulation progress.
+
+On 2026-12-12, a standalone Win32 control window was observed on an inactive desktop while the input desktop remained unchanged across 25 samples. This proves desktop placement for the control process. Placement of the actual Anno window after the Ubisoft Connect handoff and automatic fixture loading remain open. For in-game steps, use the audited [Lua entry points](lua/execution-and-lifecycle.md) or an explicitly verified [native observation point](reverse-engineering/native-call-logging.md). The workspace runbook `AutomatisierungTest.md` records the local preflight and source comparison.

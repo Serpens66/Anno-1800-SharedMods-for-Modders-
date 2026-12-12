@@ -95,11 +95,21 @@ Manual mods can be disabled with a leading `-` on their folder or ZIP name. The 
 }
 ```
 
+The audited PC build 18.4 constructs the plural filename `activations.json` in its loader. The public reference uses the singular filename above. See the [build-specific discrepancy](../reverse-engineering/modloader-startup.md#activation-filename-on-this-build).
+
 This uses metadata IDs, with folder-name fallback for legacy mods. Anno 117's `active-profile.txt` is not an 1800 profile mechanism.
 
 The reference supports ZIP-contained 1800 mods but warns about island files in ZIPs. For map/island work, use an unpacked installation when following the documented procedure. A game start creates a new loader log under the user's `Anno 1800/log/mod-loader.log`. Examine loading order, missing IDs, unmatched paths and parse errors before diagnosing game logic.
 
 Source: [installation](https://jakobharder.github.io/anno-mod-loader/install/), [activation](https://jakobharder.github.io/anno-mod-loader/profiles/), [debugging](https://jakobharder.github.io/anno-mod-loader/debug/).
+
+### Comparing intermittent startup failures
+
+Preserve the game log and a copy of the loader log before restarting. Match the opening game-log timestamp to the loader pass, then compare the order of the mod entries, patch diagnostics, ToolOne data finalization and the main-menu marker. A `Load` entry shows that the loader selected that mod for a pass. `Loading complete` marks the end of the pass. Check a concrete mod effect in the same run to establish runtime visibility. [Modloader troubleshooting](https://jakobharder.github.io/anno-mod-loader/debug/)
+
+In the local 2026-12-12 incident on PC build `18.4.1412158.165275`, Serp reported a failed start. The game reached `Startup Complete (A)` at 05:30:30. The first preserved loader excerpt listed the console mod at 05:31:39.458 and completed that pass at 05:31:41.751. The following start listed it at 05:33:04.818 and completed its pass at 05:33:06.007, ahead of the same UI marker at 05:33:21. ToolOne logged the same first three checksum values in both starts, with its second and third values appearing after the marker in the first start and before it in the second. The first loader excerpt came from a pre-restart command in the original investigation. The original complete file was superseded at restart. These observations establish a change in startup ordering. The trigger for the later loader passes and a working in-game comparison are unverified.
+
+Vanilla `assets.xml` identifies infotip 19755 as `ModdingList`. In `export_bin_infotips.xml` (SHA-256 `8D2DF52BB2EAC4B5A942BDB7BE490FFA2B8407DF9782E65DBCE1AEFA4B210A26`), its row count comes from `[Mods ActiveAccountMods Count]`. Each row resolves its icon and text separately through the same list. The header uses text GUID 18248, also used by the savegame-diff tooltip 18252, which reads a different list. Serp later confirmed that on the first start the browser showed only online entries, apparently disabled. On the second start the local entries returned, while the main-menu tooltip in the screenshot showed five rows with text `0`. The tooltip symptom persisted into the third start. In that third start the loader completed at 05:36:35.784 before the 05:36:51 UI marker. The second and third loader logs contained identical messages after stripping timestamps. Serp confirmed the console key still opened the console with the zero labels present. The reason for the row texts and any persistent account-state change remain unverified. The [native startup audit](../reverse-engineering/modloader-startup.md) traces the ordering dependency shared by local and online mods. Keep the tooltip observation independent of a patch-effect observation.
 
 ## Reloading and historical external-loader code
 

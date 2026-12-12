@@ -119,6 +119,18 @@ Additional discrepancies will be added as complete source review proceeds. No un
 
 Q009 follow-up, 2026-10-25: Campaign 1.022 includes the bounded current-source corrections verified by [the full offline evaluator receipt (historical local evidence; summary available)](local-evidence.md#campaign-validation). Serp excludes retroactive save repairs. Historical release/saved-code observations above remain evidence for their original snapshots; they are not the active review backlog. Comment-only speed scripts remain disabled after [caller/history inspection (historical local evidence; summary available)](local-evidence.md#movie-speed); the exact original intent was not recovered. No new game/Coop test.
 
+## Repeated attack side notifications (2026-12-12)
+
+The native hit path chooses the ship and building warnings. The notification manager reads `NotificationBlockingTime` and creates a timed blocking entry used for a later matching request. Serp confirmed the in-game warning spam outside diplomatic war and reported that the attempted XML edits had no effect. The exact edits and test setup were not supplied. The native cause and the exact number of queue insertions remain open. [Attack-notification audit and source fingerprints](../reverse-engineering/attack-notification-audit.md)
+
+## ConditionEvaluateTextSource numeric comparisons (2026-12-12)
+
+The audited evaluator contains all five schema operators. Boolean conversion runs first and also accepts integer prefixes, with zero becoming true and nonzero false. An unhandled result has the same local return as true. Both paths can skip the numeric comparator. The specific historical expressions have not been traced in the game and retain their original evidence status. [Native evaluator audit](../reverse-engineering/condition-evaluate-textsource.md)
+
+## Save component zlib member coverage (2026-12-12)
+
+The earlier [local save observations](../gameplay/savegames.md) record that zlib accepts trailing bytes and the final length matched the output in the inspected components. The public Anno 1800 decoder handles consecutive zlib members via `unused_data` and describes an empty member followed by the decoded length. A single-member decode can finish successfully before reaching subsequent payload members. For new evidence, check consumed members and aggregate decoded length against that component's footer. The older samples were not reprocessed in this review. [Public format notes and decoder](../reverse-engineering/public-projects.md#binary-formats-as-leads-for-native-analysis)
+
 ## Anno Toolbox 0.1.2: cross-game scope and incomplete instructions (2026-11-16)
 
 **Status: upstream-guide/source discrepancies recorded; 1800 runtime compatibility remains pending.** See the [tool review and pinned sources](../modding-tools/README.md).

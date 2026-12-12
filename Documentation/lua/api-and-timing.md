@@ -8,6 +8,8 @@ The catalogue is incomplete and not every listed member is callable in Lua. Vect
 
 API evidence must distinguish: native script usage, a documented successful Serp test, a command catalogue entry, and an untested experiment. Console completion proves a spelling is exposed in that context; it does not establish multiplayer safety.
 
+The [build-specific Lua binding catalogue](../reverse-engineering/lua-binding-catalogue.md) adds evidence from the executable and a script for inspecting the running Lua state. Use it alongside the older catalogue for registration and native-wrapper leads.
+
 Sources: [Lua basics](https://github.com/anno-mods/modding-guide/blob/main/Scripting/basics.md), [command documentation](https://github.com/anno-mods/modding-guide/blob/main/Scripting/documentation.md), local notes and [runtime contracts](../reference/runtime-contracts.json).
 
 ## Identifiers are not interchangeable
