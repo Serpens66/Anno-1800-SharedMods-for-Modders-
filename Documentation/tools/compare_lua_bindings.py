@@ -16,7 +16,7 @@ import pefile
 
 from extract_lua_bindings import EXPECTED_HASH
 from inspect_script_bindings import inspect_script_bindings
-from workspace_paths import configured_path, output_path
+from workspace_paths import DOC, configured_path, output_path
 
 
 IDENTIFIER = re.compile(rb"[A-Za-z_]\w*")
@@ -320,6 +320,41 @@ def vanilla_call_examples():
     return examples
 
 
+def multiplayer_evidence():
+    path = DOC / "reverse-engineering" / "lua-multiplayer-evidence.tsv"
+    evidence = {}
+    with path.open(encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream, delimiter="\t"):
+            runtime_path = row.pop("runtime_path")
+            if runtime_path in evidence:
+                raise ValueError(f"Duplicate multiplayer evidence for {runtime_path}")
+            evidence[runtime_path] = row
+    return evidence
+
+
+def write_sync_table(table):
+    fields = ("command", "receiver", "lua_parameters", "target_or_limit", "name_has_net")
+    rows = []
+    for row in table:
+        if row["mp_status"] != "sync_message_path":
+            continue
+        receiver, _, name = row["runtime_path"].rpartition(".")
+        receiver = receiver.removeprefix("registry.").removeprefix("_G.")
+        rows.append({
+            "command": name,
+            "receiver": receiver.removesuffix("*MT").removesuffix(".<metatable>"),
+            "lua_parameters": row["lua_parameters"],
+            "target_or_limit": row["mp_scope"],
+            "name_has_net": row["mp_name_has_net"],
+        })
+    rows.sort(key=lambda row: (row["name_has_net"], row["receiver"].casefold(), row["command"].casefold()))
+    path = output_path("lua/lua-bindings-multiplayer-synced.tsv")
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=fields, delimiter="\t", lineterminator="\r\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
 def write_runtime_table(live, compared, prototypes, old_classes, old_names, native):
     by_path = defaultdict(list)
     for entry in compared:
@@ -337,6 +372,7 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names, nati
     external_metadata, marshalers = inspect_script_bindings(native, names)
     scripted = embedded_script_parameters(native)
     vanilla_examples = vanilla_call_examples()
+    multiplayer = multiplayer_evidence()
     table = []
     for item in live:
         if item["kind"] != "function":
@@ -345,10 +381,10 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names, nati
         name = path.split(".")[-1]
         scope = live_scope(path)
         old_scoped = old_scope_names(scope, old_classes, old_names) if scope else set()
-        if name in old_scoped:
-            continue
         base_name = MEMBER.sub("", name, count=1)
-        if base_name != name and base_name in old_scoped:
+        if name in old_scoped:
+            old_status = "in-old-catalogue"
+        elif base_name != name and base_name in old_scoped:
             old_status = "possible-accessor-of-old-alias"
         elif name in old_names:
             old_status = "name-in-old-catalogue-scope-unconfirmed"
@@ -398,6 +434,11 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names, nati
         else:
             area = "game"
 
+        mp = multiplayer.get(path, {
+            "mp_status": "unknown" if area == "game" else "not_game_command",
+            "mp_evidence": "",
+            "mp_scope": "",
+        })
         table.append({
             "runtime_path": path,
             "runtime_kind": kind,
@@ -413,10 +454,15 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names, nati
                 row["prototype_reference_rva"] for row in [*metadata, *native_candidates]
             })),
             "vanilla_lua_sources": " | ".join(source_positions),
+            "mp_status": mp["mp_status"],
+            "mp_name_has_net": int("Net" in name),
+            "mp_evidence": mp["mp_evidence"],
+            "mp_scope": mp["mp_scope"],
         })
 
     def sort_key(row):
-        return (row["area"] != "game", row["old_catalogue"] != "absent",
+        return (row["old_catalogue"] == "in-old-catalogue",
+                row["area"] != "game", row["old_catalogue"] != "absent",
                 row["parameter_evidence"] == "unknown", row["runtime_path"].casefold())
 
     destination = output_path("lua/lua-bindings-live-parameters.tsv")
@@ -425,6 +471,7 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names, nati
             writer = csv.DictWriter(stream, fieldnames=table[0], delimiter="\t", lineterminator="\r\n")
             writer.writeheader()
             writer.writerows(sorted(table, key=sort_key))
+        write_sync_table(table)
 
     new_game_functions = [row for row in table if row["area"] == "game" and row["old_catalogue"] == "absent"]
     return {
@@ -436,6 +483,10 @@ def write_runtime_table(live, compared, prototypes, old_classes, old_names, nati
         ),
         "runtime_game_paths_without_parameter_evidence": sum(
             r["parameter_evidence"] == "unknown" for r in new_game_functions
+        ),
+        "runtime_game_paths_with_sync_message": sum(r["mp_status"] == "sync_message_path" for r in table),
+        "runtime_game_paths_with_sync_message_without_net_in_name": sum(
+            r["mp_status"] == "sync_message_path" and not r["mp_name_has_net"] for r in table
         ),
     }
 

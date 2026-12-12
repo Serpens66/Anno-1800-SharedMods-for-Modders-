@@ -18,6 +18,14 @@ This demonstrates patch syntax, not a balancing recommendation. Vanilla GUID `20
 
 In the inspected 1800 code, the operation type is matched case-insensitively; XML field/property names and XPath names still require their exact spelling. Prefer a consistent spelling and do not infer that arbitrary attribute names are case-insensitive.
 
+### Stray text after self-closing tags
+
+Inside a parent element, `<Preset ID="1"/>/>` parses as one empty `Preset` followed by a text node whose non-whitespace content is `/>`. A well-formedness check accepts that text, and it has no role in closing the element. Use a single `/>` for an empty element. [XML 1.0, element content](https://www.w3.org/TR/xml/#sec-starttags)
+
+The `data25` and `dataAlle` copies of `data/config/game/camera.xml` examined on 2026-12-12 were byte-identical (SHA-256 `022dc7a08da5a9c58fb37e348075b0cc57c799b0ce151f79c5bb5c244634632b`). They had 25 stray suffixes, under `Normal/Presets` and `Simple/Presets`. The Vanilla file also has two top-level elements and a comment containing consecutive hyphens, which a strict XML document parser rejects independently of the preset suffixes.
+
+In an offline GU17.1 `xmltest` comparison against that Vanilla file, the original *Zoom Out-In Further (Serp)* patch (SHA-256 `9913a69765c6fa56eea0317f8403d7ca9d2b8da5a49f31b6632e2cfbfa3bd3a4`) appended its five stray text nodes along with the five `Preset` elements. Removing only the five active suffixes from a temporary copy produced the same parsed elements and attributes and omitted those five text nodes. The Vanilla suffixes remained present in both outputs. The camera's in-game handling of these nodes was not tested.
+
 ## Selection context
 
 | Form | Starting node | Example |

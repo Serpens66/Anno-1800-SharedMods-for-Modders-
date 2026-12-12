@@ -1,0 +1,239 @@
+command	receiver	lua_parameters	target_or_limit	name_has_net
+OverwriteNextConstructionRequest	CAICheatHandlerTextSource	(?, ?)		0
+ResetSkins	CAICheatHandlerTextSource	()		0
+SetDebugCommand	CAICheatHandlerTextSource	(integer)		0
+SetDebugParticipant	CAICheatHandlerTextSource	(integer)		0
+SetSkinGuid	CAICheatHandlerTextSource			0
+SetDebugBuildMode	CAIGlobalCheatHandlerTextSource	(integer)		0
+ToggleDebugOption	CAIGlobalCheatHandlerTextSource	(integer)		0
+ToggleStatisticsFlag	CAIGlobalCheatHandlerTextSource	(integer)		0
+ToggleStatisticsGraph	CAIGlobalCheatHandlerTextSource	(integer)		0
+ToggleStatisticsLocal	CAIGlobalCheatHandlerTextSource	()		0
+ToggleStatisticsMarker	CAIGlobalCheatHandlerTextSource	(integer)		0
+SetDebugAddShipGUID	CAIUnitManagerTextSource	(integer)		0
+SetDebugCommand	CAIUnitManagerTextSource	(integer)		0
+SetDebugParticipant	CAIUnitManagerTextSource	(integer)		0
+ToggleDebugOption	CAIUnitManagerTextSource	(integer)		0
+AddAmount	CAreaEconomyTextSource		Area economy branch. The number and type of arguments choose the message variant.	0
+ClearIslandStorage	CAreaEconomyTextSource	()		0
+SetCheatAddDelta	CAreaEconomyTextSource	(?, ?)		0
+SetEconomyModifier	CAreaEconomyTextSource			0
+SetStopFestival	CAreaFestivalManagerTextSource	()		0
+SetTriggerFestival	CAreaFestivalManagerTextSource	()		0
+SetFillAllResidencesOnIsland	CAreaPopulationManagerTextSource	()	Island context. Used by the Vanilla Scenario 03 startup script.	0
+SetRandomSkin	CAreaRailwayManagerTextSource	(boolean)		0
+EndInterval	CAreaVisitorsTextSource	()	Visitor session. Shares the finalizer with SpawnSpecialist and supplies a distinct message ID.	0
+SpawnSpecialist	CAreaVisitorsTextSource	()	Visitor session. Shares the finalizer with EndInterval and supplies a distinct message ID.	0
+SetTakeDecision	CConditionDecisionTextSource	(integer)		0
+RegisterTriggerForCurrentParticipant	CConditionManagerTextSource	(integer)	Trigger GUID for the invoking participant.	0
+SetBuyShare	CConstructionAreaTextSource		Construction area. Two numeric arguments pass the inspected conversion gates.	0
+SetSellShare	CConstructionAreaTextSource	(integer)	Construction area.	0
+SetToggleDLCActivation	CCorporationDlcUpgradeManagerTextSource	(integer)	Corporation DLC activation. Availability and eligibility checks can gate the effect.	0
+HideAll	CDiscoveryManagerTextSource	()		0
+HideParticipant	CDiscoveryManagerTextSource	(integer)		0
+ShowAll	CDiscoveryManagerTextSource	()		0
+ShowParticipant	CDiscoveryManagerTextSource	(integer)		0
+SetCheatCurrentEvent	CExpeditionTextSource	(integer)	Target expedition and its owning participant.	0
+SetCheatEndExpedition	CExpeditionTextSource	()	Target expedition and its owning participant.	0
+SetCheatEventCountdown	CExpeditionTextSource	()	Target expedition and its owning participant.	0
+SetCheatSetCurrentDecision	CExpeditionTextSource	(integer)	Target expedition and its owning participant.	0
+SetDiscardExpedition	CExpeditionTextSource	()	Target expedition and its owning participant.	0
+SetEndExpedition	CExpeditionTextSource	()	Target expedition and its owning participant.	0
+SetResolveDecision	CExpeditionTextSource		Target expedition and its owning participant.	0
+SetDebugSaveWithoutProperty	CGameManagerTextSource	()		0
+SetChangeSkin	CGameObjectTextSource		Session/object context. Serp observed replication with (8,true,true).	0
+SetCycleSkins	CGameObjectTextSource		Target object in its session. Object and argument gates apply.	0
+SetDowngrade	CGameObjectTextSource	(boolean)		0
+SetUpgrade	CGameObjectTextSource	(?, ?, ?, ?, ?)	Target object in its session. Object and argument gates apply.	0
+ClosePopup	CGenericPopupManagerTextSource	(integer)	Popup state. Visibility depends on recipient and UI state.	0
+DisableUndiscovered	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+DisableWinLoseConditions	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+SetEconomySpeed	CGlobalCheatsTextSource	(number)	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+StartWithConstructionAIDebugging	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleBlockBannerNotifications	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleConstructionAIEnabled	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleDeferExpensiveEconomy	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleDeferExpensiveQuestSystem	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleElectricity	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleFluidResidentSettleBehaviour	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleIgnoreBuildingCosts	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleIgnoreFertilities	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleIncidents	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleProductivity	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleSuperShipSpeed	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleUnlockAllForHumans	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+ToggleUpgradeCheck	CGlobalCheatsTextSource	()	Game-wide cheat setting. Mode, permissions and native branch gates can affect application.	0
+CheatUnlockAllIncidents	CIncidentManagerTextSource	()	Incident debug setting. Mode and target gates apply.	0
+SetDebugIncidentType	CIncidentManagerTextSource	(integer)	Incident debug setting. Mode and target gates apply.	0
+SetDebugMode	CIncidentManagerTextSource	(integer)	Incident debug setting. Mode and target gates apply.	0
+SetDebugRenderMode	CIncidentManagerTextSource	(integer)		0
+ToggleUnlockIncident	CIncidentManagerTextSource	(integer)		0
+SetCheatAllItems	CItemSessionManagerTextSource	()		0
+SetCheatItem	CItemSessionManagerTextSource	(integer)	Target session item manager. Cheat and target gates apply.	0
+AddAmount	CMetaEconomyTextSource		MetaStorage branch. The number and type of arguments choose the message variant.	0
+CheatAddBuildingPermits	CMetaPropertyBuildPermitsTextSource	(integer)		0
+SendSmallGift	CMetaPropertyDiplomacyTextSource	(integer)	Diplomacy relation and effective participants.	0
+AddExpedition	CMetaPropertyExpeditionUserTextSource			0
+CheatSetCurrentDecision	CMetaPropertyExpeditionUserTextSource	(integer)		0
+SetCheatEndExpeditions	CMetaPropertyExpeditionUserTextSource	()		0
+SetDiscardExpeditionConditional	CMetaPropertyExpeditionUserTextSource	(integer)	Expedition for the selected participant.	0
+SetDiscardExpeditionDirectly	CMetaPropertyExpeditionUserTextSource	(integer)	Expedition for the selected participant.	0
+AddNewsArticle	CNewspaperManagerTextSource	(integer)		0
+CreateNewspaper	CNewspaperManagerTextSource	()		0
+Publish	CNewspaperManagerTextSource	(integer)	Newspaper state in the current game. Publication gates apply.	0
+CheatCreateParticipant_IfNecessary	CParticipantManagerTextSource	(integer)		0
+CheatTotalAlliances	CParticipantManagerTextSource	()		0
+CheatTotalTrade	CParticipantManagerTextSource	()	Diplomacy relation or selected participants. Permission and state checks apply.	0
+CheatTotalWar	CParticipantManagerTextSource	()	Diplomacy relation or selected participants. Permission and state checks apply.	0
+SetAcceptCounterProposal	CParticipantManagerTextSource		Diplomacy relation or selected participants. Permission and state checks apply.	0
+SetCancelAlliance	CParticipantManagerTextSource		Diplomacy relation or selected participants. Permission and state checks apply.	0
+SetCancelDoubleProtection	CParticipantManagerTextSource		Diplomacy relation or selected participants. Permission and state checks apply.	0
+SetDeclareWar	CParticipantManagerTextSource		Diplomacy relation or selected participants. Permission and state checks apply.	0
+SetIgnoreCounterProposal	CParticipantManagerTextSource		Diplomacy relation or selected participants. Permission and state checks apply.	0
+SetRemoveParticipant	CParticipantManagerTextSource	(integer)		0
+DecreaseGameSpeed	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetContinued	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetFastForward	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetPaused	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetPausedInMenu	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetPlayed	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetSlowdown	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetTripleFastForward	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+Toggle	CPauseManagerTextSource	()	Game speed or pause request. Multiplayer rules and mode/permission checks can gate the outcome.	0
+SetAddDamagePercent	CPropertyAttackableTextSource			0
+SetDebugInvincible	CPropertyAttackableTextSource	(boolean)		0
+CancelArming	CPropertyBombarderTextSource	()	Bombarder object in its session. Targeting commands depend on selection and state.	0
+CancelBombardement	CPropertyBombarderTextSource	()	Bombarder object in its session. Targeting commands depend on selection and state.	0
+SetArmed	CPropertyBombarderTextSource	(integer)	Bombarder object in its session. Targeting commands depend on selection and state.	0
+SetBarrageSize	CPropertyBombarderTextSource		Bombarder object in its session. Targeting commands depend on selection and state.	0
+StartArming	CPropertyBombarderTextSource	()	Bombarder object in its session. Targeting commands depend on selection and state.	0
+StartTargetMode	CPropertyBombarderTextSource	()	Bombarder object in its session. Targeting commands depend on selection and state.	0
+SetChangeFloorSize	CPropertyFloorStackOwnerTextSource		Target floor-stack owner in its session.	0
+SetAcceptGeneratedItem	CPropertyItemContainerTextSource	()	Target object item container or socket. Item and slot checks apply.	0
+SetCheatItemInSlot	CPropertyItemContainerTextSource		Target object item container or socket. Item and slot checks apply.	0
+SetDenyGeneratedItem	CPropertyItemContainerTextSource	()	Target object item container or socket. Item and slot checks apply.	0
+SetEquipSlot	CPropertyItemContainerTextSource		Target object item container or socket. Item and slot checks apply.	0
+SetUnequipSocket	CPropertyItemContainerTextSource		Target object item container or socket. Item and slot checks apply.	0
+SetToggleConsumerPriorityAlarm	CPropertyMaintenanceTextSource	()	Target object maintenance property in its session.	0
+SetName	CPropertyNameableTextSource	(string)	One native Nameable setter branch for a string. Serp reports other Name access paths can remain local.	0
+TogglePause	CPropertyPausableTextSource	()	Target pausable object, distinct from pausing the game.	0
+ChangeRecipe	CPropertyRecipeBuildingTextSource	(integer)	Recipe-building object.	0
+SetCheatFill	CPropertyResidence7TextSource	()		0
+CheatBuy	CPropertySellableTextSource	()		0
+SetCheatSkipRemainingTime	CPropertyShipyardTextSource	()		0
+DebugStop	CPropertyWalkingTextSource	()		0
+EnableQuestPoolForCurrentPlayer	CQuestManagerTextSource	(?, ?)		0
+SetReachSelectedQuest	CQuestManagerTextSource	()		0
+TriggerGiantApeEasterEgg	CQuestManagerTextSource	()		0
+SetSpawnEnemyShip	CRecordingManagerTextSource	()	Recording manager debug action for the session.	0
+SetAddGodlikeCheat	CResearchManagerTextSource	(integer)		0
+SetCheatAllRecipes	CResearchManagerTextSource	(integer)		0
+SetCraftOrAddToQueue	CResearchManagerTextSource	(integer)	Research manager. Recipe and eligibility constraints still apply.	0
+SetDonateItemsInStorage	CResearchManagerTextSource	()		0
+SetRemoveQueuedEntry	CResearchManagerTextSource	(integer)		0
+SetResearchCenterWorkforceAmount	CResearchManagerTextSource	(integer)		0
+SetResearchRecipes	CResearchManagerTextSource	(integer)		0
+SetSelectRecipes	CResearchManagerTextSource	(integer)		0
+SetSkipCraftingTimeCheat	CResearchManagerTextSource	()	Research manager context.	0
+SetTransferCraftedItems	CResearchManagerTextSource	()	Research manager. Shares the finalizer with other commands and supplies a distinct message ID.	0
+CancelItemTransfer	CScenarioItemTradeManagerTextSource	(?)		0
+ConfirmItemTransfer	CScenarioItemTradeManagerTextSource	(?)		0
+CheatRubberDots	CScenarioWorkshopManagerTextSource	(integer)		0
+ReRecover	CScenarioWorkshopManagerTextSource	()	Account or Scenario Workshop operation. Check current mode and entitlement.	0
+ResetBoughtItems	CScenarioWorkshopManagerTextSource	()		0
+ResetRubberDots	CScenarioWorkshopManagerTextSource	()	Account or Scenario Workshop operation. Check current mode and entitlement.	0
+ResetSawGrandGalleryIntro	CScenarioWorkshopManagerTextSource	()	Account or Scenario Workshop operation. Check current mode and entitlement.	0
+ResetScenarioWorkshopPackage	CScenarioWorkshopManagerTextSource	(integer)		0
+TryAddScenarioWorkshopPackagesToSession	CScenarioWorkshopManagerTextSource			0
+TryBuyScenarioWorkshopPackage	CScenarioWorkshopManagerTextSource			0
+AddToLast	CSelectionGroupControllerTextSource	(integer)	Selection-group state for the invoking participant.	0
+SetStore	CSelectionGroupControllerTextSource	(integer)	Selection-group state for the invoking participant.	0
+ChangeParticipantOfSelected	CSelectionManagerTextSource	()	Selected-object context. The separate condition.changeOwnerOfSelected call has a different reported result.	0
+DestructSelected	CSelectionManagerTextSource	()	Current selection and its session. An empty or different selection changes the result.	0
+SetChangeAlternativeGrassColor	CSelectionManagerTextSource	()		0
+TogglePauseForBuildingsOfSelectedType	CSelectionManagerTextSource	()		0
+UpgradeSelected	CSelectionManagerTextSource	(boolean)	Current selection and its session. An empty or different selection changes the result.	0
+UpgradeSelectedFloor	CSelectionManagerTextSource	(boolean)	Current selection and its session. An empty or different selection changes the result.	0
+SetCheatCreateSessionParticipant	CSessionParticipantManagerTextSource	(integer)		0
+SetExportAmount	CTradeContractManagerTextSource			0
+SetExportGoodGUID	CTradeContractManagerTextSource			0
+SetImportAmount	CTradeContractManagerTextSource			0
+SetImportGoodGUID	CTradeContractManagerTextSource		Trade contract context.	0
+SetTraderGUID	CTradeContractManagerTextSource			0
+ForcePreset	CWeatherManagerTextSource			0
+DefeatCurrentPlayer	CWinLoseManagerTextSource	()	Current participant. Scenario or game-state gates apply.	0
+LoseCurrentPlayer	CWinLoseManagerTextSource	()	Current participant. Scenario or game-state gates apply.	0
+WinCurrentPlayer	CWinLoseManagerTextSource	()	Current participant. Scenario or game-state gates apply.	0
+changeRotation	game		Active build or object input context. The traced branch submits a session operation.	0
+changeVariation	game		Active build or object input context. The traced branch submits a session operation.	0
+destroySelectionNextGametick	session		Objects currently selected by the invoking client.	0
+enableAllConstructionAreas	session		Construction areas in the current session.	0
+executeBuildModeEvent	session		Build-mode input and event. Only the inspected construction-producing branch is classified.	0
+executeBuildRailwayEvent	session		Railway input and event. Only the inspected railway operation branch is classified.	0
+executeTargetManagerEvent	session		Current target manager and event. Only the inspected command-producing branch is classified.	0
+executeTargetManagerEventMouse	session		Mouse/selection context and event. Only the inspected command-producing branch is classified.	0
+killGameObject	session		Target object in the current session.	0
+spawnDebugGameObject	session		Debug spawn request in the current session.	0
+spawnDebugGameObjects	session		Debug spawn requests in the current session. Each submitted object can generate its own message.	0
+startFleetBombardementTargetMode	session		Current fleet and targeting mode.	0
+SetCheatChangeAttractivityNet	CAreaAttractivityManagerTextSource	(?, ?)		1
+SetCheatChangeWorkforceNet	CAreaEconomyTextSource	(boolean)		1
+AcceptSpecialistNet	CAreaVisitorsTextSource	()		1
+DenySpecialistNet	CAreaVisitorsTextSource	(boolean)		1
+SetSatisfyRecursiveNet	CConditionBusActivationNeedSaturationTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionCameraMovementTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionDecisionOptionTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionDecisionTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionFactoryProductivityTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionGoodsInRangeBaseTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionGoodsInRangeTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionInStorageTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionIslandsWithFertilityTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionItemActionCompletedTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionItemUsedTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionModuleBuildingEfficiencyTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionMoveVehicleTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionObjectSelectedTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionPhotographObjectTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionPlayerCounterTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetReceiveItemsNet	CConditionQuestBringVehicleToObjectTextSource	()		1
+SetSatisfyRecursiveNet	CConditionQuestBringVehicleToObjectTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionQuestDeliveryTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionQuestDestroyTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetActivateEscortNet	CConditionQuestEscortTextSource	()		1
+SetSatisfyRecursiveNet	CConditionQuestEscortTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionQuestExpeditionTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetActivateFollowShipNet	CConditionQuestFollowShipTextSource	()		1
+SetSatisfyRecursiveNet	CConditionQuestFollowShipTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+AddItemsToShipInRangeNet	CConditionQuestHitMovingTargetTextSource	()	Target condition and ship context.	1
+SetSatisfyRecursiveNet	CConditionQuestHitMovingTargetTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetActivateTradingRaceQuestNet	CConditionQuestSmugglerTextSource	()		1
+SetPerformItemTradeNet	CConditionQuestSmugglerTextSource	(integer)		1
+SetSatisfyRecursiveNet	CConditionQuestSmugglerTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionQuestStatusQuoTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionQuestSustainTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionQuestUseItemInAreaTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionRecipeResearchCompletedTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionShipsInRangeBaseTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionShipsInRangeTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetSatisfyRecursiveNet	CConditionTimerTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1
+SetDifficultyNet	CGameSetupManagerTextSource		Argument and context gates apply. No visible effect with (0,0) in Serp’s test.	1
+GrantSettlePermissionNet	CPropertyConstructionAITextSource	(?, ?)		1
+BuyNet	CPropertySellableTextSource	(integer)		1
+SetAbortedNet	CQuestInstanceTextSource	(?, ?)		1
+SetActiveNet	CQuestInstanceTextSource	()		1
+SetFailedNet	CQuestInstanceTextSource	()		1
+SetReachedNet	CQuestInstanceTextSource	()		1
+SetTriggerAbortPopupNet	CQuestInstanceTextSource	(integer)		1
+CheatEndPoolCooldownNet	CQuestManagerTextSource	(integer)		1
+CheatEndQuestBlockingNet	CQuestManagerTextSource			1
+CheatEndQuestTimerNet	CQuestManagerTextSource	(integer)		1
+CheatResetQuestByGUIDNet	CQuestManagerTextSource	(integer)		1
+CheatResetQuestNet	CQuestManagerTextSource	(integer)		1
+ResetTutorialQuestsNet	CQuestManagerTextSource	()		1
+StartQuestForCurrentPlayerNet	CQuestManagerTextSource	(integer)	Invoking participant and current session in Serp’s test.	1
+TriggerQuestConfirmationAcceptedNet	CQuestManagerTextSource	(integer)		1
+SetRelockNet	CUnlockManagerTextSource	(integer)	Unlock GUID.	1
+SetUnlockNet	CUnlockManagerTextSource	(integer)	Unlock GUID. Replication reported by Serp.	1
+SetSatisfyRecursiveNet	IConditionEventTextSource	()	Inherited condition event operation. Gates and effects remain specific to the target condition.	1

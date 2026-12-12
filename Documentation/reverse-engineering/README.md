@@ -8,6 +8,8 @@ The [Lua binding catalogue](lua-binding-catalogue.md) extracts known registratio
 
 The [native Lua multiplayer audit](lua-multiplayer-audit.md) follows Lua wrappers into direct mutations and typed message producers and receivers. It includes examples without a `Net` suffix and records participant and session scope.
 
+The [parent-condition object filter audit](object-use-parent-condition-objects.md) identifies the conditions that provide object references to actions, traces the separate quest fallback and locates a possible hook for additional providers.
+
 [The integrated modloader startup audit](modloader-startup.md) traces the account feature switches, mod.io initialization and the shared load pass on PC build 18.4.
 
 [Season and EcoSystem in Sandbox](season-and-ecosystem-sandbox.md) traces the scenario checks, manager initialization and Lua enable or pause bindings on the inspected PC build.

@@ -11,7 +11,7 @@ A Lua entry point determines which clients execute the script. The native comman
 | `ts.Conditions.RegisterTriggerForCurrentParticipant` | Queues a typed meta message carrying the trigger GUID under the current participant context. | Serp reports synchronization for the invoking participant. This does not start the trigger separately for every participant. |
 | `ts.Quests.StartQuestForCurrentPlayerNet` | The inspected quest branch submits a typed meta message when its native checks pass. | Serp reports a quest started for the invoking participant in that player's current session. Quest prerequisites and active session can affect the result. |
 | `ts.Selection.Object.SetChangeSkin` | The three-argument branch reaches a session message collector after a flag-dependent check. It queues a typed record containing the target object and skin data. | Serp reports successful synchronization from one client for `SetChangeSkin(8,true,true)`. Other flags and invalid targets were not tested. |
-| `AddAmount` on economy text sources | Two scoped handlers serialize distinct message types for the same operation name. One carries participant ID and two integers. The other serializes two integers. | Both traced branches queue gameplay messages. The exact Lua receiver-to-branch mapping and all overloads remain open. Serp's `ts.Economy.MetaStorage.AddAmount` timing note documents a deferred write. |
+| `AddAmount` on economy text sources | The two metatables share a Lua wrapper. The area economy handler also serves `ClearIslandStorage` and `SetCheatChangeWorkforceNet`. The meta economy handler also serves the population research and research-cap queries. Each handler serializes messages specific to its branch. | Both scoped handlers queue gameplay messages. Serp's `ts.Economy.MetaStorage.AddAmount` timing note documents a deferred write. Target eligibility and effects of every argument combination remain open. |
 | `ts.SessionParticipants.GetParticipant(id).Trader.ForceBuild` | The zero-argument handler writes a flag directly on the native object when it exists. | Serp's conditional multiplayer assessment requires all clients to invoke it on the same tick with equivalent targets. The later flag consumer and its timing are outside this trace. |
 | `ts.Participants.SetChangeParticipantReputationTo` | Reaches the diplomacy reputation mutation, including a direct update and clamp of the reputation value. The traced path performs the mutation during the call. | Serp reports desync when only one client changes reputation in the observed setup. |
 | `ts.GameSetup.SetDifficultyNet` | Checks for two convertible arguments and a message manager, then appends a typed meta message. The dispatcher has a receiver for it. | Serp observed no effect from `SetDifficultyNet(0,0)` in his setup. The accepted gameplay values, conditions and effective target remain open. |
@@ -19,6 +19,46 @@ A Lua entry point determines which clients execute the script. The native comman
 | `ts.Unlock.GetIsUnlocked` | The inspected branch checks the current state and returns a Boolean. | A read can be used as input to Lua logic. Its result's meaning still depends on the participant context. |
 
 Keep the historical item-container and ownership observations scoped to their exact access paths. `SetClearSlot`, `condition.changeOwnerOfSelected` and object userdata upgrades have reported desync or divergent effects. `ItemContainer.SetCheatItemInSocket(192168,1)` remains uncertain. See [personal test evidence](../reference/personal-test-evidence.md) and [Q002](../reference/discrepancies.md) for the item case.
+
+## Multiplayer status for the live dump
+
+The [build-specific evidence table](lua-multiplayer-evidence.tsv) is joined to the original live dump by exact Lua path by [the catalogue comparison](lua-binding-catalogue.md#compare-names-and-inspect-parameters). Its generated `lua/lua-bindings-live-parameters.tsv` covers all 3,590 callable paths, including 235 paths already in the old catalogue. The first pass found 144 message paths, 84 without `Net`. Following forwarded dispatch, native thunks and Lua callback registration brings that to **238 message paths, 177 without `Net`**. The generated `lua/lua-bindings-multiplayer-synced.tsv` contains the classified message paths, sorted by receiver with names without `Net` first. `receiver` is the dumped metatable's native class name or the actual Lua table for global APIs such as `session`. For the complete evidence and argument checks, look up the exact path in `lua-bindings-live-parameters.tsv`.
+
+The [reviewed compact list](lua-multiplayer-synced.tsv) is a versioned snapshot for this executable and capture. The evidence TSV remains the source for individual results. Refresh the snapshot from a reviewed comparison when the evidence changes.
+
+| Status | Meaning |
+| --- | --- |
+| `sync_message_path` | Static tracing identifies a scoped branch that serializes a typed game message with a matching receiver. Arguments, mode and effective target can gate submission or application. |
+| `sync_candidate` | A message and its receiver are visible, and the association with this particular Lua receiver remains unresolved. |
+| `direct_state_write` | The inspected handler performs a direct mutation. The evidence records any corresponding desync observations. |
+| `read_only`, `local_effect_observed`, `desync_observed` | An inspected query, an observed client-local effect, or a historical desync observation, respectively. |
+| `unknown`, `not_game_command` | Either the game-command behavior is unresolved or the row belongs to Lua library or binding infrastructure. |
+
+The systematic pass started from direct calls and jumps to the native frame finalizer `0x2A55B0` in the executable sections. It checked the type IDs against the decoding tree at `0x2A76C0` and traced back through direct callers and selected forwarding branches. Scoped binding addresses, alias strings, CRC32 comparisons and exact argument branches were used to match the findings to Lua paths. The review also followed known trampolines and branches that assign different IDs before sharing a message finalizer. Missing indirect calls, other command pipelines and ambiguous receiver matches limit coverage. A path through the dispatcher establishes a message path for the inspected branch. Effect, permissions and target selection may still need a game check.
+
+- `ChangeRecipe`, `SetBuyShare` and `SetSellShare` write distinct session messages. `SetTriggerFestival`, `SetStopFestival`, `SpawnSpecialist` and `EndInterval` also reach typed message receivers.
+- `SetCraftOrAddToQueue` and `SetTransferCraftedItems` write different research messages. The latter shares its finalizer with other commands and supplies its own message ID before the shared tail.
+- `CSelectionManagerTextSource.ChangeParticipantOfSelected` serializes a selection-based session message (`3064B0EE / 4680E901`). Serp's desync report concerns `condition.changeOwnerOfSelected`. Use the exact API when comparing the findings.
+- The string setter branch of `CPropertyNameableTextSource.SetName` serializes a session message (`BC27C6EA / A7DB77FE`). The earlier results for names written through other object access paths still apply.
+- `SetSatisfyRecursiveNet` reaches the meta-message writer through `0x13CB530` → `0x6D7B880` → `0x13A8CF0`. Header `4F29CA9B / B8EA9321` reaches `0x14DDC30`. The 33 matching dump rows share wrapper `0x175F4F0`.
+
+The raw capture has SHA-256 `f9df6f118b2471d58c97458e1db45b8777f137e8b34b83df9a340522828d1145`. The table preserves earlier game observations and adds static evidence on the executable below. No new multiplayer sessions were run.
+
+### Follow-up on game-state commands without Net
+
+The follow-up followed tail jumps into downstream decoder functions, including the item-container family (`AC6DE522` → `0x1513910`). It reconstructed split native functions from chained x64 unwind records, resolved thunks into the protected executable code, and followed direct calls back to both TextSource operation branches and native callbacks stored by the global Lua registrar. Matching message types establishes the operation sent by an eligible invocation. A shared producer can still carry different commands, and a later incidental message is insufficient to classify the Lua operation itself.
+
+| Commands | Evidence and scope |
+| --- | --- |
+| `SetUpgrade`, `UpgradeSelected`, `UpgradeSelectedFloor` | Share the upgrade writer in the object session. Header `9FF09E6D / 864FB19D` reaches `0x14EB310`. The target object or current selection supplies the scope. |
+| `SetDeclareWar`, `SetCancelAlliance`, `SetCancelDoubleProtection`, `SendSmallGift` | Reach a diplomacy sender via `0xE25800` and a thunk into `0x6BD4770`. Header `C82AC157 / D35C1045` reaches `0x14F5110`. The diplomacy action and participant pair travel in the request, and the affected relationship is scoped to that pair. |
+| `SetEquipSlot`, `SetUnequipSocket`, `SetCheatItemInSlot` | Submit distinct item-container messages. `SetCheatItemInSocket` reaches direct application via `0x1053E10` → `0x104FB60` on the inspected branch. Serp's uncertain no-desync report for the socket cheat remains as recorded in Q002. |
+| `SetPaused`, `SetContinued`, `SetPlayed`, speed setters in `CPauseManagerTextSource` | Use a shared pause or speed request, header `4BA2745B / 3EEE7B14` → `0x1509930` → `0x752A30`. Policy and game state can gate the effect. The object-level `CPropertyPausableTextSource.TogglePause` reaches a separate message via `0x10A2B30` from the receiver that also implements `GetIsPaused` and `GetIsPausedByQuest`. |
+| `session.spawnDebugGameObject`, `session.spawnDebugGameObjects` | Lua session registration stores native callbacks `0x15FDBD0` and `0x15FDB80`. Both reach the session spawn sender `0x892790`. Header `651A81F1 / B7F1676F` reaches `0x14EC9D0`. |
+| `session.killGameObject`, `session.destroySelectionNextGametick`, `DestructSelected` | The kill operation and selection destruction use separate object-state messages. Selection-based commands depend on the invoking client's active selection. |
+| `SetResolveDecision`, `SetDiscardExpedition`, `Publish` | Queue expedition or newspaper mutations through the matching scoped receiver. The target expedition or current newspaper still determines eligibility. |
+
+These are shared simulation requests when the traced branch runs in multiplayer. Recipients can process the same request while the affected game entity is an individual participant, a participant pair, a session or an object. A local Lua entry point can submit the request once. Calls made independently by multiple peers can submit it multiple times.
 
 ## Follow a command in the executable
 
