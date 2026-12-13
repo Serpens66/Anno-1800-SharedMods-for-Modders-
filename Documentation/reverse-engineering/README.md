@@ -14,6 +14,10 @@ The [parent-condition object filter audit](object-use-parent-condition-objects.m
 
 [Season and EcoSystem in Sandbox](season-and-ecosystem-sandbox.md) traces the scenario checks, manager initialization and Lua enable or pause bindings on the inspected PC build.
 
+## Shared native baseline
+
+Read the [native baseline](baseline/README.md) before starting a new game-code investigation. It provides reproducible PE/Capstone indexes and read-only function/caller/callee queries, targeted Rizin/Ghidra exports, and a curated [game-system catalogue](baseline/game-systems.md) linking parameter origins, native fields, branches and downstream state. The [Stronghold methodology transfer](baseline/stronghold-methodology.md) explains the evidence, layout, diagnosis and hook-lifetime rules adapted to Anno. Use the [native contract worksheet](../templates/native-contract.md) to close the selected feature audit. Automatically indexed code ranges and call edges are research leads, not a completed semantic or ABI audit.
+
 ## Trace the defect to its owner
 
 1. Reproduce the defect in a clean single-player session or a disposable copy of a save. Record the game build, storefront, DLC, mods, steps, expected behavior and actual result. Keep a control case that takes the normal path.

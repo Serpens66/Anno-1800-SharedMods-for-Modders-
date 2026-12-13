@@ -14,6 +14,10 @@ The Windows setup check is read-only and accepts `-ConfigPath`. Python source to
 
 For tooltip research, run `python -B tools/find_infotips.py --guid 500460 --references` from Documentation. It joins the decoded export, main assets and localization; optional reverse lookup prints exact numeric matches in asset fields, templates and defaults. See the [infotip lookup workflow](../ui-and-resources/infotips-and-text.md#find-the-layout-for-a-specific-ui-area) for text search, alternate language and how to verify a binding.
 
+## Native machine-code baseline
+
+Use [the baseline instructions](../reverse-engineering/baseline/README.md) for native_baseline.py build/stats/search/function/callers/callees/verify/restore and targeted decompile_native.py exports. Building uses the existing pefile and Capstone environment; Rizin/Ghidra is optional for targeted decompilation. All raw output and the disposable SQLite index remain under ignored outputPath. The curated catalogue and source chapters stay readable without these tools. This is native structural and semantic-source validation, not a game/save/multiplayer test.
+
 ## Serp GUID allocation check
 
 This scanner is fixed to Serp’s reserved range. Use it for new GUID allocation only when the current user is Serp. `python -B tools/guid_inventory.py --check NUMBER` scans the configured workspace for the candidate GUID. Read the [register](../reference/serp-guid-usage.md) for scope, exit codes and limitations. `--write` explicitly refreshes the maintained Markdown/JSON register after allocation; omit it for read-only checks. Same-ModID and declared-incompatible definition pairs are classified separately from pairs needing review.

@@ -15,3 +15,11 @@ The local inventory was checked on 2026-12-12. The first six entries were found 
 Windows Debugger was also available locally for the 2026-12-12 follow-up. The x64 CDB 10.0.29708.1000 software breakpoint logged a known argument and let the control call return. See the [build-specific logging example](native-call-logging.md).
 
 For a native investigation, use a local copy of the game module and store the decompiler project under the research location selected in [local setup](../setup.md). Record the analyzer version and module identity with the result. For archive and serializer questions, start with the dedicated [Anno format tools](../foundations/identifiers-and-tools.md#filedbreader-conversion-pipeline). For patch selection and verification, return to the [reverse engineering workflow](README.md).
+
+## Executed native baseline tooling (2026-12-13)
+
+The [native baseline](baseline/README.md) extends the presence-only inventory above. Rizin 0.8.1 with its bundled Ghidra/Sleigh decompiler completed five targeted instruction/pseudocode exports against the audited Anno executable. pefile 2023.2.7 and Capstone built the full selected PE-unwind discovery index and checked known instruction anchors. The module reports Capstone 5.0.7 while its installed distribution metadata reports 5.0.9; both identities are preserved in [the compact receipt](baseline/validation.json).
+
+The maintained native_baseline.py tool provides immutable local generations, function/caller/callee/string-lead queries, SQLite restoration and record/source verification. native_contracts.py queries and verifies the portable semantic catalogue without a local executable or database. decompile_native.py invokes separate Rizin commands with process-local SLEIGHHOME and preserves stdout/stderr, timing and fingerprints. See the baseline for exact commands and configuration.
+
+The targeted exports do not constitute a full Ghidra project, whole-module autoanalysis or complete recovered C++ types. Large Rizin string-scan regions were skipped, and variable/prototype recovery warnings were retained. No rendering capture, game debugger attachment, live hook or new multiplayer test was performed during this work.

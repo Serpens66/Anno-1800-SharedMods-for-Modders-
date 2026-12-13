@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "scope": "Initial native discovery baseline and curated source contracts; not whole-game semantic or runtime certification",
+  "rawIndex": {
+    "generation": "6e79d56b58fb5fc05173",
+    "manifestSha256": "35adde038a297172b7408eb113afc2d838d17e7c11b497fde3d7f663e8238250",
+    "tool": {
+      "capstone": "5.0.9",
+      "name": "native_baseline.py",
+      "pefile": "2023.2.7",
+      "python": "3.12.8",
+      "sha256": "65a6358f56073f268616fed0c74d1835acfc58002123abe42e70f93f0d808a0a"
+    },
+    "recordFiles": {
+      "contracts.jsonl": {
+        "records": 3995,
+        "sha256": "5abb02bced75571530bcf4f8a0e2b3c93416f35a63fffa7d3e7e71e691c78274"
+      },
+      "edges.jsonl": {
+        "records": 1630702,
+        "sha256": "fc6b224487b71333cda1518e531d070581082063e08d2d3c527cf1f86bb505d4"
+      },
+      "imports.jsonl": {
+        "records": 745,
+        "sha256": "7b75372892dab9b216fa537c0b7c1219ad5b58eeafd0138e0e512c87bd7e4413"
+      },
+      "ranges.jsonl": {
+        "records": 279487,
+        "sha256": "1861aacba2fc1580951b136454896245c88ccecc3b84093f079c75809ba7991f"
+      },
+      "references.jsonl": {
+        "records": 921222,
+        "sha256": "1d89b2337ef92274f0df2eb34d0469fa2433c39ec03cf68d9823941cefab9838"
+      }
+    },
+    "structuralCoverage": {
+      "decoded_bytes": 78631691,
+      "instruction_count": 20092095,
+      "partially_decoded_ranges": 1631,
+      "range_bytes": 81541616,
+      "undecoded_tail_bytes": 2909925
+    },
+    "semanticContracts": 42,
+    "luaRegistrationLeads": 3953,
+    "verifyResult": {
+      "status": "verified",
+      "moduleCompared": true,
+      "checks": "Record SHA-256; SQLite integrity, manifest binding and full ordered payload comparison; installed executable hash matched"
+    }
+  },
+  "capstoneIdentity": {
+    "moduleVersion": "5.0.7",
+    "distributionVersion": "5.0.9",
+    "note": "The installed module and distribution report different version strings; both are retained, not silently equated."
+  },
+  "semanticVerification": {
+    "checks": 306,
+    "passed": true,
+    "executableChecked": true,
+    "vanillaChecked": true,
+    "reportSha256": "1f8a06a98d01fba653462a9128f403607f3f72c4ebbb87fc14c2345ab2f42c50"
+  },
+  "decompilation": {
+    "rizinVersion": "rizin 0.8.1 @ windows-x86-64\r\ncommit: c009cb739ca4fd289e634c2bea432d1e7bcd3676",
+    "rizinSha256": "a7f47e11f905a9a2dcdc200051be187bf5412b2d2300512fefcbd4946175c36d",
+    "sleighX64Sha256": "f0f25234a1e5fa5d307e7959934a3d324a059702e65381eac3ad2a77fb42e361",
+    "extractorSha256": "59459e4376939f7d0eab7b9048f3394af78fc45f1d5d77d921e5f2f1cbdf5cdb",
+    "manifestSha256": "afcf1cb70ad108cae12201eb981092c63763fea24a811530200ebf34d6831b43",
+    "targets": [
+      {
+        "rva": "0x54e20",
+        "va": "0x140054e20",
+        "commands": [
+          "iI",
+          "s 0x140054e20",
+          "af",
+          "pdr",
+          "pdg"
+        ],
+        "elapsedSeconds": 9.993,
+        "exitCode": 0,
+        "timedOut": false,
+        "exportObserved": true,
+        "stdout": "00054e20.txt",
+        "stdoutSha256": "899576463f5b6b9f94be085303b88f475d86ee2bd06ff0013cf0a7259a04b404",
+        "stderr": "00054e20.stderr.txt",
+        "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+        "stderrNonempty": true
+      },
+      {
+        "rva": "0x3c10c0",
+        "va": "0x1403c10c0",
+        "commands": [
+          "iI",
+          "s 0x1403c10c0",
+          "af",
+          "pdr",
+          "pdg"
+        ],
+        "elapsedSeconds": 10.071,
+        "exitCode": 0,
+        "timedOut": false,
+        "exportObserved": true,
+        "stdout": "003c10c0.txt",
+        "stdoutSha256": "b5e25a47855cd8e5c2b3cd416a024ff526f138e948ac63d20162407981d9e10f",
+        "stderr": "003c10c0.stderr.txt",
+        "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+        "stderrNonempty": true
+      },
+      {
+        "rva": "0x8d52f0",
+        "va": "0x1408d52f0",
+        "commands": [
+          "iI",
+          "s 0x1408d52f0",
+          "af",
+          "pdr",
+          "pdg"
+        ],
+        "elapsedSeconds": 9.963,
+        "exitCode": 0,
+        "timedOut": false,
+        "exportObserved": true,
+        "stdout": "008d52f0.txt",
+        "stdoutSha256": "dd6d938c4d42fc2db6e2c612779879c58a70a432b3678d9693ffa4eeb75d7af0",
+        "stderr": "008d52f0.stderr.txt",
+        "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+        "stderrNonempty": true
+      },
+      {
+        "rva": "0xa5aa80",
+        "va": "0x140a5aa80",
+        "commands": [
+          "iI",
+          "s 0x140a5aa80",
+          "af",
+          "pdr",
+          "pdg"
+        ],
+        "elapsedSeconds": 9.857,
+        "exitCode": 0,
+        "timedOut": false,
+        "exportObserved": true,
+        "stdout": "00a5aa80.txt",
+        "stdoutSha256": "15ee304d733fe30519ba85a9b8987cb435da8fc5a2fcb7c4b80cd255ecc43962",
+        "stderr": "00a5aa80.stderr.txt",
+        "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+        "stderrNonempty": true
+      },
+      {
+        "rva": "0x1af61d0",
+        "va": "0x141af61d0",
+        "commands": [
+          "iI",
+          "s 0x141af61d0",
+          "af",
+          "pdr",
+          "pdg"
+        ],
+        "elapsedSeconds": 10.034,
+        "exitCode": 0,
+        "timedOut": false,
+        "exportObserved": true,
+        "stdout": "01af61d0.txt",
+        "stdoutSha256": "52f47f197f859cfb5e64f402f667eadb6f1913c60bb24110d71a778839dc3310",
+        "stderr": "01af61d0.stderr.txt",
+        "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+        "stderrNonempty": true
+      }
+    ],
+    "reviewed": "pdr and pdg inspected for Boolean parser, startup dispatcher, parent-provider dispatch, Season setter and TextSource condition. Decompiler types remain inferred.",
+    "diagnostics": "Large region string scans skipped; variable recovery warnings in pseudocode. No error/not-found/backend-failure messages in successful selected exports."
+  },
+  "querySmoke": {
+    "schemaVersion": 1,
+    "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+    "generation": "6e79d56b58fb5fc05173",
+    "checks": [
+      {
+        "check": "Boolean parser semantic dossier resolves from RVA",
+        "passed": true
+      },
+      {
+        "check": "Complete caller result requested for scoped parser check",
+        "passed": true
+      },
+      {
+        "check": "Evaluator caller to Boolean parser found",
+        "passed": true
+      },
+      {
+        "check": "Native loader call site 0x3BCAE9 found",
+        "passed": true
+      },
+      {
+        "check": "Season setter DL input retained in name query",
+        "passed": true
+      },
+      {
+        "check": "Lua registration search lead available",
+        "passed": true
+      }
+    ],
+    "runtimeTested": false,
+    "note": "Initial 200-row caller query was truncated; exact assertion rerun with1000 limit (579 total)."
+  },
+  "automatedTests": {
+    "command": "python -B -m unittest discover -s tests -v",
+    "observedTests": 46,
+    "passed": true,
+    "scope": "15 structural native index tests, 9 portable semantic catalogue tests and 22 existing portability/setup tests; synthetic PE and temporary files, no game runtime"
+  },
+  "notPerformed": [
+    "Live game/debugger attachment",
+    "Hook/patch installation",
+    "Save reload",
+    "New multiplayer sessions",
+    "Full interprocedural parameter or P-code analysis",
+    "Full review of Stronghold feature archive"
+  ],
+  "localArtifacts": "Raw indexes and decompiler outputs remain ignored under outputPath/native and outputPath/native-decompile. This compact receipt preserves fingerprints, counts and limitations without bundling the executable or complete machine exports."
+}

@@ -154,3 +154,13 @@ The earlier [local save observations](../gameplay/savegames.md) record that zlib
 ## Annomod 3.3.0 offline output and coverage (2026-12-09)
 
 An Anno 1800 infotip patch writes decoded XML even to an output named `.bin`. With `--no-guidranges`, `check --json` can report `summary.complete: false` while `summary.checked` confirms patch execution. See the [CLI workflow and probe scope](../modding-tools/annomod.md#verification-scope).
+
+## Native baseline completeness boundary (2026-12-13)
+
+The [new baseline](../reverse-engineering/baseline/README.md) is operational for discovery and curated contracts, not an exhaustive game-code model. The raw index is bounded to decoded PE unwind ranges; 1,631 ranges stop before their end, indirect targets remain unresolved, and a range need not be a complete source function. The 42 curated dossiers preserve unknown argument, lifetime, unit and caller contracts. A successful integrity check does not close those semantic gaps.
+
+The local Capstone module reports 5.0.7 while Python distribution metadata reports 5.0.9. [The receipt](../reverse-engineering/baseline/validation.json) retains both identities and the extractor hash. Do not silently relabel earlier tool observations. Raw bytes/call-site checks remain independently recorded.
+
+Stronghold provides deeper reconstruction/annotation tooling and many game-specific dossiers. The [transfer register](../reverse-engineering/baseline/stronghold-transfer.json) distinguishes full reading, selected source review and inventory-only entries. A tool/table existing in either project is not proof of populated semantic coverage. Unreviewed Stronghold code and Stronghold-specific runtime facts are not Anno evidence.
+
+Outstanding Anno work includes verified interprocedural parameter propagation, split-function/vtable/callback closure, per-system semantic coverage, complete field storage/lifetime maps, cross-build comparisons and new game/save/MP checks where required. These are research gaps, not unanswered user-permission requests. Existing topic-specific unknowns and historical test qualifications remain in their original audits.

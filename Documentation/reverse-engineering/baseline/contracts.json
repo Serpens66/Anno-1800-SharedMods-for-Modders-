@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": 1,
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "build": "18.4.1412158.165275 (recorded build identity; native hash independently checked)",
+  "created": "2026-12-13",
+  "scope": "curated bounded semantic dossiers from prior audits plus selected static instruction rechecks; not an exhaustive semantic baseline or hook API",
+  "confidenceMeaning": {
+    "confirmed": "bounded role/dataflow supported by cited audit, not a full callable ABI or runtime certification",
+    "probable": "strong inference",
+    "candidate": "search lead only"
+  },
+  "sources": [
+    {
+      "path": "../modloader-startup.md",
+      "sha256": "cad7aea23be6bf43be491e54568e381a915c8fb15d7d9dd44f3385c244a616fe",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../condition-evaluate-textsource.md",
+      "sha256": "ac8e3a7748a1613a2a1fe2bf0fc2e5b91540fab57ccdf48fe0e9d55cf72e87b2",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../object-use-parent-condition-objects.md",
+      "sha256": "d10638f9f8971e680e42de1e7cf51fd2da1293b80106fc96403f02237628705a",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../attack-notification-audit.md",
+      "sha256": "314060e9df14a532ab07d072130ce854af921fd3b36a781c372b4c327f85733d",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../season-and-ecosystem-sandbox.md",
+      "sha256": "6ee16ab5c1941a98fbf8d17d484b34335f9436808175944f7c1e74b7fe3d00e6",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../lua-multiplayer-audit.md",
+      "sha256": "906b5c77aae3d5b819581fa095789fd8ea4eb207c856e47c53dee3110c4248a1",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../lua-binding-catalogue.md",
+      "sha256": "89dc44aaa2249776e3d61afe0a0a563f9645ee0d6e01312beccb200c225c7bf9",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    },
+    {
+      "path": "../native-call-logging.md",
+      "sha256": "a07ae6d406b66dc7c93a22c2d5b48ce82cb3e76c54b80be270f1adceac30145d",
+      "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+    }
+  ],
+  "functions": [
+    {
+      "rva": "0x3b6670",
+      "name": "query_loader_feature_switch",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Queries EnableModLoader; readiness guards can yield unknown 2.",
+      "parameters": [],
+      "returns": {
+        "representation": "integer discriminator",
+        "meaning": "0 disabled, 1 enabled, 2 unknown/readiness guard"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x3b6390",
+      "name": "query_modio_feature_switch",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Queries EnableModio independently of the general loader switch.",
+      "parameters": [],
+      "returns": {
+        "representation": "integer discriminator",
+        "meaning": "0 disabled, 1 enabled, unknown on unresolved readiness"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x3c10c0",
+      "name": "update_mod_startup_state",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "State-driven dispatcher gates shared setup on readiness and online initialization.",
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX at entry",
+          "nativeType": "pointer",
+          "meaning": "mod manager",
+          "unit": null,
+          "transform": null,
+          "unknown": "full object type/layout unknown"
+        }
+      ],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [
+        "manager +0x69 must be nonzero",
+        "state 2 with both switches 1 queues InitModio",
+        "state 2 with loader 1 and online not 1 selects state 4",
+        "state 3 does not invoke shared setup",
+        "entry to states 4/5 invokes common setup; +0x34 prevents repeated entry actions"
+      ],
+      "effects": [
+        "updates manager state; schedules jobs"
+      ],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x3c10e2",
+          "0x3c12ca",
+          "0x3c12d2",
+          "0x3c12da",
+          "0x3c12e1"
+        ]
+      }
+    },
+    {
+      "rva": "0x3bf7c0",
+      "name": "queue_modio_initialization",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Queues the async initialization used when both switches are enabled.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "schedules InitModio"
+      ],
+      "limitations": [
+        "Queue entry is not a completion signal."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x3bf8c0",
+      "name": "run_modio_initialization_job",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Queued initialization can place startup in state 3.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "async callbacks later write completion states 4 or 5"
+      ],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x3c0a90",
+      "name": "setup_shared_mod_loading",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Common setup reached from states 4/5; resolves sources and invokes common patch function.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [
+        "returns on manager +0x62 or general switch not 1",
+        "collects online sources only when both switches equal 1"
+      ],
+      "effects": [
+        "calls patch path then marks initialization attempt"
+      ],
+      "limitations": [
+        "attempt flag +0x62 does not prove a patch pass ran or all consumers completed."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x3bc950",
+      "name": "run_common_mod_patch_path",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Common entry has null-manager and general-switch guards, then invokes integrated loader.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "calls 0xA5160 at 0x3BCAE9"
+      ],
+      "limitations": [
+        "early returns are possible; no full parameter signature recovered."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x3bcae9"
+        ]
+      }
+    },
+    {
+      "rva": "0xa5160",
+      "name": "integrated_loader_patch_pass",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "Integrated loader pass logs start/completion; prototype observation hook targeted this entry.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Live prototype startup observed separately on 2026-12-12; no general ABI or all-input proof."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x23be9b0",
+      "name": "advance_startup_ui_scene",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../modloader-startup.md",
+      "summary": "UI transition to Startup Complete (A) uses separate scene/UI state.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "telemetry then UI transition"
+      ],
+      "limitations": [
+        "No check of mod-manager state/load completion in the inspected decision; full function closure not claimed."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x1927300",
+      "name": "bind_evaluate_textsource_fields",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../condition-evaluate-textsource.md",
+      "summary": "Binds expression, comparison operator and float threshold.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "fields +0x170, +0x178, +0x17C configured"
+      ],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x1af5ef0",
+      "name": "construct_evaluate_textsource_condition",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../condition-evaluate-textsource.md",
+      "summary": "Installs derived vtable 0x51D1228.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x1af61d0",
+      "name": "evaluate_textsource_condition",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../condition-evaluate-textsource.md",
+      "summary": "Evaluates expression then chooses tag/Boolean/float/integer paths.",
+      "parameters": [
+        {
+          "position": 1,
+          "location": null,
+          "nativeType": "condition pointer",
+          "meaning": "configured condition instance",
+          "unit": null,
+          "transform": null,
+          "unknown": "entry register/signature not independently reconstructed"
+        }
+      ],
+      "returns": {
+        "representation": "16-bit local condition result",
+        "meaning": "0 on true and unhandled result; 0xFFFF on Boolean false; outer wrapper can negate"
+      },
+      "branches": [
+        "result tag 4 enters text parsing; other tags take local zero return",
+        "successful Boolean parse returns before comparison fields are fetched",
+        "failed Boolean parse allows float comparison using all five operators",
+        "integer fallback truncates configured float threshold",
+        "unhandled parse returns same local result as true"
+      ],
+      "effects": [],
+      "limitations": [
+        "Historical expressions have not been traced in game; local code result is not proof which route a given TextSource takes."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x1af62e3",
+          "0x1af6347",
+          "0x1af6356"
+        ]
+      }
+    },
+    {
+      "rva": "0x773930",
+      "name": "evaluate_configured_textsource_expression",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../condition-evaluate-textsource.md",
+      "summary": "Produces tagged result consumed by the condition.",
+      "parameters": [],
+      "returns": {
+        "representation": "tagged result",
+        "meaning": "tag 4 is wide-text path in this audit"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Other tags/ownership/full parser ABI remain unclassified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x54e20",
+      "name": "parse_condition_boolean_text",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../condition-evaluate-textsource.md",
+      "summary": "Recognizes exact Boolean spellings and attempts base-10 integer parse.",
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX at entry",
+          "nativeType": "pointer to output storage (at least two writable bytes)",
+          "meaning": "output pair: +0 Boolean value, +1 parse-valid byte",
+          "unit": null,
+          "transform": "pointer saved to RBX; same pointer returned in RAX",
+          "unknown": "full original C++ declaration and object ownership unknown"
+        },
+        {
+          "position": 2,
+          "location": "RDX at entry",
+          "nativeType": "pointer to NUL-terminated 16-bit character sequence or null",
+          "meaning": "text to parse",
+          "unit": "UTF-16 code units in inspected comparisons",
+          "transform": "pointer saved to RDI; inspected caller selects inline/heap wide-string storage",
+          "unknown": "safe readable bound not passed separately; caller must own valid terminated storage"
+        }
+      ],
+      "returns": {
+        "representation": "RAX returns original output-storage pointer; bytes at output +0/+1",
+        "meaning": "output+1 indicates valid parse; output+0 Boolean value is only meaningful when valid; null or failed parsing clears validity without defining value byte"
+      },
+      "branches": [
+        "accepts true/false/True/False",
+        "integer success requires consumed characters and no parser error",
+        "does not require whole string consumption",
+        "null input clears only output +1 and returns output pointer; value byte may retain its previous contents"
+      ],
+      "effects": [],
+      "limitations": [
+        "Entire helper instruction span 0x54E20-0x54FB2 and evaluator caller 0x1AF62A8-0x1AF62D4 independently inspected on 2026-12-13.",
+        "This is a machine-level contract at these sites, not an exported/public callable API or proof of arbitrary caller lifetime/ownership.",
+        "Do not read output value when validity is zero; no input length argument is present in the inspected contract."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x54f7e",
+          "0x54f89",
+          "0x54e2a",
+          "0x54e2d",
+          "0x54e35",
+          "0x54e38",
+          "0x54e7c",
+          "0x54ebc",
+          "0x54f8c",
+          "0x54f8e",
+          "0x54fa4"
+        ],
+        "independentReviewScope": "whole helper span 0x54E20-0x54FB2 plus scoped evaluator caller; raw byte reads and Capstone, compared with Rizin/Ghidra decompilation by main agent"
+      }
+    },
+    {
+      "rva": "0x13cbe70",
+      "name": "evaluate_condition_with_negation",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../condition-evaluate-textsource.md",
+      "summary": "Calls derived evaluator via vtable +0x108, then applies condition negation.",
+      "parameters": [],
+      "returns": {
+        "representation": "condition status",
+        "meaning": "wrapper swaps 0 and 0xFFFF when negate flag set"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Other status meanings not reconstructed."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xa58a40",
+      "name": "collect_action_object_filter_results",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Shared list helper used by stop/move actions; list wrappers can cap MaxObjectCount.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Full callback ABI/context lifetime not reconstructed."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xa5aa80",
+      "name": "collect_parent_condition_or_quest_objects",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Obtains parent condition provider or separate quest fallback and invokes existing object callback.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [
+        "provider interface success calls slot 0",
+        "provider returning empty list remains provider path",
+        "missing provider/context tries separate quest fallback",
+        "no quest outside context can produce no objects"
+      ],
+      "effects": [
+        "walks 16-byte object references; resolves uncached OIDs; invokes action callback"
+      ],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0xa5aad5",
+          "0xa5ac23"
+        ]
+      }
+    },
+    {
+      "rva": "0xa57c90",
+      "name": "resolve_action_parent_condition",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Tries condition references carried by action context.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xa73cd0",
+      "name": "cast_condition_to_object_provider",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "C++ RTTI cast from condition base descriptor 0x5F43780 to provider descriptor 0x5F4DB60.",
+      "parameters": [],
+      "returns": {
+        "representation": "interface pointer or null",
+        "meaning": "provider availability, independent of Boolean success"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xade000",
+      "name": "resolve_object_reference_oid",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Resolves object ID when object-reference cached pointer is empty.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "OID width/manager lifetime and cross-session resolution not a complete API contract here."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xa5ad90",
+      "name": "enumerate_quest_fallback_objects",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Separate quest object-list fallback after provider unavailable.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Not used merely because a valid provider returned an empty list."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x168f460",
+      "name": "provide_ships_in_range_valid_targets",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Copies ValidTargets at condition +0x1D8; these are matching moving ships.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "returns stored result vector"
+      ],
+      "limitations": [
+        "TargetObjects at +0x1C0 are the approached objects, not the same vector."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xa2d080",
+      "name": "provide_quest_pickup_collector",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Returns stored LastCollectorID when present.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Collector may still resolve after pickup; not necessarily the picked-up object."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x1542590",
+      "name": "execute_stop_object_movement",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../object-use-parent-condition-objects.md",
+      "summary": "Consumes shared object-list helper; parent-object flag can supply targets.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "calls 0xA58A40 at 0x15425E8"
+      ],
+      "limitations": [
+        "Combined XML fragment remains untested in game."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x15425e8"
+        ]
+      }
+    },
+    {
+      "rva": "0x8b5b80",
+      "name": "select_and_dispatch_attack_warning",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../attack-notification-audit.md",
+      "summary": "Positive-hit path selects building/ship warning and checks per-record bits.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [
+        "missing source/state/manager can exit before dispatch",
+        "component lookup chooses 501653 or 500694",
+        "tests bit 2 or bit 0; sets corresponding bit after dispatch"
+      ],
+      "effects": [
+        "builds warning payload with GUID, object reference and location"
+      ],
+      "limitations": [
+        "Record reset lifecycle and relation to diplomatic war unresolved."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x8b5e29"
+        ]
+      }
+    },
+    {
+      "rva": "0x950350",
+      "name": "dispatch_notification_payload",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../attack-notification-audit.md",
+      "summary": "Dispatch target reached by the audited attack call with payload pointer in R9.",
+      "parameters": [
+        {
+          "position": 4,
+          "location": "R9 at 0x8B5E29 call site",
+          "nativeType": "pointer to stack record",
+          "meaning": "notification GUID at first DWORD, plus object/location data",
+          "unit": null,
+          "transform": "payload assembled at 0x8B5E02-0x8B5E21",
+          "unknown": "other parameters and full record layout unknown"
+        }
+      ],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Payload contract applies to this caller; arbitrary callers to same target are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x96b5c0",
+      "name": "resolve_notification_asset_and_submit",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../attack-notification-audit.md",
+      "summary": "Direct/queued dispatch paths converge; resolves notification asset and passes object to manager.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x3d09a0",
+      "name": "add_notification_with_match_and_block",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../attack-notification-audit.md",
+      "summary": "AddNotification checks prior-entry virtual match before accepted insertion; registers expiration afterward.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [
+        "virtual match checked at 0x3D0DB0-0x3D0DD1",
+        "after accepted insertion checks runtime duration at 0x3D111B-0x3D113B"
+      ],
+      "effects": [
+        "expiration = native clock value + configured duration"
+      ],
+      "limitations": [
+        "Full equality/matching fields, block expiry lifecycle and actual in-game queue count unresolved; duration unit not independently established by this catalogue."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0xb9ef60",
+      "name": "match_side_notification",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../attack-notification-audit.md",
+      "summary": "Compares several SideNotification fields and calls base matcher.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Full matching criteria remain outside prior audit."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x841a10",
+      "name": "test_active_scenario_internal_type",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Reads active scenario and compares internal type discriminator.",
+      "parameters": [
+        {
+          "position": 1,
+          "location": "ECX in 0x8D5D60 caller",
+          "nativeType": "integer discriminator",
+          "meaning": "internal scenario type",
+          "unit": "enum discriminator",
+          "transform": "1 Silver; 4 Pride; EcoSystem caller uses 0",
+          "unknown": "not ToolOne dataset ID"
+        }
+      ],
+      "returns": {
+        "representation": "Boolean in AL at inspected caller",
+        "meaning": "active scenario matches requested internal type"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d5d60",
+      "name": "resolve_scenario_season_feature",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Tests internal scenario 1 and 4 and resolves hardcoded feature 24831 or 5917.",
+      "parameters": [],
+      "returns": {
+        "representation": "pointer or null",
+        "meaning": "resolved SeasonFeature availability"
+      },
+      "branches": [
+        "missing/unmatched scenario gives no feature"
+      ],
+      "effects": [],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x8d5d64",
+          "0x8d5d69",
+          "0x8d5d79"
+        ]
+      }
+    },
+    {
+      "rva": "0x8d52f0",
+      "name": "set_season_enabled",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Writes enable byte and conditionally updates separate weather-related bit.",
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX",
+          "nativeType": "pointer",
+          "meaning": "Season manager",
+          "unit": null,
+          "transform": null,
+          "unknown": "complete class unknown"
+        },
+        {
+          "position": 2,
+          "location": "DL",
+          "nativeType": "byte Boolean",
+          "meaning": "enabled state",
+          "unit": null,
+          "transform": "stored unchanged to manager +0x4D",
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "writes +0x4D; queries feature; can change weather-related bit"
+      ],
+      "limitations": [
+        "Does not initialize pool, clear queued entries or call effect removal."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": [
+          "0x8d52f9",
+          "0x8d52fc"
+        ]
+      }
+    },
+    {
+      "rva": "0x8d3ab0",
+      "name": "initialize_season_manager",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Derives enabled from feature availability, initializes default pool when no current season and enters selection.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Reload listener invocation for an existing Sandbox world not fully established."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d5340",
+      "name": "select_upcoming_season",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Requires feature/pool, honors pending overrides and successive/random selection.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [
+        "keeps already resolved next entry",
+        "successive ordering uses history; LoopAfterLastSeason controls wrapping"
+      ],
+      "effects": [],
+      "limitations": [
+        "Random selection behavior across peers not validated."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d6f50",
+      "name": "queue_season_override",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Fills/replaces upcoming entry without needing active pool.",
+      "parameters": [
+        {
+          "position": null,
+          "location": null,
+          "nativeType": "asset GUID",
+          "meaning": "requested Season asset",
+          "unit": null,
+          "transform": null,
+          "unknown": "complete native position/register mapping unknown"
+        },
+        {
+          "position": null,
+          "location": null,
+          "nativeType": "unsigned priority",
+          "meaning": "pending override precedence",
+          "unit": "priority",
+          "transform": "larger unsigned priority wins; equal priority prefers earlier queued timestamp",
+          "unknown": "complete argument mapping unknown"
+        }
+      ],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "queues override; promotion occurs at later transition"
+      ],
+      "limitations": [
+        "Lua wrapper checks two integers; does not establish a callable C++ signature."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d3990",
+      "name": "update_season_expiry",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Requires enabled manager and resolved feature; compares simulation time to expiry.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "SetEnabled(false) stops update but is not complete cleanup."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d4e80",
+      "name": "transition_away_from_current_season",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Calls outgoing effect-removal path before trying next promotion.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Getter can retain expired GUID after attempted removal; active GUID alone is not effect proof."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d4f50",
+      "name": "promote_queued_season",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Copies queued season to active, computes end from asset duration and applies effects.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "season audio and passive trade refresh"
+      ],
+      "limitations": [
+        "Measured gameplay modifiers, save reload and multiplayer not validated."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d5af0",
+      "name": "apply_or_remove_season_effects",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Walks SeasonEffect GUIDs and affected-participant mask; dispatches add/remove for resolved participants.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "calls participant effect add/remove sites at 0x8D5C63/0x8D5C6A"
+      ],
+      "limitations": [
+        "Human0 is participant slot shared by Coop peers; mask does not include unrelated Human1 automatically."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x8d30f0",
+      "name": "serialize_season_state",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Serializes pool, timing, current/next and queued seasons, effect cycle, pool-changed flag.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [],
+      "limitations": [
+        "Storage support alone does not establish restoration after Sandbox scenario hot-load."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x78c770",
+      "name": "initialize_area_ecosystem",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Scenario type 0 plus area/session checks seed qualities from feature 667.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "sets area +0x40 active byte and quality entries"
+      ],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    },
+    {
+      "rva": "0x78c870",
+      "name": "update_area_ecosystem",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "summary": "Requires active byte and checks independent pause byte before quality updates.",
+      "parameters": [],
+      "returns": {
+        "representation": "unknown",
+        "meaning": "not reconstructed as a complete ABI contract"
+      },
+      "branches": [],
+      "effects": [
+        "reaches ApplyQualityDeltas at 0x78CBC0"
+      ],
+      "limitations": [
+        "Historical bounded static audit; full ABI and all call sites are not certified."
+      ],
+      "verification": {
+        "semanticBasis": "prior scoped audit",
+        "currentRecheck": []
+      }
+    }
+  ],
+  "fields": [
+    {
+      "owner": "mod manager",
+      "offset": "0x30",
+      "meaning": "startup state",
+      "nativeType": "32-bit integer",
+      "source": "../modloader-startup.md",
+      "confidence": "confirmed",
+      "limitations": "partial field map, not a complete class declaration"
+    },
+    {
+      "owner": "mod manager",
+      "offset": "0x34",
+      "meaning": "previous state used for entry actions",
+      "nativeType": "32-bit integer",
+      "source": "../modloader-startup.md",
+      "confidence": "confirmed",
+      "limitations": "partial field map, not a complete class declaration"
+    },
+    {
+      "owner": "mod manager",
+      "offset": "0x38",
+      "meaning": "general loader switch",
+      "nativeType": "32-bit integer",
+      "source": "../modloader-startup.md",
+      "confidence": "confirmed",
+      "limitations": "partial field map, not a complete class declaration"
+    },
+    {
+      "owner": "mod manager",
+      "offset": "0x3c",
+      "meaning": "online switch",
+      "nativeType": "32-bit integer",
+      "source": "../modloader-startup.md",
+      "confidence": "confirmed",
+      "limitations": "partial field map, not a complete class declaration"
+    },
+    {
+      "owner": "mod manager",
+      "offset": "0x62",
+      "meaning": "initialization-attempt guard",
+      "nativeType": "byte",
+      "source": "../modloader-startup.md",
+      "confidence": "confirmed",
+      "limitations": "partial field map, not a complete class declaration"
+    },
+    {
+      "owner": "mod manager",
+      "offset": "0x69",
+      "meaning": "readiness guard",
+      "nativeType": "byte",
+      "source": "../modloader-startup.md",
+      "confidence": "confirmed",
+      "limitations": "partial field map, not a complete class declaration"
+    },
+    {
+      "owner": "ConditionEvaluateTextSource configuration",
+      "offset": "0x170",
+      "meaning": "TextSourceString bound field",
+      "nativeType": "expression storage, complete representation unknown",
+      "source": "../condition-evaluate-textsource.md",
+      "confidence": "confirmed",
+      "limitations": "offset refers to audited owning object only"
+    },
+    {
+      "owner": "ConditionEvaluateTextSource configuration",
+      "offset": "0x178",
+      "meaning": "ComparisonType",
+      "nativeType": "operator accessor field; full storage declaration unknown",
+      "source": "../condition-evaluate-textsource.md",
+      "confidence": "confirmed",
+      "limitations": "offset refers to audited owning object only"
+    },
+    {
+      "owner": "ConditionEvaluateTextSource configuration",
+      "offset": "0x17c",
+      "meaning": "ComparisonValue",
+      "nativeType": "float",
+      "source": "../condition-evaluate-textsource.md",
+      "confidence": "confirmed",
+      "limitations": "offset refers to audited owning object only"
+    },
+    {
+      "owner": "runtime ObjectFilter",
+      "offset": "0x56",
+      "meaning": "UseParentConditionObjects",
+      "nativeType": "byte",
+      "source": "../object-use-parent-condition-objects.md",
+      "confidence": "confirmed",
+      "limitations": "branch bypasses ordinary GUID/participant/area/session search; not an additive narrowing filter"
+    },
+    {
+      "owner": "ConditionShipsInRange",
+      "offset": "0x1d8",
+      "meaning": "ValidTargets",
+      "nativeType": "vector of object references",
+      "source": "../object-use-parent-condition-objects.md",
+      "confidence": "confirmed",
+      "limitations": "ownership/lifetime complete ABI remains unknown"
+    },
+    {
+      "owner": "ConditionShipsInRange",
+      "offset": "0x1c0",
+      "meaning": "TargetObjects",
+      "nativeType": "vector of object references",
+      "source": "../object-use-parent-condition-objects.md",
+      "confidence": "confirmed",
+      "limitations": "distinct from matching ships"
+    },
+    {
+      "owner": "base notification configuration",
+      "offset": "0x20",
+      "meaning": "NotificationBlockingTime",
+      "nativeType": "duration storage; complete native type unknown",
+      "source": "../attack-notification-audit.md",
+      "confidence": "confirmed",
+      "limitations": "copied to runtime notification +0x70; unit not independently certified"
+    },
+    {
+      "owner": "runtime notification",
+      "offset": "0x70",
+      "meaning": "copied blocking duration",
+      "nativeType": "duration storage; complete native type unknown",
+      "source": "../attack-notification-audit.md",
+      "confidence": "confirmed",
+      "limitations": "must distinguish accepted insertion from upstream dispatch attempts"
+    },
+    {
+      "owner": "Season manager",
+      "offset": "0x4d",
+      "meaning": "enabled",
+      "nativeType": "byte",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "confidence": "confirmed",
+      "limitations": "separate from initialized pool, current/next season and effect state"
+    },
+    {
+      "owner": "Season manager",
+      "offset": "0x340",
+      "meaning": "skip visual updates",
+      "nativeType": "flag",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "confidence": "confirmed",
+      "limitations": "not an overall pause or all-transition suppression"
+    },
+    {
+      "owner": "area EcoSystem",
+      "offset": "0x40",
+      "meaning": "active",
+      "nativeType": "byte",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "confidence": "confirmed",
+      "limitations": "initialization prerequisite, separate from pause"
+    },
+    {
+      "owner": "area EcoSystem",
+      "offset": "0x41",
+      "meaning": "paused",
+      "nativeType": "byte",
+      "source": "../season-and-ecosystem-sandbox.md",
+      "confidence": "confirmed",
+      "limitations": "releasing pause does not initialize subsystem"
+    },
+    {
+      "owner": "parse_condition_boolean_text output record",
+      "offset": "0x0",
+      "meaning": "Boolean result; defined only on valid parse",
+      "nativeType": "byte",
+      "source": "../condition-evaluate-textsource.md",
+      "confidence": "confirmed",
+      "limitations": "new bounded helper/caller recheck recorded in semantic-validation.json; original chapter does not contain this expanded record layout"
+    },
+    {
+      "owner": "parse_condition_boolean_text output record",
+      "offset": "0x1",
+      "meaning": "parse validity; null/failure clears this byte",
+      "nativeType": "byte",
+      "source": "../condition-evaluate-textsource.md",
+      "confidence": "confirmed",
+      "limitations": "output value byte can remain stale on failure"
+    }
+  ],
+  "edges": [
+    {
+      "fromRva": "0x3bc950",
+      "toRva": "0xa5160",
+      "kind": "direct-call",
+      "evidence": "call at 0x3BCAE9",
+      "source": "../modloader-startup.md"
+    },
+    {
+      "fromRva": "0x1af61d0",
+      "toRva": "0x773930",
+      "kind": "documented-expression-call",
+      "evidence": "prior audit expression path",
+      "source": "../condition-evaluate-textsource.md"
+    },
+    {
+      "fromRva": "0x1af61d0",
+      "toRva": "0x54e20",
+      "kind": "documented-parser-call",
+      "evidence": "prior audit Boolean parsing path",
+      "source": "../condition-evaluate-textsource.md"
+    },
+    {
+      "fromRva": "0x13cbe70",
+      "toRva": "0x1af61d0",
+      "kind": "virtual-target",
+      "evidence": "derived target through vtable +0x108, not a direct call edge",
+      "source": "../condition-evaluate-textsource.md"
+    },
+    {
+      "fromRva": "0x1542590",
+      "toRva": "0xa58a40",
+      "kind": "direct-call",
+      "evidence": "call at 0x15425E8",
+      "source": "../object-use-parent-condition-objects.md"
+    },
+    {
+      "fromRva": "0xa5aa80",
+      "toRva": "0xa5ad90",
+      "kind": "fallback-call",
+      "evidence": "quest fallback call at 0xA5AC72",
+      "source": "../object-use-parent-condition-objects.md"
+    },
+    {
+      "fromRva": "0x8b5b80",
+      "toRva": "0x950350",
+      "kind": "direct-call",
+      "evidence": "call at 0x8B5E29; R9 payload",
+      "source": "../attack-notification-audit.md"
+    },
+    {
+      "fromRva": "0x96b5c0",
+      "toRva": "0x3d09a0",
+      "kind": "documented-submit",
+      "evidence": "prior audit resolves asset then invokes manager",
+      "source": "../attack-notification-audit.md"
+    },
+    {
+      "fromRva": "0x8d5d60",
+      "toRva": "0x841a10",
+      "kind": "direct-call",
+      "evidence": "call at 0x8D5D69; internal type 1",
+      "source": "../season-and-ecosystem-sandbox.md"
+    },
+    {
+      "fromRva": "0x8d52f0",
+      "toRva": "0x8d5d60",
+      "kind": "direct-call",
+      "evidence": "call at 0x8D52FC",
+      "source": "../season-and-ecosystem-sandbox.md"
+    }
+  ],
+  "limitations": [
+    "No new game, save/load, rendering capture or multiplayer test.",
+    "Native and archive build correspondence not independently established.",
+    "Missing argument type, register, unit, ownership, or return representation remains unknown.",
+    "Analyst names are labels, not recovered native symbols.",
+    "Instruction assertions establish only their exact local assertions; they do not prove every dossier claim independently."
+  ]
+}

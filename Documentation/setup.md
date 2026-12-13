@@ -38,6 +38,7 @@ Copy [local.example.json](local.example.json) to ignored `local.json` in this fo
 | tools.annomod | Optional annomod executable for Anno 1800 patch testing and mod checks |
 | tools.xmltest | Optional actual Anno 1800 xmltest.exe for historical validation scripts |
 | tools.lua / tools.python | Optional interpreter paths |
+| tools.rizin / tools.sleigh | Optional Rizin executable and matching Sleigh specification directory for targeted native decompilation; see [native baseline](reverse-engineering/baseline/README.md) |
 | workspacePath | Optional root for research scans and historical workspace-relative identities |
 | researchPath | Optional directory containing explicitly obtained upstream research checkouts |
 | sources | Optional map from source identity to local file/directory, e.g. Anno-1800-Mods, SharedMods, notes:HowTo.xml, notes:info.txt, savegameTools |
