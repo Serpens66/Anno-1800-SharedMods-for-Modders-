@@ -8,17 +8,7 @@ The catalogue is incomplete and not every listed member is callable in Lua. Vect
 
 API evidence must distinguish: native script usage, a documented successful Serp test, a command catalogue entry, and an untested experiment. Console completion proves a spelling is exposed in that context; it does not establish multiplayer safety.
 
-The [build-specific Lua binding catalogue](../reverse-engineering/lua-binding-catalogue.md) adds evidence from the executable and a script for inspecting the running Lua state. Use it alongside the older catalogue for registration and native-wrapper leads.
-
 Sources: [Lua basics](https://github.com/anno-mods/modding-guide/blob/main/Scripting/basics.md), [command documentation](https://github.com/anno-mods/modding-guide/blob/main/Scripting/documentation.md), local notes and [runtime contracts](../reference/runtime-contracts.json).
-
-## SetEnablePython in the script manager
-
-**Static evidence, 2026-12-12.** The installed Anno 1800 PC build `v18.4.1412158.165275` (`Anno1800.exe` SHA-256 `b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535`) still binds `SetEnablePython` on `CScriptManagerTextSource`. The Lua wrapper at RVA `0x1589540` accepts one boolean and calls the setter at `0x15895D0`. That setter constructs `[EnablePython(true)]` or `[EnablePython(false)]`. The native receiver recognizes the `EnablePython` token (CRC32 `0xD177B746` at `0x1589A3C`) and stores the boolean in the script manager at `0x1589AA4`. Its constructor initializes that flag to false at `0x75E3A7`.
-
-The text-input dispatch callback at `0x75FDC0`, referenced at `0x15DDE31`, reads the flag. True selects the Python route at `0x15EEE70`, which calls CPython functions including `PyGILState_Ensure` and `PyUnicode_FromString`. False selects the Lua route at `0x15F0CB0`. The setter controls that input path. The audited call does not initialize CPython, start a script file, or expose the historical external loader's `start_script.py` startup behavior. Other script entry points need their own evidence. The binding and dispatch were traced in the installed executable. Switching interpreters and running a subsequent line in the live console were outside this check. [Historical Python startup](../reference/loader-history-and-tests.md#historical-python-startup-versus-development-python)
-
-The switch selects the interpreter for subsequent text input. Each interpreter exposes its registered game bindings. 70 of the 78 public member names on the historical Python `Anno6.Session` list (2020-05-15) are present as functions on `session` in the current Lua runtime dump. Examples include `getSessionGUID` and `getObjectByID`. Eight historical names, including `fireProjectile` and `startDiplomacyMenu`, are absent from this Lua dump. A search for those eight names as null-terminated ASCII and UTF-16LE strings in the executable identified above also returned no hits. The comparison covers one object across two builds. It establishes overlap in exposed names and leaves present-day Python availability and signature equivalence open. [2020 Python runtime dump](https://gist.github.com/suhrmann/0535cff12417be515718132dbb54350c) | [Current Lua runtime dump and provenance](../reverse-engineering/lua-binding-catalogue.md)
 
 ## Identifiers are not interchangeable
 

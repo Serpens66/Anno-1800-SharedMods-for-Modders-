@@ -27,10 +27,6 @@ Research date: **2026-10-03**, Europe/Berlin.
 
 The historical temporary research checkouts were located under `C:/Users/Serpens66/AppData/Local/Temp/anno1800-documentation-research-20261003/`. They are disposable caches, not the permanent documentation. Published claims must link to upstream sources or the original workspace sources, not depend on that temporary directory surviving.
 
-## Reverse engineering sources (2026-12-12)
-
-The [public project review](../reverse-engineering/public-projects.md) records pinned native patch, hook, API and binary-format sources, with the files inspected and the public GitLab search scope. The [tool inventory](../reverse-engineering/tools.md) records separately verified local file presence and links to upstream tool documentation.
-
 ## Historical local source identities
 
 | Source | Treatment |

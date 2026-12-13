@@ -676,7 +676,7 @@ A condition's matched object is not automatically the later action's target. A G
 
 Owner filtering also needs its enabling fields. `ObjectParticipantID` by itself is not an enabled owner check. Reviewed ObjectFilter examples use `CheckParticipantID=1`, including processing-participant cases. `ObjectTargetFilter` has its own settings; inspect both filters for an ObjectPosition check.
 
-`ObjectUseParentConditionObjects` uses a dedicated condition interface in the inspected build. The [native provider list](reverse-engineering/object-use-parent-condition-objects.md) includes `ConditionShipsInRange` and `ConditionQuestPickup` and explains the quest fallback. The object and counter conditions that failed in Serp's tests lack this interface. `MaxObjectCount` is described as a random subset, and the schema does not promise a stable first object.
+`ObjectUseParentConditionObjects` must be checked with the exact condition and action. The object and counter conditions that failed in Serp's tests do not establish a general object provider. `MaxObjectCount` is described as a random subset, and the schema does not promise a stable first object.
 
 Pool support belongs to the consumer. PlayerCounterContextPool and ItemEffectTargetPool worked in some ObjectFilter tests; other consumers required AssetPool. Single-entry pool failures were recorded for ObjectFilter/ActionDeleteObjects, without establishing that all single-entry counter pools fail. Random pool spawning caused desync in recorded MP tests.
 

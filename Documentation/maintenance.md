@@ -11,10 +11,6 @@ Documentation is the maintained source for all readers. There is no parallel por
 5. Update coverage, discrepancies and the index when their scope actually changes. Pending observations can be documented immediately with their uncertainty; documentation does not make them confirmed facts.
 6. Run [read-only documentation checks](tools/README.md) and any additional checks justified by the change. Keep source review, structural checks, offline loader results and game/save/MP tests distinct. Commit/push only when authorized; a local edit becomes available to external chats only after GitHub publication.
 
-## Native baseline maintenance
-
-Keep the existing reverse-engineering topic chapter as the owner of reusable explanations. The curated reverse-engineering/baseline/contracts.json joins bounded function, parameter, field and state claims to those sources; its confidence does not confer a complete callable ABI or a safe memory-write contract. Record independently checked instruction anchors separately from historical semantic and runtime evidence. Preserve the prior source hashes and qualifications. When a chapter or contract changes, deliberately review affected dossiers and build a new local generation rather than silently accepting a stale index. Keep full executable/decompiler projects, serialized machine exports and SQLite under ignored outputPath. See reverse-engineering/baseline/README.md for generation, verification and restore commands, and its Stronghold comparison for deeper facilities that remain future work.
-
 ## When the chat cannot write
 
 Return the target chapter, an exact proposed replacement/addition, source links/identities, evidence status and unresolved questions. Do not claim the repository was updated. Findings from another user's extraction include that user's source versions and test conditions; they do not silently supersede a different build's evidence.

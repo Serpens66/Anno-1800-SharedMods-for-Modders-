@@ -12,7 +12,7 @@ Sources: [Lua basics](https://github.com/anno-mods/modding-guide/blob/main/Scrip
 
 ## Command-specific behavior
 
-The [native Lua multiplayer audit](../reverse-engineering/lua-multiplayer-audit.md#what-the-inspected-commands-do) traces typed game messages for `SetUnlockNet`, `RegisterTriggerForCurrentParticipant` and `SetChangeSkin`, as well as direct mutation paths for commands such as `SetUnlock` and `ForceBuild`. Use the command's effective participant, session and overload when applying those findings.
+Use each command's effective participant, session and overload when applying synchronization findings. A matching name or Net suffix does not establish that a different overload has the same behavior.
 
 | Behavior | Required reasoning |
 | --- | --- |

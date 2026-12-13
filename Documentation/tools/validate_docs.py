@@ -34,7 +34,6 @@ def anchors(text):
 def validate(root=ROOT):
     findings = []
     links = blocks = checked = 0
-    unavailable_local_binaries = 0
     historical_pages = {'reference/sources.md', 'reference/kit-transfer.md'}
     exception_file = root / 'reference/history/format-exceptions.json'
     exceptions = json.loads(exception_file.read_text('utf-8')) if exception_file.is_file() else {}
@@ -78,14 +77,7 @@ def validate(root=ROOT):
             if not resolved.is_relative_to(root.resolve()):
                 findings.append({'file': relative, 'error': 'link escapes Documentation', 'target': target})
             elif not resolved.is_file():
-                # Explicit local-only references are absent from Git downloads.
-                # Keep ordinary links and every path outside this narrow area strict.
-                if (label.startswith('Local-only: ')
-                        and resolved.is_relative_to((root / 'out/native-reference').resolve())
-                        and resolved.suffix.lower() in {'.exe', '.dll'} and not fragment):
-                    unavailable_local_binaries += 1
-                else:
-                    findings.append({'file': relative, 'error': 'missing file', 'target': target})
+                findings.append({'file': relative, 'error': 'missing file', 'target': target})
             elif fragment and resolved.suffix == '.md' and fragment not in anchors(resolved.read_text('utf-8-sig')):
                 findings.append({'file': relative, 'error': 'missing heading fragment', 'target': target})
         for language, source in re.findall(r'^```(\w+)\s*\n(.*?)^```\s*$', text, re.M | re.S):
@@ -97,7 +89,6 @@ def validate(root=ROOT):
             except ET.ParseError as error:
                 findings.append({'file': relative, 'error': 'XML snippet: ' + str(error)})
     return {'text_files_checked': checked, 'internal_links_checked': links,
-            'unavailable_optional_local_binaries': unavailable_local_binaries,
             'xml_blocks_checked': blocks, 'findings': findings,
             'limits': 'Read-only structure/text checks; no source audit, loader, Lua, game/save/MP execution.'}
 

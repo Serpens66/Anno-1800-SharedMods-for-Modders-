@@ -107,7 +107,7 @@ The native layout `132172` also contains `WarningType/WarningType=1` once; the o
 | OperatorType 0 | AND between sibling visibility entries |
 | OperatorType 1 | OR between sibling visibility entries |
 
-These meanings are reverse-engineered observations, not an official complete UI specification. `ExpectedValueInt` is a typed literal: the loader writes an integer. Putting another `[expression]` there is not a supported comparison of two dynamic values. Serp explicitly tested this restriction. `ExpectedValueFloat` and `ExpectedValueBool` likewise have typed binary serialization.
+These meanings are observed format behavior, not an official complete UI specification. `ExpectedValueInt` is a typed literal: the loader writes an integer. Putting another `[expression]` there is not a supported comparison of two dynamic values. Serp explicitly tested this restriction. `ExpectedValueFloat` and `ExpectedValueBool` likewise have typed binary serialization.
 
 ## Observed InfoElement types
 

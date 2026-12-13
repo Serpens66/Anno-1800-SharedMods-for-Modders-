@@ -56,7 +56,7 @@ UI output is a **whole binary file replacement**, not an XML merge patch for ind
 
 `UiDoc` checks its decoder/writer against the original bytes and warns about nonexact files. The upstream guide reports only about **93% of 1800 files** round-trip byte-identically; this is an author report, not a local full-game scan. An unedited document retains original bytes; an edited document uses the binary writer.
 
-The native audit and successful earlier startup/indexing of 4,461 scenes/widgets do not establish edited-file loading, appearance, click behavior, save safety or multiplayer behavior. Upstream explicitly says UI-editor changes have not been loaded by a game; its separate codec experiment is not that test. Before distributing a particular UI, inspect its consumers/references and test the built mod in game.
+The format checks and successful earlier startup/indexing of 4,461 scenes/widgets do not establish edited-file loading, appearance, click behavior, save safety or multiplayer behavior. Upstream explicitly says UI-editor changes have not been loaded by a game; its separate codec experiment is not that test. Before distributing a particular UI, inspect its consumers/references and test the built mod in game.
 
 ## Replacement granularity and possible editor improvements
 

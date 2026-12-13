@@ -11,9 +11,9 @@ Shared mods from other modders: https://github.com/anno-mods/shared-resources
 
 Documentation is the single maintained knowledge base, including setup, practical tools and full topic chapters for local and external chats. Users supply their own extracted Vanilla files. Historical local evidence is summarized inside the folder; original private reports are not required for reading it.
 
-## Native mods
+## Related project
 
-[NativeModBase](NativeModBase/README.md) provides shared Windows x64 hooks for native Anno 1800 mods.
+Reverse engineering and native patching are maintained separately in [Native](../Native/README.md).
 
 ## Code
 1) [xml Anno codesnippets](./CodeSnippets.md)

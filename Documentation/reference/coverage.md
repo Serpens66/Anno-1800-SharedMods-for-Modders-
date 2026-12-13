@@ -23,51 +23,9 @@ This is a working knowledge base, **not yet the fully completed documentation re
 - Missing README destinations have been supplied: foundations, Lua lifecycle/API, multiplayer, infotips/text, CFG/FC and basic recipes. Shared helper implementation chapters and personal-test register are also present.
 - AGENTS.md received only the authorized short entry-point hint, appended without re-encoding existing bytes.
 
-## Reverse engineering addition (2026-12-12)
-
-- The [native investigation and patch workflow](../reverse-engineering/README.md) covers feature audit, target identification, ABI, build checks and rollback verification. The [local tool inventory](../reverse-engineering/tools.md) records tool presence and available version metadata.
-- [Public project findings](../reverse-engineering/public-projects.md) cover historical native patches and hooks, Python interface probing and binary-format research. Five public GitLab projects were screened, with an XML mod retained as a data-level reference. Current-build native behavior, patch execution and rendering capture remain unverified.
-
-- [Shared native hooks](../reverse-engineering/README.md#shared-native-hooks) compare the local Stronghold
-  Script Extender source and record a PE-backed bootstrap candidate and multi-subscriber test design.
-  Anno 18.4 loaded the host through Ultimate ASI Loader. Two observers recorded the same mod-loader pass in game.
-  A live attack-notification event and multiplayer behavior remain unverified.
-- The [attack-notification audit](../reverse-engineering/attack-notification-audit.md) traces the current local PC executable from the positive-hit caller through native GUID selection and the duration-based blocking path. The [logging example](../reverse-engineering/native-call-logging.md) was validated structurally against the executable and tested in CDB with a local control call. Serp subsequently confirmed the repeated warnings outside diplomatic war and reported that the tested XML changes had no effect. Game attachment, the actual queue-insertion count and the native cause remain open.
-
-- The [ConditionEvaluateTextSource audit](../reverse-engineering/condition-evaluate-textsource.md) follows the three schema fields into the runtime evaluator and identifies Boolean and unhandled-result paths that bypass numeric comparison. The historical expressions have not been traced in the game.
-- The [parent-condition object filter audit](../reverse-engineering/object-use-parent-condition-objects.md) identifies nine native object providers, matches the six Vanilla filter flag instances and distinguishes the quest fallback. The proposed XML combination and hook remain untested in the game.
-- The [Lua binding catalogue](../reverse-engineering/lua-binding-catalogue.md) records 3,210 direct C-function sites, 376 named C-closure registrations, 367 field assignments followed by a C closure, and 7,901 other field assignments for the audited executable. Serp's live dump captured 3,581 C-function paths. Lua wrapper checks and native signature metadata are marked separately in the generated comparison. Coverage for dynamic getters, all Lua states, and full argument contracts remains open.
-- The [native Lua multiplayer audit](../reverse-engineering/lua-multiplayer-audit.md#multiplayer-status-for-the-live-dump) maps all 3,590 callable dump paths to the TSV and records 238 scoped message paths, 177 without `Net`. The follow-up traces forwarded item-container, game speed, upgrade, diplomacy and session messages. Client entry-point behavior and multiplayer outcomes use existing tests. Unresolved Lua paths remain marked and transport coverage is partial.
-
-- The [integrated modloader startup audit](../reverse-engineering/modloader-startup.md) traces the startup gates, async mod.io dependency, common load pass and independent UI marker in the PC build. The state actually reached during the recorded failed start remains unobserved.
-
-- [Season and EcoSystem in Sandbox](../reverse-engineering/season-and-ecosystem-sandbox.md) traces the native scenario predicates and initialization paths against the scenario assets and Lua bindings. ToolOne scenario-context switches and manually queued seasons now have live single-player Sandbox evidence. The follow-up traces native Season promotion, its pool and effect consumers, and the original scenarios' broad asset overrides. The multiplayer follow-up identifies a native ToolOne hot-load rejection for an active multiplayer world under the ordinary helper state and traces Season's scenario-dependent selection and participant mask. Automatic Sandbox progression, measured gameplay modifiers, EcoSystem regeneration, save reload and live multiplayer behavior remain open.
-
-## Native game-code baseline (2026-12-13)
-
-- [Baseline entry and queries](../reverse-engineering/baseline/README.md) join the existing feature audits to a portable semantic catalogue and a reproducible local PE/Capstone index. [Game-system dossiers](../reverse-engineering/baseline/game-systems.md) explain function/parameter/field/state relationships. The [Stronghold comparison](../reverse-engineering/baseline/stronghold-methodology.md) transfers reviewed methodology without transferring Stronghold game semantics.
-- The current native hash matches the earlier Anno 18.4 audits. The local generated index contains 279,487 exception/unwind code ranges, 20,092,095 decoded instructions, 1,630,702 call/external-jump/indirect-transfer records, 921,222 RIP references and 745 imports. These are structural records, not counts of understood functions. 1,631 ranges have an undecoded tail (2,909,925 bytes); indirect targets, leaf routines and protected/dynamic code coverage remain incomplete.
-- The maintained catalogue contains 42 bounded function dossiers, 20 field records and ten typed semantic relationships. The local index also imports 3,953 hash-matched Lua registration leads as candidates, separate from the curated semantic claims. Empty parameter lists do not establish zero arguments.
-- Rizin 0.8.1 with the matching Ghidra/Sleigh plugin produced targeted disassembly and pseudocode for five functions. Instruction/caller checks establish the Boolean parser's output/validity record and independently expose the Season setter's DL input omitted from the inferred decompiler prototype. No new runtime behavior is claimed.
-- [The validation receipt](../reverse-engineering/baseline/validation.json) records generation/input/export fingerprints, 35 instruction anchors, 306 semantic/source/byte integrity checks, six real-index query assertions and 46 passing automated tests. Raw-index verification includes the installed executable hash and full serialized-record/SQLite consistency. Capstone module and distribution report different version strings; both are preserved. No new game/save/multiplayer test or full interprocedural semantic reconstruction.
-- [Stronghold provenance](../reverse-engineering/baseline/stronghold-transfer.json) identifies 43 reviewed source records and a 63-file Script Extender reverse-engineering inventory. Large game-specific headers/projects and the full historical feature archive remain explicitly outside completed review. Deep P-code/memory slicing, automated vtable closure, version diffs and transactional semantic-project annotation are continuation work, not implemented capabilities of the initial Anno index.
-- README, documentation instructions, native audit guidance, maintenance and tool/setup navigation now link the baseline. Raw generated data remains under ignored outputPath; portable dossiers, tools and compact receipts are maintained here. No commit, publication, game installation or native patch was performed.
-
-## Native systems continuation (2026-12-13)
-
-- Four original static audits add [unlock scope/state](../reverse-engineering/unlock-state.md), [pause/speed/clock settings](../reverse-engineering/simulation-clock.md), [area/meta storage](../reverse-engineering/economy-storage.md) and [message framing/context/consumption](../reverse-engineering/meta-message-pipeline.md). They follow complete bounded parameter/state chains with explicit alternative/error branches and outside-scope frontiers. No whole-system or runtime certification is implied.
-- The catalogue grows from 42 to 113 function dossiers,20 to 64 fields and10 to 91 typed relationships. New receipts contain 283 native byte assertions, including data/vtable observations; the initial 35 assertions remain unchanged. The source join includes current owning XML/schema/default/dataset definitions where the native claim depends on them.
-- The new code-level conclusions include GUID-keyed lock state and its absent-node predicate; request/current/remembered speed with explicit multiplayer policy; AddAmount's two overloads/four message variants and storage clamps; and local message staging distinct from transport or gameplay success.
-- The raw query tool retains exact incoming edges for leaf entries without unwind ranges and explicitly withholds outgoing-body completeness. The portable verifier supports independently pinned audit receipts and manually reviewed code-span hashes. Initial native generation and validation receipts remain historical; a new generation incorporates the extended catalogue.
-- Open: entitlement/default seeding and lock persistence; complete clock/tick integration and requester lifecycle; storage/capacity/negative-gate initialization and special-counter consumers; transport/context-map/observer lifecycle. No game/save/multiplayer execution or native patch in this continuation.
-
 ## In-game automation groundwork (2026-12-12)
 
 - [The automation workflow](../workflow.md#local-in-game-automation-groundwork) records Ubisoft Connect and game log milestones plus an inactive-desktop control test. A subsequent live launch with Ubisoft Connect already running reached game startup on the input desktop. A direct `Anno1800.exe` launch with an already-running Connect session reached the main menu on the inactive desktop. A named single-player fixture was loaded on that desktop using window-targeted messages and screenshot checks. The game rewrote the profile's session backup. An unattended runner and simulation assertions remain unverified.
-
-## Script manager interpreter selection (2026-12-12)
-
-- [The SetEnablePython audit](../lua/api-and-timing.md#setenablepython-in-the-script-manager) follows the installed PC build's Lua binding, native flag and Python/Lua text-input dispatch. Live switching and other script entry points remain unverified.
 
 ## Trigger-topic addition (2026-10-03)
 
@@ -206,46 +164,3 @@ For runtime behavior, preserve the original test's limits. Offline XML/Lua check
 ## Annomod CLI (2026-12-09)
 
 - Added the [Anno 1800 Annomod workflow](../modding-tools/annomod.md) for asset inspection, patch tests, dependency ordering, mod diagnostics, extraction and packaging. Tested Windows x64 3.3.0 against the local Vanilla asset database and infotip archive. Verified an include and prepatch-dependent diff, checked versus skipped patch execution, warning exit status, and 556 appended RefGuid values in decoded output. Game and multiplayer behavior remain unverified.
-
-## Native parameter/state-chain continuation (2026-12-13)
-
-[The lifecycle continuation](../reverse-engineering/baseline/README.md#parameter-and-state-chain-continuation) adds targeted Rizin/Ghidra and independent Capstone/byte audits for timer-to-tick integration, storage initialization/capacity rebuild, unlock lifecycle/telemetry and trigger registration. Read the [chain register](../reverse-engineering/baseline/state-chains.md) for precise closed versus partial boundaries. Native identity and current relevant schema/default/template/dataset/asset hashes are pinned per audit. Historical sources and validation receipts are retained; later corrections are additive follow-ups.
-
-New portable `chain` queries expose ordered function endpoints, resolved parameters and remaining state/lifetime frontiers. Exact byte/source integrity, bounded semantic tracing and runtime acceptance are separate evidence categories. No new game/save/multiplayer run was performed.
-
-## Four native frontier continuations (2026-12-13)
-
-[Current chain coverage](../reverse-engineering/baseline/state-chains.md) now includes the ordinary-area auxiliary map's actual reader/clear/meta forwarder and resolved synchronous context traversal. The selected storage chain is closed-static. Two unlock chains add concrete owners, selector bootstrap callbacks, VisibleWhenLocked list consumers and outer component-to-map codecs; a trigger chain adds creator/index/runtime/evaluation/action/common-serialization links. These three retain their remaining world bootstrap, outer save/version/graph or active-result boundaries.
-
-The catalogue contains 235 function dossiers, 164 fields, 182 typed relationships and 11 chains (8 closed-static, 3 partial-static). [The separate receipt](../reverse-engineering/baseline/validation-frontiers-20261213.json) records verification and preserves earlier source/receipt hashes. Current chains retain queryable history snapshots. No new game/save/MP execution or publication is implied.
-
-## Reusable engine and scripting foundation (2026-12-13)
-
-[The five-domain platform map](../reverse-engineering/baseline/platform-overview.md) covers object/component lifecycle, event/update/callbacks, serialization/restoration, modifier/effect configuration and command/multiplayer context. [The depth register](../reverse-engineering/baseline/platform-coverage.json) records deliberate benefit/cost choices. New native audits deepen full-OID/context lookup, existing Lua path compilation, CPython bootstrap/publication/execution, selected Python event-list subscription/invocation/removal and an AdditionalOutput config-reader chain. Existing local codecs, clock and scoped command audits supply the remaining cross-system map; no whole-game completeness is claimed.
-
-The catalogue now holds 323 functions (including twenty tiny new event-selector thunks), 211 fields, 251 typed relationships and 36 evidence-qualified access entries. The [forty-property index](../reverse-engineering/baseline/property-families.json) is schema inventory, not forty native modifier implementations. [The separate validation receipt](../reverse-engineering/baseline/validation-platform-20261213.json) preserves prior source/receipt hashes and records new checks.
-
-The installed Python component and current code wiring establish a real existing route, not a proven live switch/restore or universal API. Passive metadata tooling avoids native getters; runtime, payload/lifetime and MP acceptance remain explicit. The context-table count is corrected from 32 to 64 through additive evidence/history. No deployment, native invocation, new game run, save write or publication was performed.
-
-## Cross-build inventory and structural comparison (2026-12-13)
-
-- [The supplied-build comparison](../reverse-engineering/build-comparison.md) covers every file in both aligned Bin trees and the duplicate loose EXE: 26 shared identical files, two differing shared names, two Ubisoft-only and three supplied-only files. The supplied active loader identifies as UplayR2Unlocker; unchanged official Steam provenance is not established.
-- Both EXEs have 374 common named exports, but 362 RVAs move. Only nine of 323 32-byte dossier entry probes and 25 of 1572 historical receipt byte checks match at their prior RVA in the supplied image; all 1572 match the installed baseline. Counts describe static byte evidence, not migrated functions. Semantic cross-build audits, assets outside Bin, game/save/MP acceptance and cleanup remain pending.
-
-## Python function, event and binding continuation (2026-12-13)
-
-Added current [function/signature comparison](../reverse-engineering/python-function-surface.md), [selected event payload/converter contracts](../reverse-engineering/python-event-payloads.md), [XML/file entry routing](../reverse-engineering/script-entry-routing.md) and [actual binding machinery with a separate extension design](../reverse-engineering/script-binding-extension.md). Current native registrations supersede old predefinitions as an inventory source; scoped Lua absence and dynamic lookup remain qualified. The camera payload is an owned eight-byte scalar copy with signed fields; session public fields and object-event converter coverage remain unresolved. `.py` file routing is statically reachable independently of the text-input flag, without a shipped Python XML example or a live test.
-
-The [continuation validation](../reverse-engineering/baseline/validation-python-api-20261213.json) preserves previous pins and records exact native/source checks, fresh decompiler observations and structural tests. No game, save, multiplayer, hook installation or publication was performed.
-
-## NativeModBase preventive review checklist (2026-12-13)
-
-- Added [native safety and release gates](../reverse-engineering/native-safety.md), required by NativeModBase/AGENTS.md and linked from the host README and reverse-engineering workflow. Covers identity, native layout/ABI, hook/thread/error/rollback behavior, initialization publication, module/cache/save lifecycle and a verification matrix. Source-reviewed existing safeguards and pending host checks are explicit. Documentation only: no code change, build, game, save or multiplayer test.
-
-## Supplied Steam binary follow-up for shared patching (2026-12-13)
-
-[The replacement-file analysis](../reverse-engineering/build-comparison.md#replacement-file-follow-up-and-a-shared-patch-design-2026-12-13) confirms the same vendor-signed Steam EXE and restored original Ubisoft loader. The 363-entry discovery pass finds 254 equal normalized individual unwind ranges; one is rejected by eight mismatched string references, leaving 253 structural leads. Bounded complete spans of the current loader/attack observation boundaries were compared, including seven caller fragments and the profile-specific return guard. A shared DLL with exact per-build profiles is a development recommendation; host activation, full transitive contracts, Steam runtime/game/save/MP and general feature migration remain unverified. Historical receipts are unchanged.
-
-## Separate workstreams and retained native sources
-
-The main index now routes ordinary XML/Lua/assets/resources modding separately from native EXE/DLL reverse engineering and patching, with distinct setup, workflow and validation/tool entry points. The existing feature audit remains mandatory within its applicable scope. [Current native references](../reverse-engineering/local-references.md) point to the retained workspace Steam files; both SHA-256 values were rechecked after the temporary source was deleted. Historical receipts remain unchanged. This is documentation/source-location maintenance, not a new game or native runtime test.

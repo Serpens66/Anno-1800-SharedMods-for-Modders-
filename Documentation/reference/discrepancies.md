@@ -121,15 +121,15 @@ Q009 follow-up, 2026-10-25: Campaign 1.022 includes the bounded current-source c
 
 ## Repeated attack side notifications (2026-12-12)
 
-The native hit path chooses the ship and building warnings. The notification manager reads `NotificationBlockingTime` and creates a timed blocking entry used for a later matching request. Serp confirmed the in-game warning spam outside diplomatic war and reported that the attempted XML edits had no effect. The exact edits and test setup were not supplied. The native cause and the exact number of queue insertions remain open. [Attack-notification audit and source fingerprints](../reverse-engineering/attack-notification-audit.md)
+Serp confirmed repeated in-game warning notifications outside diplomatic war and reported that the attempted XML edits had no effect. The exact edits and test setup were not supplied. No general XML fix is established by that observation.
 
 ## ConditionEvaluateTextSource numeric comparisons (2026-12-12)
 
-The audited evaluator contains all five schema operators. Boolean conversion runs first and also accepts integer prefixes, with zero becoming true and nonzero false. An unhandled result has the same local return as true. Both paths can skip the numeric comparator. The specific historical expressions have not been traced in the game and retain their original evidence status. [Native evaluator audit](../reverse-engineering/condition-evaluate-textsource.md)
+Serp observed constant true and constant false for particular expressions. The result types and effective comparison behavior of those expressions remain unverified in a matching game test; do not treat the condition as a generally reliable numeric comparator.
 
 ## Save component zlib member coverage (2026-12-12)
 
-The earlier [local save observations](../gameplay/savegames.md) record that zlib accepts trailing bytes and the final length matched the output in the inspected components. The public Anno 1800 decoder handles consecutive zlib members via `unused_data` and describes an empty member followed by the decoded length. A single-member decode can finish successfully before reaching subsequent payload members. For new evidence, check consumed members and aggregate decoded length against that component's footer. The older samples were not reprocessed in this review. [Public format notes and decoder](../reverse-engineering/public-projects.md#binary-formats-as-leads-for-native-analysis)
+The earlier [local save observations](../gameplay/savegames.md) record that zlib accepts trailing bytes and the final length matched the output in the inspected components. The public Anno 1800 decoder handles consecutive zlib members via `unused_data` and describes an empty member followed by the decoded length. A single-member decode can finish successfully before reaching subsequent payload members. For new evidence, check consumed members and aggregate decoded length against that component's footer. The older samples were not reprocessed in this review. [Savegame decoding and limits](../gameplay/savegames.md#decompress-the-components)
 
 ## Anno Toolbox 0.1.2: cross-game scope and incomplete instructions (2026-11-16)
 
@@ -154,77 +154,3 @@ The earlier [local save observations](../gameplay/savegames.md) record that zlib
 ## Annomod 3.3.0 offline output and coverage (2026-12-09)
 
 An Anno 1800 infotip patch writes decoded XML even to an output named `.bin`. With `--no-guidranges`, `check --json` can report `summary.complete: false` while `summary.checked` confirms patch execution. See the [CLI workflow and probe scope](../modding-tools/annomod.md#verification-scope).
-
-## Native baseline completeness boundary (2026-12-13)
-
-The [new baseline](../reverse-engineering/baseline/README.md) is operational for discovery and curated contracts, not an exhaustive game-code model. The raw index is bounded to decoded PE unwind ranges; 1,631 ranges stop before their end, indirect targets remain unresolved, and a range need not be a complete source function. The 42 curated dossiers preserve unknown argument, lifetime, unit and caller contracts. A successful integrity check does not close those semantic gaps.
-
-The local Capstone module reports 5.0.7 while Python distribution metadata reports 5.0.9. [The receipt](../reverse-engineering/baseline/validation.json) retains both identities and the extractor hash. Do not silently relabel earlier tool observations. Raw bytes/call-site checks remain independently recorded.
-
-Stronghold provides deeper reconstruction/annotation tooling and many game-specific dossiers. The [transfer register](../reverse-engineering/baseline/stronghold-transfer.json) distinguishes full reading, selected source review and inventory-only entries. A tool/table existing in either project is not proof of populated semantic coverage. Unreviewed Stronghold code and Stronghold-specific runtime facts are not Anno evidence.
-
-Outstanding Anno work includes verified interprocedural parameter propagation, split-function/vtable/callback closure, per-system semantic coverage, complete field storage/lifetime maps, cross-build comparisons and new game/save/MP checks where required. These are research gaps, not unanswered user-permission requests. Existing topic-specific unknowns and historical test qualifications remain in their original audits.
-
-## Additional native audit frontiers (2026-12-13)
-
-The [four system audits](../reverse-engineering/baseline/README.md#expanded-game-system-audits) extend the catalogue to 113 functions/64 fields/91 relationships; the earlier42-function paragraph records the initial generation. New byte evidence is separately pinned rather than replacing that generation's receipts.
-
-- Unlock raw-map truth is not the complete high-level policy result. Entitlement helpers, default-state seeding and persistence remain unresolved. Scope routing is asymmetric; this alone is not a defect.
-- Pause state 2 has clock-setting behavior, while PausedInMenu requests state 1 with a different flag. Do not equate name, enum and factor. Full physical tick/clock and save/MP behavior remain unverified.
-- Product/CanBeNegative has not been traced into the native record gate. Generic capacity clipping does not describe the area special-list counter's final consumer or every derived area class.
-- Message recognition is not command success. Local single-player staging is not the multiplayer transport; metadata configuration, slot map and context restoration must remain part of the target contract.
-- Leaf functions can lack unwind records. Exact call targets and independently reviewed spans remain evidence; absence from the raw range index is not evidence that a reader/consumer does not exist.
-
-## Native lifecycle frontier refinement (2026-12-13)
-
-The preceding additional-audit bullets describe the earlier continuation. [The next bounded audits](../reverse-engineering/baseline/state-chains.md) refine them:
-
-- CanBeNegative now reaches config +0x28 and the initialized record gate +0x50; ordinary Warehouse capacity rebuilding reaches the final current clamp. Special auxiliary storage counters still lack a closed later consumer/flush.
-- Clock units, frame interpolation and 100 ms simulation commits are traced. Direct GameClock levels differ from PauseManager states; complete scheduling, alternate writers, context initialization and save/MP remain open.
-- Unlock default flags, raw visibility/unpack and typed restoration are traced locally. The +0x168/+0x180 change vectors are TrackingManager telemetry, not established UI notifications. Complete scope bootstrap, VisibleWhenLocked, entitlement and outer persistence remain open.
-- Trigger XML restart reaches native removal/re-registration calls. Serp's observed no-op while active remains accepted: static control flow alone does not establish matching keys/index membership, effective subclass reset or the visible result. Other creators, evaluation/action lifetime and save restoration remain open.
-
-Each finding has separately pinned evidence and function follow-ups; the old receipts retain their original scope.
-
-## Four native frontier refinements (2026-12-13)
-
-The previous lifecycle frontier paragraph is further refined by [the new chain audit](../reverse-engineering/baseline/state-chains.md):
-
-- The selected special-storage counter reader/flush/forward edge is now closed. Source maps clear before actual stock acceptance and clipped/rejected deltas are not restored; outer cadence and alternate implementations remain excluded.
-- VisibleWhenLocked now has actual list readers, not an inferred state-1 initializer. Participant seed callbacks/selector construction are traced; complete world/initial-asset event order remains open.
-- Concrete unlock component vtables and UnlockData/Data selector records reach the typed GUID/state codecs. A selected map clear is not a whole-selector-vector clear; outer dispatch, save/version envelopes and runtime reload remain open.
-- Both inspected trigger key formatters use AutoRegister%d_%d. The older zero-ordinal inference is unsupported by the actual two-placeholder literal/argument flow. Concrete trigger update/action/index/serialization links are traced, while other creators, full scheduler/restoration and Serp's active XML restart result remain unresolved.
-
-Earlier receipts are unchanged; current-chain history and function follow-ups preserve the original claim and identify the new evidence.
-
-## Platform and existing Python boundary refinements (2026-12-13)
-
-[The reusable platform audit](../reverse-engineering/baseline/platform-overview.md) refines the following points:
-
-- Python is not merely legacy binding metadata in this image: a constructor-bound lifecycle calls CPython bootstrap; real modules/instances and selected event subscriptions/callables are wired. Live input switching/restoration, all file-entry routes, overloads, lifetime, teardown and MP remain distinct untested boundaries.
-- Python event property access can register a native listener. Empty-list emission can detach it, so appending to a retained list alias does not necessarily re-arm it. Passive inventory must leave descriptors unevaluated.
-- ADE000 validates a cached identity/context and uses mask 0x7F; that is not an established universal IsAlive or ownership contract. Another Session lookup uses mask 1. Cached pointers require initialized owners and safe lifetime.
-- The inspected context table contains 64 eight-byte slots over +0x48..+0x248, independently confirmed by the 0x3F indexed getter. The historical 32-slot statement was a counting error; the synchronous traversal conclusion remains valid. Old chapter/receipt bytes are retained; current chain history and function follow-ups carry the correction.
-- AdditionalOutput config getters use a zero-based index and can return fallback zero. They read configured item/buff values, not effective live-factory production or universal effect stacking.
-
-Current access classifications and the [coverage/depth register](../reverse-engineering/baseline/platform-coverage.json) preserve what was actually traced versus deferred. No new runtime or multiplayer acceptance is inferred from a green integrity check.
-
-## Supplied Steam reference is modified (2026-12-13)
-
-[The local comparison](../reverse-engineering/build-comparison.md) confirms Steam API imports but also a self-identified UplayR2Unlocker replacing the active Ubisoft loader. Storefront alone cannot explain or authenticate this file set. The small EXE size difference does not establish interchangeable native addresses: most exports and existing probes differ at their old RVAs. Full function migration remains pending, as does the user decision to continue with this supplied build or first obtain a clean Steam reference. Historical Ubisoft baseline evidence remains valid for its original hash.
-
-## Python comparison and payload refinements (2026-12-13)
-
-- [Current function registration](../reverse-engineering/python-function-surface.md) shows substantial Game/Session parity with Lua. GameObject dynamic `__index` lookup makes passive-capture absence inconclusive; a Python name alone is not a new game capability.
-- [File dispatch](../reverse-engineering/script-entry-routing.md) is independent of `SetEnablePython`: lower-case `.lua` selects Lua and other extensions select Python. Actual packaged `.py` execution, path policy and the forwarded option's meaning remain untested/unclosed.
-- [Camera payload](../reverse-engineering/python-event-payloads.md) closes `cameraSequenceID` signed32 and `islandID` signed16 and a copied eight-byte snapshot. The adjacent producer float is not a registered Python property. Earlier raw-prefix evidence is retained.
-- Registered SessionLoadedContext/SessionEnteredContext classes have no public field-binding chain in the inspected Anno6 registration. Do not copy Lua `.sessionGUID` into Python by analogy. The object-built RTTI converter registration remains unresolved; a native getter/subscription does not establish successful event delivery.
-- [The Lua named-field helper](../reverse-engineering/script-binding-extension.md) takes a TValue pointer, not the public lua_setfield integer stack index. Python typed descriptors and original import cells are not a certified arbitrary invocation/install API. Extension architecture remains a proposal with explicit lifecycle/authority frontiers.
-
-## Steam reference follow-up resolves the active-loader concern (2026-12-13)
-
-The [follow-up](../reverse-engineering/build-comparison.md#replacement-file-follow-up-and-a-shared-patch-design-2026-12-13) replaces the earlier pending choice: the active loader now matches Ubisoft, and Windows validates both EXE signatures. The Steam EXE hash itself did not change; the original address differences remain. Residual unlocker files persist without evidence of use. A unique full normalized speed-field candidate was rejected because it references unrelated influence field names: signature uniqueness is not semantic identity. Existing NativeModBase remains Ubisoft-only; no Steam runtime support is claimed from the mapped observation boundaries.
-
-## Temporary Steam source retired after verified retention
-
-The temporary source directory is now deleted by the user. [Current workspace references](../reverse-engineering/local-references.md) replace it for new work; their hashes still match the comparison. Earlier directory/presence statements are historical. The two-file archive cannot reproduce a full directory inventory. Ordinary modding and native reverse engineering/patching now have explicitly separate navigation and workflows; an XML/resource patch is not a machine-code patch.

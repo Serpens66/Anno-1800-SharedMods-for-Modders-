@@ -114,12 +114,6 @@ Local source anchors: properties-toolone.xml `//Property[Name='FactoryBase']`, `
 
 There is no requirement to read unrelated game systems for a small change. There is a requirement to follow every relevant part of the selected feature's contract; expand the audit when the proposed change introduces another system.
 
-## Native control, parameter and state closure
-
-When the feature depends on game-code behavior, extend the audit through the [native baseline](../reverse-engineering/baseline/README.md) and [contract worksheet](../templates/native-contract.md). Follow all relevant entry points, callers/callees and decision branches, including empty, invalid, error and fallback paths. Trace parameter origin, order, native type/width, signedness, unit, identifier/index basis, transformations and return/out values to their actual use. Include manager/pointer bases, field offsets, upstream writers and downstream readers, normalization, deferred work and terminal states. A plausible function, isolated call site or callgraph path does not close this chain.
-
-Before a dependent implementation, report the module hash, audited functions/RVAs and confidence, parameter/state flow, relevant branches and any remaining uncertainty. Selected historical instruction checks do not certify every path in a current feature request. If static evidence cannot resolve a required contract, retain the unknown and design an observation that can distinguish the alternatives; do not make a presumed enum/range/state an exclusion filter for the very data being investigated. Reopen an audit if later evidence reveals an omitted relevant path.
-
 ## Two different times at which data is combined
 
 ModOps operate on serialized XML before the game resolves template/default/base inheritance. XPath therefore sees explicit nodes in the patched document. A value may exist in the effective game asset while being absent from that asset's XML. A `replace` targeting that absent node cannot change it; merge into an existing suitable parent to introduce an override.

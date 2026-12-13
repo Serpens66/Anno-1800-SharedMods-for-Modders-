@@ -29,23 +29,3 @@ Run evaluator scripts only after the relevant feature audit. Anno 1800's actual 
 The `build_*`, `complete_*`, `finalize_*`, `integrate_*`, `link_*`, `make_*`, `record_*`, `review_ledger.py` and `reconcile_*` scripts are historical authoring utilities. Some intentionally rewrite chapters/ledgers and contain dated user-answer logic. Do not run them as validation or automatic maintenance; review their entire intended diff before deliberate use. In particular, a recorded test result must not be regenerated from a script's constant claim.
 
 For XML/trigger/Lua reader scenarios and the one-time migration checks, see [consolidation](../reference/consolidation.md). Those checks are not game, save or multiplayer tests. Existing offline results remain in [offline validation](../reference/offline-validation.md).
-
-## Native reverse-engineering tools (separate workflow)
-
-The following tools analyze native binaries/contracts and support the [native workflow](../reverse-engineering/README.md). They are not prerequisites for ordinary XML/Lua/resource modding. Use the [retained reference registry](../reverse-engineering/local-references.md) for current Steam inputs; the temporary download tree is gone.
-
-### Native machine-code baseline
-
-Use [the baseline instructions](../reverse-engineering/baseline/README.md) for native_baseline.py build/stats/search/function/callers/callees/verify/restore and targeted decompile_native.py exports. Building uses the existing pefile and Capstone environment; Rizin/Ghidra is optional for targeted decompilation. All raw output and the disposable SQLite index remain under ignored outputPath. The curated catalogue and source chapters stay readable without these tools. This is native structural and semantic-source validation, not a game/save/multiplayer test.
-
-### Curated state-chain queries
-
-`python tools/native_contracts.py chain clock` (or `chain unlock`, `chain storage`, `chain trigger`) reads the portable curated register without native tools. `stats`, `function`, `field`, `edges`, `search` and `gaps` remain available. Chains retain their boundary, ordered function phases and unresolved consumers. A function's additive `followups` preserve later corrections next to its original source. Refined chains retain a `history` snapshot of the previous boundary, status, phases and remaining frontiers. Verification checks the historical source pin, phase dossiers and previous-catalogue fingerprint; queries return current and historical scopes together. See [the state-chain guide](../reverse-engineering/baseline/state-chains.md).
-
-### Existing-script access and passive Python discovery
-
-`python tools/native_contracts.py access ObjectBuilt` searches the curated access register using only the standard library. Results keep exposure category, audited target dossiers, context/lifetime/error/MP unknowns and a separate runtime-tested flag. `stats`, `search` and `gaps` include the access register. An exposed name is not a complete callable ABI or permission to invoke an arbitrary native address.
-
-[The platform guide](../reverse-engineering/baseline/platform-overview.md#discover-names-without-activating-event-getters) explains `dump_python_bindings.py`. It defines Python-3.5-syntax helpers for an already selected game interpreter; it performs no automatic game import, getter evaluation or command call. An explicit call writes only the selected metadata output. Use a fresh capture filename. Offline tests verify descriptor/proxy avoidance, bounded discovery and syntax; actual in-game execution was not performed.
-
-The targeted native exporter now recognizes both fcn and PE-named sym decompiler definitions. Named-function/disassembly/diagnostic/timeout cases are tested. Historical rejected or timed-out exports remain historical; accepting a fresh export does not rewrite an older receipt.
