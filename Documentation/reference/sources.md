@@ -4,6 +4,22 @@ Current entry point: [README](../README.md); [setup](../setup.md) uses each user
 
 Research date: **2026-10-03**, Europe/Berlin.
 
+## Public workspace locators (verified 2026-12-13)
+
+These current public entry points complement the dated source identities below. A moving branch link is for navigation; it does not certify that an inspected local/bundled copy equals that branch. Keep exact commit/file/line links for evidence. The separately maintained related project is linked from the repository README.
+
+| Local workspace name | Public repository | Default branch / useful entry |
+| --- | --- | --- |
+| `SharedMods` | [SharedMods](https://github.com/Serpens66/Anno-1800-SharedMods-for-Modders-) | [Knowledge base](https://github.com/Serpens66/Anno-1800-SharedMods-for-Modders-/blob/main/Documentation/README.md), `main` |
+| `Anno-1800-Mods` | [Serp's mods](https://github.com/Serpens66/Anno-1800-Mods) | [Recommended mods](https://github.com/Serpens66/Anno-1800-Mods/tree/master/Recommended-Mods), [WIP mods](https://github.com/Serpens66/Anno-1800-Mods/tree/master/WorkInProgress-Mods), `master` |
+| `Anno1404SoundsTo1800` | [Anno 1404 sound resources](https://github.com/Serpens66/Anno1404SoundsTo1800) | `main` |
+| `BugFixes` | [Community bug fixes](https://github.com/anno-mods/BugFixes) | [Community mod](https://github.com/anno-mods/BugFixes/tree/main/%5BFix%5D%20Community%20Bugfixes), `main` |
+| `shared-resources` | [Community shared resources](https://github.com/anno-mods/shared-resources) | `main` |
+
+No public repository is established for `CodeReview` or `Serp Modpack folder`; bundled copies must be traced to their actual upstream. Extracted game data, personal notes, saves and generated reports remain local evidence.
+
+The BugFixes source links added to the [trigger prose index](triggers/prose-evidence.md) use published commit `a81aac25ceb710d51f523c62f1e81e89106da907`. Its four referenced XML blobs were compared with local content after CRLF-to-LF normalization: `Quests.include.xml` (`c042052850f0b597f55fb017eb4b862576eaadd0`), Campher Cinnamon visual (`233b6557f8e7b0c3473ce4432cf9dee8e47623cd`), Fertiliser Silo Unlock (`28016533645e4c81102e52260dc5678d12bad0b5`) and tourist-building tooltips (`7010f953b4f4e96c188a3390dd23b6be0d702bbb`). This is source-link verification, not new gameplay validation. Other new example-directory links locate the current published source; previous audit identities and uncertainty remain unchanged.
+
 ## Primary upstream sources
 
 | Source | Pinned revision / role |

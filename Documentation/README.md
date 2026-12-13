@@ -2,7 +2,7 @@
 
 This is the maintained knowledge base for **Anno 1800 PC mods** using XML/ModOps, existing Lua/script interfaces and game assets/resources. All prose is English; assistants answer in the user's language. Read the self-contained [chat instructions](AGENTS.md). No access to Serp's PC or surrounding workspace is required.
 
-Public mod sources are linked on GitHub. Each user supplies their **own current extracted Vanilla files** for feature audits. Historical excerpts, inventories and examples do not replace that audit.
+Public entry points: [repository](https://github.com/Serpens66/Anno-1800-SharedMods-for-Modders-), [this knowledge base online](https://github.com/Serpens66/Anno-1800-SharedMods-for-Modders-/blob/main/Documentation/README.md) and [public workspace source map](reference/sources.md#public-workspace-locators-verified-2026-12-13). Public mod sources are linked on GitHub. Each user supplies their **own current extracted Vanilla files** for feature audits. Historical excerpts, inventories and examples do not replace that audit.
 
 **Research is in progress.** An inventory is not a completed review. Read [coverage and next steps](reference/coverage.md) before treating this as an exhaustive reference. Unresolved statements are listed in [questions and discrepancies](reference/discrepancies.md). Existing tests documented by Serp are accepted unless contradictory; no new in-game or multiplayer tests have been performed.
 

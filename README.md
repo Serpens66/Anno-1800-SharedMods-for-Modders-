@@ -1,6 +1,8 @@
 # Anno-1800-SharedMods--for-Modders-
  Anno 1800 shared mods for modders, helpful utility-like mods
 
+Public source: [SharedMods on GitHub](https://github.com/Serpens66/Anno-1800-SharedMods-for-Modders-).
+
 Shared mods from other modders: https://github.com/anno-mods/shared-resources
 
 ## Documentation
@@ -13,7 +15,7 @@ Documentation is the single maintained knowledge base, including setup, practica
 
 ## Related project
 
-Reverse engineering and native patching are maintained separately in [Native](../Native/README.md).
+Reverse engineering and native patching are maintained separately in [Native on GitHub](https://github.com/Serpens66/Anno-1800-NativeModBase).
 
 ## Code
 1) [xml Anno codesnippets](./CodeSnippets.md)
