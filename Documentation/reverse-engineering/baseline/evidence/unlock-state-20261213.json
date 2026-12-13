@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "date": "2026-12-13",
+  "tools": {
+    "capstoneModule": "5.0.7",
+    "pefile": "2023.2.7",
+    "decompiler": "Rizin 0.8.1 with bundled Ghidra/Sleigh"
+  },
+  "scope": "Unlock TextSource routing and initialized global lock-map mutation/query; downstream entitlement providers, storage initialization, save persistence and callback subscribers remain explicit frontiers",
+  "checks": [
+    {
+      "rva": "0x11f4d0f",
+      "bytes": "83fa01",
+      "mnemonic": "cmp",
+      "operands": "edx, 1",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "edx, 1",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f4d30",
+      "bytes": "83fa13",
+      "mnemonic": "cmp",
+      "operands": "edx, 0x13",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "edx, 0x13",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f4f3b",
+      "bytes": "81f992ce4aa9",
+      "mnemonic": "cmp",
+      "operands": "ecx, 0xa94ace92",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "0xa94ace92",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f4f2f",
+      "bytes": "81f90dbf4190",
+      "mnemonic": "cmp",
+      "operands": "ecx, 0x9041bf0d",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "0x9041bf0d",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f4f95",
+      "bytes": "e886ae58ff",
+      "mnemonic": "call",
+      "operands": "0x77fe20",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x77fe20",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f4ffd",
+      "bytes": "e87ead58ff",
+      "mnemonic": "call",
+      "operands": "0x77fd80",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x77fd80",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f5179",
+      "bytes": "e872a958ff",
+      "mnemonic": "call",
+      "operands": "0x77faf0",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x77faf0",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x11f5201",
+      "bytes": "e84ab058ff",
+      "mnemonic": "call",
+      "operands": "0x780250",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x780250",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fb02",
+      "bytes": "418bf0",
+      "mnemonic": "mov",
+      "operands": "esi, r8d",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "esi, r8d",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fb05",
+      "bytes": "8bfa",
+      "mnemonic": "mov",
+      "operands": "edi, edx",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "edi, edx",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fb68",
+      "bytes": "e853e30400",
+      "mnemonic": "call",
+      "operands": "0x7cdec0",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x7cdec0",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fba6",
+      "bytes": "0fbf4818",
+      "mnemonic": "movsx",
+      "operands": "ecx, word ptr [rax + 0x18]",
+      "expectedMnemonic": "movsx",
+      "expectedOperand": "word ptr [rax + 0x18]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fc50",
+      "bytes": "e9abe78700",
+      "mnemonic": "jmp",
+      "operands": "0xffe400",
+      "expectedMnemonic": "jmp",
+      "expectedOperand": "0xffe400",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fcee",
+      "bytes": "e90de78700",
+      "mnemonic": "jmp",
+      "operands": "0xffe400",
+      "expectedMnemonic": "jmp",
+      "expectedOperand": "0xffe400",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x780358",
+      "bytes": "e9b3ec8700",
+      "mnemonic": "jmp",
+      "operands": "0xfff010",
+      "expectedMnemonic": "jmp",
+      "expectedOperand": "0xfff010",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdc6",
+      "bytes": "c741044c091d03",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 4], 0x31d094c",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "0x31d094c",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdcd",
+      "bytes": "c7410854bd68ee",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 8], 0xee68bd54",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "0xee68bd54",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x77fde6",
+      "bytes": "897c2448",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rsp + 0x48], edi",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "edi",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x152f09c",
+      "bytes": "8b11",
+      "mnemonic": "mov",
+      "operands": "edx, dword ptr [rcx]",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "edx, dword ptr [rcx]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x152f09e",
+      "bytes": "e84d0a25ff",
+      "mnemonic": "call",
+      "operands": "0x77faf0",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x77faf0",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x152f2fb",
+      "bytes": "e8500f25ff",
+      "mnemonic": "call",
+      "operands": "0x780250",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x780250",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x22a42e5",
+      "bytes": "4d8d4510",
+      "mnemonic": "lea",
+      "operands": "r8, [r13 + 0x10]",
+      "expectedMnemonic": "lea",
+      "expectedOperand": "[r13 + 0x10]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x22a42fb",
+      "bytes": "4d8d4511",
+      "mnemonic": "lea",
+      "operands": "r8, [r13 + 0x11]",
+      "expectedMnemonic": "lea",
+      "expectedOperand": "[r13 + 0x11]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x22a4311",
+      "bytes": "4d8d4514",
+      "mnemonic": "lea",
+      "operands": "r8, [r13 + 0x14]",
+      "expectedMnemonic": "lea",
+      "expectedOperand": "[r13 + 0x14]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x22a4458",
+      "bytes": "6645896518",
+      "mnemonic": "mov",
+      "operands": "word ptr [r13 + 0x18], r12w",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[r13 + 0x18]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x22a445d",
+      "bytes": "4d8d451a",
+      "mnemonic": "lea",
+      "operands": "r8, [r13 + 0x1a]",
+      "expectedMnemonic": "lea",
+      "expectedOperand": "[r13 + 0x1a]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffefdf",
+      "bytes": "3b5010",
+      "mnemonic": "cmp",
+      "operands": "edx, dword ptr [rax + 0x10]",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "edx, dword ptr [rax + 0x10]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffeffc",
+      "bytes": "83781401",
+      "mnemonic": "cmp",
+      "operands": "dword ptr [rax + 0x14], 1",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "dword ptr [rax + 0x14], 1",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xfff000",
+      "bytes": "0f9fc0",
+      "mnemonic": "setg",
+      "operands": "al",
+      "expectedMnemonic": "setg",
+      "expectedOperand": "al",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xfff004",
+      "bytes": "b001",
+      "mnemonic": "mov",
+      "operands": "al, 1",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "al, 1",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffe6a8",
+      "bytes": "837b1402",
+      "mnemonic": "cmp",
+      "operands": "dword ptr [rbx + 0x14], 2",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "dword ptr [rbx + 0x14], 2",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffeae6",
+      "bytes": "80781100",
+      "mnemonic": "cmp",
+      "operands": "byte ptr [rax + 0x11], 0",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "byte ptr [rax + 0x11], 0",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffeaf1",
+      "bytes": "897314",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rbx + 0x14], esi",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "dword ptr [rbx + 0x14], esi",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffeb00",
+      "bytes": "e87b3940ff",
+      "mnemonic": "call",
+      "operands": "0x402480",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x402480",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffeb2b",
+      "bytes": "e840af77ff",
+      "mnemonic": "call",
+      "operands": "0x779a70",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x779a70",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xffef2b",
+      "bytes": "ffd0",
+      "mnemonic": "call",
+      "operands": "rax",
+      "expectedMnemonic": "call",
+      "expectedOperand": "rax",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xfff0d0",
+      "bytes": "83791400",
+      "mnemonic": "cmp",
+      "operands": "dword ptr [rcx + 0x14], 0",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "dword ptr [rcx + 0x14], 0",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xfff320",
+      "bytes": "e8fbb37dff",
+      "mnemonic": "call",
+      "operands": "0x7da720",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x7da720",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xfff328",
+      "bytes": "44897114",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 0x14], r14d",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "dword ptr [rcx + 0x14], r14d",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0xfff35a",
+      "bytes": "e811a777ff",
+      "mnemonic": "call",
+      "operands": "0x779a70",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x779a70",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x7ee29a",
+      "bytes": "410fb738",
+      "mnemonic": "movzx",
+      "operands": "edi, word ptr [r8]",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "word ptr [r8]",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x7ee2c7",
+      "bytes": "e834018100",
+      "mnemonic": "call",
+      "operands": "0xffe400",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0xffe400",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x7ee1b7",
+      "bytes": "e8540e8100",
+      "mnemonic": "call",
+      "operands": "0xfff010",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0xfff010",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x779ad9",
+      "bytes": "44890a",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rdx], r9d",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "dword ptr [rdx], r9d",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    },
+    {
+      "rva": "0x779aff",
+      "bytes": "44890a",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rdx], r9d",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "dword ptr [rdx], r9d",
+      "assertion": "Exact mnemonic and expected operand substring in current executable",
+      "passed": true
+    }
+  ],
+  "assertionCount": 45,
+  "passed": true,
+  "sourceHashes": {
+    "vanillaPath/data/config/export/main/asset/assets.xml": "08b6cc7023aa1d834f2e6c2042848a3b3e2f13fcc44735a6248f6b6622d42c6a",
+    "vanillaPath/data/config/export/main/asset/templates.xml": "099e887c72f97e3a443944e90d45ea544a3d83dd3dd440bf1e420ed709a187f8",
+    "vanillaPath/data/config/export/main/asset/properties-toolone.xml": "bf8b81d19a54ab1e7086bc7d47e0239857335422cec6e299b527ef77d462593b",
+    "vanillaPath/data/config/export/main/asset/properties.xml": "a9d10e0c450908ab8f7fb15d29852996a912eea536ccda7855f175cfd972c200",
+    "vanillaPath/data/config/export/main/asset/datasets.xml": "814e866f3bd38b271e0aa4fa91a1080e9e64121d54431d98c74d916739c30a48"
+  },
+  "limitations": [
+    "Static audit only; no new game/save/MP execution.",
+    "Complete callable ABI and object lifetime not established.",
+    "Archive build has not been independently matched to executable build.",
+    "These byte assertions support local facts, not every semantic conclusion alone."
+  ],
+  "decompilation": {
+    "localRun": "03739de1a20049b684af86397442b81b",
+    "reviewedTargets": [
+      "0x77faf0",
+      "0x780250",
+      "0x77fe20",
+      "0xffe400",
+      "0xffef70",
+      "0xfff010",
+      "0x152eef0",
+      "0x152f150"
+    ],
+    "excludedTarget": "0x11f4e60 was an initial interior discovery address; it is not used as a function contract or semantic proof. The actual dispatcher is 0x11F4ED0.",
+    "additionalRun": "b29a78e4ffc341e5b9dd8d32a6d68fed",
+    "additionalReviewedTargets": [
+      "0x11f4ed0",
+      "0x22a42c0",
+      "0x7ee290",
+      "0x7ee180"
+    ]
+  },
+  "reviewedLeafRanges": [
+    {
+      "startRva": "0xffef70",
+      "endRvaExclusive": "0xfff007",
+      "bytesSha256": "e0a1436c2a4bcad13792eea2c0277c5abbe16d02400703f21b4608215a208f0a",
+      "boundaryEvidence": "All instructions independently decoded, two terminal returns at FFF003/FFF006, sole local branches remain within span; no PE unwind entry"
+    }
+  ],
+  "scopeNameTable": {
+    "rva": "0x52cd2a8",
+    "names": [
+      "Account",
+      "MetaGame",
+      "Participant",
+      "GGJ",
+      "CrossPlatform"
+    ],
+    "bytesSha256": "9e9e5365217b1f13ac4d4bff25071add722e672a78e7baaa6ebc863334f81e34",
+    "assertion": "Exact5 runtime names equal current LockScope dataset sequence",
+    "passed": true
+  }
+}

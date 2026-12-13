@@ -99,6 +99,23 @@ Lua wrapper types, Python/TextSource metadata and native function-pointer types 
 
 [The validation receipt](validation.json) records the first populated generation and its tool/input/export hashes: 279,487 PE code ranges; 1,630,702 transfer records; 921,222 RIP references; 745 imports; 42 curated function dossiers; 20 field records; and 3,953 additional Lua registration leads. There are 1,631 partially decoded ranges. These figures describe different evidence categories and must not be added into a count of understood functions. The five targeted Rizin/Ghidra exports, 306 curated integrity/source/byte checks and 46 automated tests passed within their stated scopes. No new runtime/save/MP check was performed.
 
+## Expanded game-system audits
+
+[The continuation receipt](validation-extension-20261213.json) records the current generation, source/export fingerprints, native checks and tests. The initial validation above remains historical.
+
+The continuation adds 71 function dossiers and 44 field records, bringing the maintained catalogue to **113 functions, 64 fields and 91 typed relationships**. Four source audits join their producers, parameter transformations and consumers:
+
+| System | New explanatory source | Selected contract |
+| --- | --- | --- |
+| Unlocks | [Scope routing and lock state](../unlock-state.md) | Direct/Net GUID paths, scope differences, raw-table mutation/lookup and policy frontier. |
+| Pause/speed | [Requests, votes and clock setting](../simulation-clock.md) | Payload flags, multiplayer gates, requested/current/remembered state and XML slowdown consumer. |
+| Economy | [Storage mutation](../economy-storage.md) | Two overloads/four messages, area/meta context, resolved storage vtables, capacity and signed-amount paths. |
+| Messages | [Framing and consumption](../meta-message-pipeline.md) | Header/routing widths, separate storage origins, local staging, slot drain and recognized-type result. |
+
+The original 35-anchor receipt and initial validation remain historical. Four separately pinned receipts add 283 native byte assertions, including float/vtable data; verification checks 318 recorded byte anchors in total plus the manually reviewed leaf span. Missing Unwind metadata no longer hides exact-address incoming transfers: a leaf's body coverage remains explicitly unavailable while its callers and semantic dossier can resolve.
+
+`native_contracts.py verify` now verifies the pinned `evidenceReceipts` without rewriting earlier evidence. Optional executable verification also checks recorded `codeRange` digests. Source/integrity checks remain separate from semantic audit scope and runtime acceptance. Each new chapter lists the state/lifetime/initialization/consumer frontiers left open.
+
 ## Evidence and update policy
 
 Keep identity confidence, semantic confidence and ABI/storage confidence separate. A confirmed branch can still have an unknown clock unit, pointer lifetime or caller contract. Record counter-evidence and unresolved frontiers beside the finding. Do not suppress unknown values in a diagnostic because they violate a guessed enum range.
@@ -106,3 +123,26 @@ Keep identity confidence, semantic confidence and ABI/storage confidence separat
 For a game update, select a new binary identity and revalidate the affected control/data flow. Byte similarity and version matches are search leads, not automatic address migration. A pattern match can identify code without validating its dependent fields or tables. For a tool update, preserve the prior generation and compare changed decoding/decompilation before promoting findings. For a wrapper or hook-host update, review that component's identity even if the executable hash is unchanged.
 
 Keep Vanilla implementation, extracted data, historical Serp observations, mod-host integration and external components explicitly scoped. The existing topic chapters remain the maintained explanations; the baseline is their shared navigation and machine-evidence layer. New semantic facts need chapter-level explanation, source hashes and limitations, not just another anonymous JSON row.
+
+## Parameter and state-chain continuation
+
+The [closure receipt](validation-closure-20261213.json) records the next bounded audit. Read the [state-chain register](state-chains.md) before reusing a formerly open parameter or state relation. Historical receipts above remain unchanged. The maintained catalogue now contains **181 function dossiers, 120 field records, 136 typed relationships and 11 state chains** (7 closed-static, 4 partial-static). This pass adds 68 functions, 56 fields, 45 relationships and 330 byte assertions; 648 byte assertions are now checked across nine receipts, including the initial semantic receipt.
+
+| Follow-up | Newly traced boundary | Explicit frontier |
+| --- | --- | --- |
+| [Clock integration](../game-clock-integration.md) | QPC timer, millisecond conversion, two factors, fixed-denominator alternative, accepted frame delta, 100 ms commit and context-aware time query. | Full world scheduler, context initialization, other writers and persistence. |
+| [Storage lifecycle](../economy-storage-lifecycle.md) | CanBeNegative binder to new record gate; Warehouse capacity configuration through provider, delta and final clamp. | Special auxiliary counter consumer/flush and complete save lifecycle. |
+| [Unlock lifecycle](../unlock-lifecycle.md) | Default seed, raw state 1 visibility, guarded unpack, typed map restoration and telemetry queue drain. | Full bootstrap, VisibleWhenLocked, entitlement, outer save integration and UI. |
+| [Trigger registration](../trigger-registration.md) | Lua width/context, message receiver, exact common request parameters, creator/result/init handoff and XML registration/restart branches. | Other creators, subclass evaluation/actions, active restart outcome and persistence. |
+
+Portable queries now include `python tools/native_contracts.py chain clock` and `chain unlock`. Each chain has a bounded status, ordered phases with function RVAs, resolved details and remaining frontiers. `closed-static` certifies only the named local boundary; it is not runtime, save, multiplayer or complete ABI approval. Historical function conclusions retain their original source; additive `followups` carry later refinements, including the TrackingManager telemetry correction. Verification checks phase endpoints and pins all follow-up sources.
+
+## Further closure of the four partial chains
+
+The [new frontier receipt](validation-frontiers-20261213.json) records **54 additional function dossiers, 44 fields, 46 typed relationships and 363 byte/data assertions**. The maintained catalogue is now **235 functions, 164 fields, 182 relationships and 11 chains** (8 closed-static, 3 partial-static). Earlier counts and receipts remain historical snapshots.
+
+- [Auxiliary storage consumer](../economy-auxiliary-consumer.md): closes actual reader, synchronous selected traversal, aggregation, destructive clear and later meta-storage forwarding. Actual-change output is ignored; clipped/rejected amounts are not restored for retry.
+- [Unlock bootstrap and persistence](../unlock-bootstrap-persistence.md): closes participant callback/selector ownership, actual VisibleWhenLocked list readers and component-to-selector-to-lock-map codecs. Whole-world event order and outer disk/version/reset policy remain partial.
+- [Trigger runtime lifecycle](../trigger-runtime-lifecycle.md): extends keys, creator tables, strong/weak index membership, selected condition update/evaluator/action gates and common serialization. A third key ordinal is not established; complete special creation, scheduler/graph restoration and active XML restart outcome remain partial.
+
+The [current chain register](state-chains.md) is the reading entry point. Query `chain` returns both current scope and preserved `history` snapshots. New checks reject unpinned historical sources, missing phase dossiers and absent previous-catalogue provenance. Exact bytes/source hashes, bounded semantic tracing and game/save/MP acceptance remain separate.

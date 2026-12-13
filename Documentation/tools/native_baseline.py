@@ -460,15 +460,32 @@ def query(directory, command, token=None, limit=50):
         if not rows:
             # Leaf functions may have contracts but no unwind range.
             semantic = [json.loads(row[0]) for row in connection.execute("SELECT payload FROM contracts WHERE name=?", (token,))]
+            targets = {row["rva"] for row in semantic}
             try:
                 address = number(token)
                 if address >= manifest["image_base"]:
                     address -= manifest["image_base"]
+                targets.add(address)
                 semantic.extend(json.loads(row[0]) for row in connection.execute("SELECT payload FROM contracts WHERE rva=?", (address,)))
             except (TypeError, ValueError):
                 pass
-            return {"binary_sha256": manifest["binary_sha256"], "ranges": [], "unmapped_contracts": semantic,
-                    "status": "No indexed exception range; absence does not prove absence of a function."}
+            incoming, total = [], 0
+            for target in sorted(targets):
+                if sqlite_integer(target) is None:
+                    continue
+                total += connection.execute("SELECT COUNT(*) FROM edges WHERE target_rva=?", (target,)).fetchone()[0]
+                incoming.extend(json.loads(row[0]) for row in connection.execute(
+                    "SELECT payload FROM edges WHERE target_rva=? ORDER BY site_rva LIMIT ?", (target, limit)))
+            result = {"binary_sha256": manifest["binary_sha256"], "ranges": [], "unmapped_contracts": semantic,
+                      "indexed_body": False, "incoming_edges": incoming, "incoming_edges_total": total,
+                      "incoming_edges_truncated": total > len(incoming),
+                      "status": "No indexed exception range; exact-target incoming edges remain available. Outgoing body coverage is unavailable."}
+            if command in ("callers", "callees"):
+                result.update({"edges": incoming if command == "callers" else [],
+                               "total": total if command == "callers" else None,
+                               "truncated": total > len(incoming) if command == "callers" else False,
+                               "coverage": "Exact-address incoming transfers only; no decoded body for outgoing edges."})
+            return result
         if command == "function":
             return {"binary_sha256": manifest["binary_sha256"], "ranges": [dossier(connection, row, limit) for row in rows]}
         values, total_count = [], 0

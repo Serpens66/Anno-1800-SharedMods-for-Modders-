@@ -1,0 +1,1217 @@
+{
+  "schemaVersion": 1,
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "date": "2026-12-13",
+  "tools": {
+    "pefile": "2023.2.7",
+    "capstoneModule": "5.0.7",
+    "capstoneDistribution": "5.0.9",
+    "rizin": "0.8.1"
+  },
+  "checks": [
+    {
+      "rva": "0x1f76cc0",
+      "bytes": "e91b1b2a05",
+      "mnemonic": "jmp",
+      "operands": "0x72187e0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "jmp",
+      "expectedOperand": "0x72187e0",
+      "passed": true
+    },
+    {
+      "rva": "0x72187f7",
+      "bytes": "ff1583808212",
+      "mnemonic": "call",
+      "operands": "qword ptr [rip + 0x12828083]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "[rip + 0x12828083]",
+      "passed": true
+    },
+    {
+      "rva": "0x7218806",
+      "bytes": "48894318",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0x18], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x18], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x1f76d3e",
+      "bytes": "ff15dcf6f402",
+      "mnemonic": "call",
+      "operands": "qword ptr [rip + 0x2f4f6dc]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "[rip + 0x2f4f6dc]",
+      "passed": true
+    },
+    {
+      "rva": "0x1f76d75",
+      "bytes": "488b4b18",
+      "mnemonic": "mov",
+      "operands": "rcx, qword ptr [rbx + 0x18]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x18]",
+      "passed": true
+    },
+    {
+      "rva": "0x1f76d86",
+      "bytes": "f20f5ec1",
+      "mnemonic": "divsd",
+      "operands": "xmm0, xmm1",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "divsd",
+      "expectedOperand": "xmm0, xmm1",
+      "passed": true
+    },
+    {
+      "rva": "0xe3ce4",
+      "bytes": "8b8b90000000",
+      "mnemonic": "mov",
+      "operands": "ecx, dword ptr [rbx + 0x90]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "ecx, dword ptr [rbx + 0x90]",
+      "passed": true
+    },
+    {
+      "rva": "0xe3cf0",
+      "bytes": "b8e8030000",
+      "mnemonic": "mov",
+      "operands": "eax, 0x3e8",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, 0x3e8",
+      "passed": true
+    },
+    {
+      "rva": "0xe3cf5",
+      "bytes": "f7f1",
+      "mnemonic": "div",
+      "operands": "ecx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "div",
+      "expectedOperand": "ecx",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d11",
+      "bytes": "f20f5c4308",
+      "mnemonic": "subsd",
+      "operands": "xmm0, qword ptr [rbx + 8]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "subsd",
+      "expectedOperand": "xmm0, qword ptr [rbx + 8]",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d1e",
+      "bytes": "f2480f2cc8",
+      "mnemonic": "cvttsd2si",
+      "operands": "rcx, xmm0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cvttsd2si",
+      "expectedOperand": "rcx, xmm0",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d26",
+      "bytes": "482b4340",
+      "mnemonic": "sub",
+      "operands": "rax, qword ptr [rbx + 0x40]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "sub",
+      "expectedOperand": "rax, qword ptr [rbx + 0x40]",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d2a",
+      "bytes": "48894358",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0x58], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x58], rax",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d2e",
+      "bytes": "48894b40",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0x40], rcx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x40], rcx",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d3a",
+      "bytes": "f30f598388000000",
+      "mnemonic": "mulss",
+      "operands": "xmm0, dword ptr [rbx + 0x88]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mulss",
+      "expectedOperand": "[rbx + 0x88]",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d42",
+      "bytes": "f30f59838c000000",
+      "mnemonic": "mulss",
+      "operands": "xmm0, dword ptr [rbx + 0x8c]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mulss",
+      "expectedOperand": "[rbx + 0x8c]",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d4a",
+      "bytes": "f3480f2cc8",
+      "mnemonic": "cvttss2si",
+      "operands": "rcx, xmm0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cvttss2si",
+      "expectedOperand": "rcx, xmm0",
+      "passed": true
+    },
+    {
+      "rva": "0xe3d4f",
+      "bytes": "48894b48",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0x48], rcx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x48], rcx",
+      "passed": true
+    },
+    {
+      "rva": "0xe404e",
+      "bytes": "e8edf26600",
+      "mnemonic": "call",
+      "operands": "0x753340",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x753340",
+      "passed": true
+    },
+    {
+      "rva": "0xe4058",
+      "bytes": "e893ce6300",
+      "mnemonic": "call",
+      "operands": "0x720ef0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x720ef0",
+      "passed": true
+    },
+    {
+      "rva": "0xe4104",
+      "bytes": "e827d16300",
+      "mnemonic": "call",
+      "operands": "0x721230",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x721230",
+      "passed": true
+    },
+    {
+      "rva": "0xe4251",
+      "bytes": "488b4b78",
+      "mnemonic": "mov",
+      "operands": "rcx, qword ptr [rbx + 0x78]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x78]",
+      "passed": true
+    },
+    {
+      "rva": "0xe4255",
+      "bytes": "482b4b60",
+      "mnemonic": "sub",
+      "operands": "rcx, qword ptr [rbx + 0x60]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "sub",
+      "expectedOperand": "[rbx + 0x60]",
+      "passed": true
+    },
+    {
+      "rva": "0xe4259",
+      "bytes": "4883c164",
+      "mnemonic": "add",
+      "operands": "rcx, 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rcx, 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0xe426a",
+      "bytes": "480f4fc1",
+      "mnemonic": "cmovg",
+      "operands": "rax, rcx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmovg",
+      "expectedOperand": "rax, rcx",
+      "passed": true
+    },
+    {
+      "rva": "0xe426e",
+      "bytes": "48894350",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0x50], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x50], rax",
+      "passed": true
+    },
+    {
+      "rva": "0xe4275",
+      "bytes": "48014360",
+      "mnemonic": "add",
+      "operands": "qword ptr [rbx + 0x60], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rbx + 0x60], rax",
+      "passed": true
+    },
+    {
+      "rva": "0xe4279",
+      "bytes": "ff4370",
+      "mnemonic": "inc",
+      "operands": "dword ptr [rbx + 0x70]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "inc",
+      "expectedOperand": "[rbx + 0x70]",
+      "passed": true
+    },
+    {
+      "rva": "0xe4283",
+      "bytes": "898c83a0000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rbx + rax*4 + 0xa0], ecx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + rax*4 + 0xa0], ecx",
+      "passed": true
+    },
+    {
+      "rva": "0xe4294",
+      "bytes": "83f90a",
+      "mnemonic": "cmp",
+      "operands": "ecx, 0xa",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "ecx, 0xa",
+      "passed": true
+    },
+    {
+      "rva": "0x720f95",
+      "bytes": "8b4038",
+      "mnemonic": "mov",
+      "operands": "eax, dword ptr [rax + 0x38]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, dword ptr [rax + 0x38]",
+      "passed": true
+    },
+    {
+      "rva": "0x720f9a",
+      "bytes": "83f801",
+      "mnemonic": "cmp",
+      "operands": "eax, 1",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "eax, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x72112c",
+      "bytes": "b802000000",
+      "mnemonic": "mov",
+      "operands": "eax, 2",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, 2",
+      "passed": true
+    },
+    {
+      "rva": "0x721149",
+      "bytes": "488b4b60",
+      "mnemonic": "mov",
+      "operands": "rcx, qword ptr [rbx + 0x60]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x60]",
+      "passed": true
+    },
+    {
+      "rva": "0x72114d",
+      "bytes": "48034b48",
+      "mnemonic": "add",
+      "operands": "rcx, qword ptr [rbx + 0x48]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rbx + 0x48]",
+      "passed": true
+    },
+    {
+      "rva": "0x721155",
+      "bytes": "4883c064",
+      "mnemonic": "add",
+      "operands": "rax, 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rax, 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x72115c",
+      "bytes": "7e0c",
+      "mnemonic": "jle",
+      "operands": "0x72116a",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "jle",
+      "expectedOperand": "0x72116a",
+      "passed": true
+    },
+    {
+      "rva": "0x721174",
+      "bytes": "b801000000",
+      "mnemonic": "mov",
+      "operands": "eax, 1",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x7211c4",
+      "bytes": "b803000000",
+      "mnemonic": "mov",
+      "operands": "eax, 3",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, 3",
+      "passed": true
+    },
+    {
+      "rva": "0x721207",
+      "bytes": "33c0",
+      "mnemonic": "xor",
+      "operands": "eax, eax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "xor",
+      "expectedOperand": "eax, eax",
+      "passed": true
+    },
+    {
+      "rva": "0x721230",
+      "bytes": "85d2",
+      "mnemonic": "test",
+      "operands": "edx, edx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "test",
+      "expectedOperand": "edx, edx",
+      "passed": true
+    },
+    {
+      "rva": "0x72125c",
+      "bytes": "488381e000000064",
+      "mnemonic": "add",
+      "operands": "qword ptr [rcx + 0xe0], 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rcx + 0xe0], 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x7212df",
+      "bytes": "4883c064",
+      "mnemonic": "add",
+      "operands": "rax, 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rax, 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x7212e3",
+      "bytes": "488986d0000000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rsi + 0xd0], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rsi + 0xd0], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x7212ea",
+      "bytes": "488386d800000064",
+      "mnemonic": "add",
+      "operands": "qword ptr [rsi + 0xd8], 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rsi + 0xd8], 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x72130b",
+      "bytes": "e8f0b0cbff",
+      "mnemonic": "call",
+      "operands": "0x3dc400",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x3dc400",
+      "passed": true
+    },
+    {
+      "rva": "0x721349",
+      "bytes": "482b96f8000000",
+      "mnemonic": "sub",
+      "operands": "rdx, qword ptr [rsi + 0xf8]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "sub",
+      "expectedOperand": "[rsi + 0xf8]",
+      "passed": true
+    },
+    {
+      "rva": "0x721362",
+      "bytes": "480f4ec1",
+      "mnemonic": "cmovle",
+      "operands": "rax, rcx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmovle",
+      "expectedOperand": "rax, rcx",
+      "passed": true
+    },
+    {
+      "rva": "0x721366",
+      "bytes": "488986f0000000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rsi + 0xf0], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rsi + 0xf0], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x721399",
+      "bytes": "488986f8000000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rsi + 0xf8], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rsi + 0xf8], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x721421",
+      "bytes": "e8daafcbff",
+      "mnemonic": "call",
+      "operands": "0x3dc400",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x3dc400",
+      "passed": true
+    },
+    {
+      "rva": "0x721428",
+      "bytes": "740b",
+      "mnemonic": "je",
+      "operands": "0x721435",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "je",
+      "expectedOperand": "0x721435",
+      "passed": true
+    },
+    {
+      "rva": "0x72142a",
+      "bytes": "4883467864",
+      "mnemonic": "add",
+      "operands": "qword ptr [rsi + 0x78], 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rsi + 0x78], 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x72142f",
+      "bytes": "ff8680000000",
+      "mnemonic": "inc",
+      "operands": "dword ptr [rsi + 0x80]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "inc",
+      "expectedOperand": "[rsi + 0x80]",
+      "passed": true
+    },
+    {
+      "rva": "0x721477",
+      "bytes": "4883810805000064",
+      "mnemonic": "add",
+      "operands": "qword ptr [rcx + 0x508], 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rcx + 0x508], 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x72147f",
+      "bytes": "ff8110050000",
+      "mnemonic": "inc",
+      "operands": "dword ptr [rcx + 0x510]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "inc",
+      "expectedOperand": "[rcx + 0x510]",
+      "passed": true
+    },
+    {
+      "rva": "0x7214a6",
+      "bytes": "488386e800000064",
+      "mnemonic": "add",
+      "operands": "qword ptr [rsi + 0xe8], 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "[rsi + 0xe8], 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x720daa",
+      "bytes": "80b90001000000",
+      "mnemonic": "cmp",
+      "operands": "byte ptr [rcx + 0x100], 0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "[rcx + 0x100], 0",
+      "passed": true
+    },
+    {
+      "rva": "0x720df6",
+      "bytes": "482b97f8000000",
+      "mnemonic": "sub",
+      "operands": "rdx, qword ptr [rdi + 0xf8]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "sub",
+      "expectedOperand": "[rdi + 0xf8]",
+      "passed": true
+    },
+    {
+      "rva": "0x720dfd",
+      "bytes": "4883fa64",
+      "mnemonic": "cmp",
+      "operands": "rdx, 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "rdx, 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x720e09",
+      "bytes": "490f4ec8",
+      "mnemonic": "cmovle",
+      "operands": "rcx, r8",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmovle",
+      "expectedOperand": "rcx, r8",
+      "passed": true
+    },
+    {
+      "rva": "0x720e10",
+      "bytes": "482b97f0000000",
+      "mnemonic": "sub",
+      "operands": "rdx, qword ptr [rdi + 0xf0]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "sub",
+      "expectedOperand": "[rdi + 0xf0]",
+      "passed": true
+    },
+    {
+      "rva": "0x720e17",
+      "bytes": "4803d0",
+      "mnemonic": "add",
+      "operands": "rdx, rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rdx, rax",
+      "passed": true
+    },
+    {
+      "rva": "0x720e2b",
+      "bytes": "488b4160",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rcx + 0x60]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 0x60]",
+      "passed": true
+    },
+    {
+      "rva": "0x7214d9",
+      "bytes": "3a9100010000",
+      "mnemonic": "cmp",
+      "operands": "dl, byte ptr [rcx + 0x100]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "dl, byte ptr [rcx + 0x100]",
+      "passed": true
+    },
+    {
+      "rva": "0x7214e5",
+      "bytes": "889100010000",
+      "mnemonic": "mov",
+      "operands": "byte ptr [rcx + 0x100], dl",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 0x100], dl",
+      "passed": true
+    },
+    {
+      "rva": "0x721526",
+      "bytes": "488983f0000000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0xf0], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0xf0], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x72152d",
+      "bytes": "488983f8000000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 0xf8], rax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0xf8], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x721668",
+      "bytes": "899180000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 0x80], edx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 0x80], edx",
+      "passed": true
+    },
+    {
+      "rva": "0x721678",
+      "bytes": "4c894178",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rcx + 0x78], r8",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 0x78], r8",
+      "passed": true
+    },
+    {
+      "rva": "0x721684",
+      "bytes": "4c894160",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rcx + 0x60], r8",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 0x60], r8",
+      "passed": true
+    },
+    {
+      "rva": "0x16aeb9c",
+      "bytes": "85d2",
+      "mnemonic": "test",
+      "operands": "edx, edx",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "test",
+      "expectedOperand": "edx, edx",
+      "passed": true
+    },
+    {
+      "rva": "0x16aed9d",
+      "bytes": "81f923c90055",
+      "mnemonic": "cmp",
+      "operands": "ecx, 0x5500c923",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "ecx, 0x5500c923",
+      "passed": true
+    },
+    {
+      "rva": "0x16aee6b",
+      "bytes": "b805000000",
+      "mnemonic": "mov",
+      "operands": "eax, 5",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, 5",
+      "passed": true
+    },
+    {
+      "rva": "0x16aee72",
+      "bytes": "0f4fc8",
+      "mnemonic": "cmovg",
+      "operands": "ecx, eax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmovg",
+      "expectedOperand": "ecx, eax",
+      "passed": true
+    },
+    {
+      "rva": "0x16aee7a",
+      "bytes": "e8012707ff",
+      "mnemonic": "call",
+      "operands": "0x721580",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x721580",
+      "passed": true
+    },
+    {
+      "rva": "0x16aef3f",
+      "bytes": "48837a1000",
+      "mnemonic": "cmp",
+      "operands": "qword ptr [rdx + 0x10], 0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "[rdx + 0x10], 0",
+      "passed": true
+    },
+    {
+      "rva": "0x16aef78",
+      "bytes": "488b8218050000",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rdx + 0x518]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rdx + 0x518]",
+      "passed": true
+    },
+    {
+      "rva": "0x16aef81",
+      "bytes": "488b4378",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rbx + 0x78]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x78]",
+      "passed": true
+    },
+    {
+      "rva": "0x16aef85",
+      "bytes": "4883c064",
+      "mnemonic": "add",
+      "operands": "rax, 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rax, 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x720e76",
+      "bytes": "498b8118050000",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [r9 + 0x518]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[r9 + 0x518]",
+      "passed": true
+    },
+    {
+      "rva": "0x720e88",
+      "bytes": "4883c064",
+      "mnemonic": "add",
+      "operands": "rax, 0x64",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rax, 0x64",
+      "passed": true
+    },
+    {
+      "rva": "0x720ed9",
+      "bytes": "418b8020050000",
+      "mnemonic": "mov",
+      "operands": "eax, dword ptr [r8 + 0x520]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[r8 + 0x520]",
+      "passed": true
+    },
+    {
+      "rva": "0x720ee8",
+      "bytes": "ffc0",
+      "mnemonic": "inc",
+      "operands": "eax",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "inc",
+      "expectedOperand": "eax",
+      "passed": true
+    },
+    {
+      "rva": "0x7215c6",
+      "bytes": "f30f118188000000",
+      "mnemonic": "movss",
+      "operands": "dword ptr [rcx + 0x88], xmm0",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "movss",
+      "expectedOperand": "[rcx + 0x88], xmm0",
+      "passed": true
+    },
+    {
+      "rva": "0x721600",
+      "bytes": "f30f108988000000",
+      "mnemonic": "movss",
+      "operands": "xmm1, dword ptr [rcx + 0x88]",
+      "assertion": "mnemonic and expected operand match independently selected anchor",
+      "expectedMnemonic": "movss",
+      "expectedOperand": "[rcx + 0x88]",
+      "passed": true
+    },
+    {
+      "rva": "0x550a718",
+      "bytes": "0000000000408f40",
+      "mnemonic": "data-float64",
+      "operands": "1000.0",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    },
+    {
+      "rva": "0x5e5fed0",
+      "bytes": "0000803e",
+      "mnemonic": "data-float32",
+      "operands": "0.25",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    },
+    {
+      "rva": "0x5e5fed4",
+      "bytes": "0000803e",
+      "mnemonic": "data-float32",
+      "operands": "0.25",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    },
+    {
+      "rva": "0x5e5fed8",
+      "bytes": "0000003f",
+      "mnemonic": "data-float32",
+      "operands": "0.5",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    },
+    {
+      "rva": "0x5e5fedc",
+      "bytes": "0000803f",
+      "mnemonic": "data-float32",
+      "operands": "1.0",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    },
+    {
+      "rva": "0x5e5fee0",
+      "bytes": "00000040",
+      "mnemonic": "data-float32",
+      "operands": "2.0",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    },
+    {
+      "rva": "0x5e5fee4",
+      "bytes": "0000a040",
+      "mnemonic": "data-float32",
+      "operands": "5.0",
+      "evidenceKind": "data",
+      "assertion": "stored float equals inspected unit/level constant",
+      "passed": true
+    }
+  ],
+  "assertionCount": 93,
+  "passed": true,
+  "sourceHashes": {
+    "vanillaPath/data/config/export/main/asset/templates.xml": "099e887c72f97e3a443944e90d45ea544a3d83dd3dd440bf1e420ed709a187f8",
+    "vanillaPath/data/config/export/main/asset/properties-toolone.xml": "bf8b81d19a54ab1e7086bc7d47e0239857335422cec6e299b527ef77d462593b",
+    "vanillaPath/data/config/export/main/asset/properties.xml": "a9d10e0c450908ab8f7fb15d29852996a912eea536ccda7855f175cfd972c200",
+    "vanillaPath/data/config/export/main/asset/datasets.xml": "814e866f3bd38b271e0aa4fa91a1080e9e64121d54431d98c74d916739c30a48",
+    "vanillaPath/data/config/export/main/asset/assets.xml": "08b6cc7023aa1d834f2e6c2042848a3b3e2f13fcc44735a6248f6b6622d42c6a"
+  },
+  "reviewedNativeSpans": [
+    {
+      "startRva": "0x720e40",
+      "endRvaExclusive": "0x720e93",
+      "bytesSha256": "09cd43c952616396d0f6083eae15bd0e40fc2a26bda01d89864cd742d3f92a7a",
+      "boundaryEvidence": "context-aware time leaf, both terminal returns"
+    },
+    {
+      "startRva": "0x720ea0",
+      "endRvaExclusive": "0x720eeb",
+      "bytesSha256": "0d606fb26981cbc0ee4c0b2768146be1710a5c82ff56eed4ba5a476a6fd2ad0e",
+      "boundaryEvidence": "context-aware tick-index leaf, both terminal returns"
+    },
+    {
+      "startRva": "0x721580",
+      "endRvaExclusive": "0x7215e0",
+      "bytesSha256": "e7d10a6b17431b7c076769e2e47ef3226e8993595d1e5e4b25c334ca35060754",
+      "boundaryEvidence": "direct-level leaf code; jump table begins at exclusive end"
+    },
+    {
+      "startRva": "0x721600",
+      "endRvaExclusive": "0x72165d",
+      "bytesSha256": "1b1fc84f772004b33712cc667593127bb7046b53a959a87688310326015fee66",
+      "boundaryEvidence": "factor classifier leaf with all local returns"
+    },
+    {
+      "startRva": "0x7214d0",
+      "endRvaExclusive": "0x721572",
+      "bytesSha256": "04ec1619311f266de2e426e20ea85fd8e213fe0d3c446447b9f7f7cf81bad06e",
+      "boundaryEvidence": "three chained unwind extents read together"
+    }
+  ],
+  "decompilation": [
+    {
+      "localRun": "e9b7c173023547f2ac44638027e63da5",
+      "manifestSha256": "86e41079346ce8cb3711c02e67d953c33386d756e6502be2c2fe0f67013a0898",
+      "targets": [
+        {
+          "rva": "0xe39c0",
+          "va": "0x1400e39c0",
+          "commands": [
+            "iI",
+            "s 0x1400e39c0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.21,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "000e39c0.txt",
+          "stdoutSha256": "0bcdd85dcce2868c1e441590be889e62a268c3b5b9763691b54757d2fc7ce52c",
+          "stderr": "000e39c0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x720da0",
+          "va": "0x140720da0",
+          "commands": [
+            "iI",
+            "s 0x140720da0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 8.763,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00720da0.txt",
+          "stdoutSha256": "e01a1ef8c1531470e6fbc61b4bfdcdf8deb3ea0ab8e621b471be3754f04c290c",
+          "stderr": "00720da0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x720ef0",
+          "va": "0x140720ef0",
+          "commands": [
+            "iI",
+            "s 0x140720ef0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.242,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00720ef0.txt",
+          "stdoutSha256": "9dfdd47587d3dba4128391a1d7dedb3d7b175590fd13670bba7f17551cddaace",
+          "stderr": "00720ef0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x721230",
+          "va": "0x140721230",
+          "commands": [
+            "iI",
+            "s 0x140721230",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 11.338,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00721230.txt",
+          "stdoutSha256": "b9263fab58d2e7c8ed54e27c2ff33610e3fc963756575c0d25c70e239328ce75",
+          "stderr": "00721230.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x7214d0",
+          "va": "0x1407214d0",
+          "commands": [
+            "iI",
+            "s 0x1407214d0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 11.151,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "007214d0.txt",
+          "stdoutSha256": "3a298541ef7923758a10676b07fc866b5a49839b01b27ce24f5fd3766860a20b",
+          "stderr": "007214d0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x721660",
+          "va": "0x140721660",
+          "commands": [
+            "iI",
+            "s 0x140721660",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 10.858,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00721660.txt",
+          "stdoutSha256": "de1d4dc1f041729ba1c54d472512bf08ded453ad01bc4e1d2dbc6415ac570ccb",
+          "stderr": "00721660.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x1f76d30",
+          "va": "0x141f76d30",
+          "commands": [
+            "iI",
+            "s 0x141f76d30",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 11.07,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "01f76d30.txt",
+          "stdoutSha256": "9407dc583f2a57e848d52bb62ac02f89d2b9a8ba092e17c8004d0491b06f516f",
+          "stderr": "01f76d30.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        }
+      ]
+    },
+    {
+      "localRun": "cecaa5ff34084503b4c23dc065df448f",
+      "manifestSha256": "f00b3d9b9ff6eaaf1853c49791ad72ba684bded682928395d18e14e539a7e4fb",
+      "targets": [
+        {
+          "rva": "0x720e40",
+          "va": "0x140720e40",
+          "commands": [
+            "iI",
+            "s 0x140720e40",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 8.491,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00720e40.txt",
+          "stdoutSha256": "f998c133e25a6299711c6c62d49bd6142c6e8c9675ad74da68e4f70a641f4586",
+          "stderr": "00720e40.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x721580",
+          "va": "0x140721580",
+          "commands": [
+            "iI",
+            "s 0x140721580",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 10.907,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00721580.txt",
+          "stdoutSha256": "a162c9ecea89a6779037ea30d93014f19952180d9005df057f7e00ba441b1996",
+          "stderr": "00721580.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x721600",
+          "va": "0x140721600",
+          "commands": [
+            "iI",
+            "s 0x140721600",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 10.973,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "00721600.txt",
+          "stdoutSha256": "71ec2a46ae6ac4e29684fcd4feb09475b7b87a08d01e589d234349d7bdf6a14a",
+          "stderr": "00721600.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x16aed40",
+          "va": "0x1416aed40",
+          "commands": [
+            "iI",
+            "s 0x1416aed40",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 10.545,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "016aed40.txt",
+          "stdoutSha256": "5e5310e9102c05ba605443a26ab47f2af123d4691d1b00c09497ccfeb8d403a4",
+          "stderr": "016aed40.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        }
+      ]
+    }
+  ],
+  "scope": "selected timer -> frame candidate -> accepted interpolation -> fixed-step decision/commit -> context query and direct speed-level path",
+  "limitations": [
+    "Outer E39C0 numerical slices audited, not every scheduler branch or world operation.",
+    "No live timing/game/save/MP test; API failure and all alternate field writers remain open.",
+    "Direct level enum differs from PauseManager states; source compiler types and live memory permissions remain separate."
+  ]
+}

@@ -128,6 +128,46 @@ Typed message submission, direct mutation, read-only queries and local presentat
 
 The prior audit covers 238 scoped message paths from the captured 3,590 callable paths, with partial transport coverage. Existing observed multiplayer results retain their original conditions. The function catalogue does not promote an unresolved binding to a confirmed command or native ABI.
 
+## Unlock state: GUID, scope, map state and policy
+
+Read [the unlock-state audit](../unlock-state.md) for the complete bounded argument/routing/mutation/query chain and exact frontiers. `SetUnlockNet` and `SetRelockNet` require one integer-tagged Lua argument; their 32-bit GUID payloads converge with the direct commands on native routers `0x77FAF0` and `0x780250`. The `Locked` configuration's signed16 Scope routes Account, MetaGame, Participant, GGJ and CrossPlatform differently. These switches are not symmetric: the inspected relock and query switches lack the unlock router's CrossPlatform case.
+
+The global table is keyed by GUID, not indexed by its numeric value. Reader `0xFFEF70` returns **AL** true for an absent entry or signed state greater than one. Unlock can erase a node or preserve an Unpackable node at state 2; relock inserts/finds a node and writes0. The callback payload follows mutation, while duplicate guards can return without callbacks. A callback returning true can also describe continuation after a null manager, rather than a successful effect.
+
+That leaf reader has no PE unwind entry. Its independently read instruction span and bytehash are recorded; exact-address caller queries remain useful even when there is no indexed body. The high-level `GetIsUnlocked` path adds policy/context gates beyond the raw-table predicate. Initial default-state seeding, entitlement internals, save persistence and downstream UI/event consumers remain open. No construction-menu availability or DLC bypass is inferred from a raw table state.
+
+## Pause and speed: requests, consensus and clock settings
+
+Read [the simulation-clock audit](../simulation-clock.md). A named command reaches a typed message containing requester string, internal state 32 and two flag bytes. Receiver `0x1509930` calls request processor `0x752A30`; requester-map policy `0x7538F0`, later commit `0x753340` and final setting `0x7540F0` are distinct stages.
+
+| State/value | Producer -> later consumer | Boundary |
+| --- | --- | --- |
+| Manager +0x34 pending | Accepted request/map decision -> later update | Successful Lua dispatch does not prove a pending or current change. |
+| Manager +0x38 current | Later commit -> pause query/map policy/clock setter | Separate from +0x34 and from a generic nonzero pause marker. |
+| Manager +0x3C remembered | Commit preserves nonpause state -> Continued request | Initial/default value and every reset lifecycle are not inferred. |
+| State 3 / state 4 / state 5 | Fast / fastest / slow -> factor 2 / factor 5 / cached slowdown | State numbers are not factors; TripleFastForward's inspected factor is5. |
+| GameSpeedFeature140416 SlowdownSpeed | XML0.5 -> native config+0x2C -> mutable global cache -> clock factor+0x88 | Runtime clamp0.1..5 differs from authoring bounds; startup cache is not live XML reload. |
+
+Multiplayer mode can reject a request when its fifth flag is false and normalizes states3/4/5 to 0. Request-map unanimity and the fourth override flag determine pending-state selection; pause-boundary transitions can update all map entries. This is not a majority vote. `PausedInMenu` actually requests state 1 with allow-multiplayer false; the distinct state 2 clock-pause branch must not be assigned to that helper from its name alone. The [clock integration follow-up](../game-clock-integration.md) now traces timer units, accepted frame delta and 100 ms simulation commits. Smoothing, all alternative callers, requester lifecycle, saves and live multiplayer remain open.
+
+## Economy storage: overloads, context and accepted changes
+
+Read [the economy-storage audit](../economy-storage.md). `AddAmount(productGUID, amount)` and `AddAmount(amount)` have different message IDs and semantics. Integer-tagged Lua arguments narrow to 32 bits before TextSource parsing and native payload serialization. Area operations add an area WORD to the operation payload; meta operations select a participant economy through execution context. No extra participant argument is implied.
+
+Area receiver resolves area economy+0x178, then its storage subobject+0x18. Constructors, vtables and slot targets connect the interface to ordinary area and meta overrides. The one-product helper rejects Influence1010190 and requires the product's high-level unlock query before virtual mutation. The one-amount helper enumerates existing product-map keys; it does not enumerate every Product asset.
+
+For ordinary representable values, generic add accepts at most max(0,capacity-current) and generic remove clips to current stock unless its per-record negative gate permits otherwise. Negative amounts route to the opposite operation. Missing product records report zero actual change; this differs from an area's special-list counter insertion path. The actual-change output is discarded by this Lua command route. Reason 42 also takes a different accounting branch from reasons29/43/44/48.
+
+The original audit left CanBeNegative initialization and capacity rebuilding open. The [storage lifecycle follow-up](../economy-storage-lifecycle.md) now connects both bounded chains, including existing-record preservation and final current clamping. Special-counter flush, alternate area classes, complete overflow behavior and outer save/UI consumers remain open. This does not establish a complete storage invariant or safe memory-write contract.
+
+## Shared message frames and execution context
+
+Read [the message-pipeline audit](../meta-message-pipeline.md). It connects the producer's12-byte length/family/operation header and conditional2/4/2 routing fields to staging, context installation, frame iteration and typed dispatch. Manager, collector, writer subview and reader state have different offset origins.
+
+The inspected local staging function returns in multiplayer; it is not the multiplayer transport. The sixteen-slot consumer maps each slot to an internal participant context, drains its collector and clears used length. It restores the prior context only when that prior WORD is not sentinel0xA9. Sixteen slots do not mean sixteen active human players.
+
+The dispatcher returns AL1 for a recognized type pair and AL0 for an unknown pair. Its caller ignores that result and advances using the stored frame length. Recognition, context selection, command acceptance, state mutation and visible result remain separate milestones. Optional observers, malformed-input handling, transport scheduling and full context/mapping lifecycle remain open.
+
 ## Extend a system dossier
 
 Start with its owner and the unresolved boundary above. Follow inputs backward to writers/creation and outputs forward to consumers, normalization, destruction and terminal state. Include alternate, failure and fallback branches. For each argument or field record origin, exact position/register or stack location, native representation, signedness, unit, ID namespace, transformations, lifetime and return/out values; leave unknowns explicit.
@@ -135,3 +175,22 @@ Start with its owner and the unresolved boundary above. Follow inputs backward t
 Add durable evidence with the full module hash, RVA and instruction/call-site anchor. Preserve original audit/source hashes and distinguish independent rechecks, prior source findings and runtime observations. Only verified direct calls belong in a raw callgraph; a virtual-target inference or a logical dataflow relation needs its own edge kind. Do not silently flatten an indirect provider, queued callback or message receive into a direct call.
 
 After a new finding, update the existing topic chapter and its dossier rather than creating a parallel edition of the same knowledge. The dossier is an index into maintained explanations, not authority to bypass the mandatory audit or erase pending work.
+
+## Lifecycle follow-ups and corrected frontiers
+
+Use the [state-chain register](state-chains.md) and four continuation chapters above the older frontier text when assessing current coverage:
+
+- [Clock integration](../game-clock-integration.md) now connects timer units, physical/frame/simulation counters, the 100 ms commit and exact CorporationTime context query. Direct GameClock levels use a different enum from PauseManager states.
+- [Storage lifecycle](../economy-storage-lifecycle.md) closes Product.CanBeNegative to config +0x28 and the new record gate +0x50, including existing-record and mode-2 skips. Capacity reset, Warehouse provider recomputation, signed delta and final current clamp are traced. The special-list counter's final consumer remains open.
+- [Unlock lifecycle](../unlock-lifecycle.md) closes the bounded default flag producer and distinguishes raw state 1 visibility from raw unlocked state >1. Unlock/relock vectors +0x168/+0x180 belong to TrackingManager and drain into telemetry; they do not establish UI refresh. Typed map restoration is known, while outer save and complete bootstrap remain open.
+- [Trigger registration](../trigger-registration.md) adds an actual message-to-creator parameter audit. Fresh registration, returned runtime/control pair, initialization and XML restart have separate branches. Static restart calls do not supersede Serp's observed active-trigger no-op without resolving key/index membership and runtime effects.
+
+These refinements are additive provenance, not retroactive changes to the earlier source receipts. The catalogue's function `followups` expose corrections alongside historical statements.
+
+## Current formerly-partial chain results
+
+[The frontier audit](state-chains.md) advances the four earlier partial chains. The ordinary area's special map is a pending-delta accumulator: the selected synchronous participant/session/area route copies values into a per-GUID tree, clears source maps, then submits nonzero sums to meta storage with reason 47. Clearing precedes the final stock operation; zero cancellation and clipped/rejected changes do not leave a retry balance. See [the complete consumer audit](../economy-auxiliary-consumer.md).
+
+[Unlock owner/codec evidence](../unlock-bootstrap-persistence.md) now connects concrete constructors, selector records, participant seed callbacks and two actual VisibleWhenLocked consumers. That flag can admit GUIDs to a particular list; it does not write state 1. Participant UnlockData/Data records reach the existing typed map codec. Clearing a selected map does not prove that the outer selector vector is replaced or cleared.
+
+[Trigger runtime evidence](../trigger-runtime-lifecycle.md) now connects a concrete vtable's no-op initialization, guarded update, cached result, child combination and action snapshot/executor gates. Registration and actual action execution remain distinct. Both inspected auto-name/lookup paths use AutoRegister%d_%d with GUID and processing context; the prior inferred extra ordinal is corrected through additive function follow-ups. Other creators, full scheduler/graph restoration and the observed active XML outcome remain open.

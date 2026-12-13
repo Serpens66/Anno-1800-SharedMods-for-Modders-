@@ -96,6 +96,160 @@ class ContractQueries(unittest.TestCase):
         self.assertFalse(result['passed'])
         self.assertTrue(any('do not assume zero arguments' in x for x in result['errors']))
 
+    def add_receipt(self, name='later.json'):
+        receipt = {'binaryHash': self.data['binaryHash'], 'passed': True, 'assertionCount': 1,
+                   'checks': [{'rva': '0x20', 'bytes': '90', 'passed': True}]}
+        path = self.root / name
+        path.write_text(json.dumps(receipt), encoding='utf-8')
+        self.data['evidenceReceipts'] = [{'path': name, 'sha256': hashlib.sha256(path.read_bytes()).hexdigest()}]
+        return path
+
+    def test_additional_receipt_preserves_initial_evidence(self):
+        original = (self.root / 'semantic-validation.json').read_bytes()
+        self.add_receipt()
+        result = native.verify(self.data, self.path)
+        self.assertTrue(result['passed'], result['errors'])
+        self.assertEqual(result['evidenceReceiptsChecked'], 2)
+        self.assertEqual(result['instructionAssertionsRecorded'], 2)
+        self.assertEqual((self.root / 'semantic-validation.json').read_bytes(), original)
+
+    def test_additional_receipt_drift_is_rejected(self):
+        path = self.add_receipt()
+        path.write_text(path.read_text().replace('90', 'c3'), encoding='utf-8')
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('receipt drift' in x for x in result['errors']))
+
+    def test_additional_receipt_wrong_binary_is_rejected(self):
+        path = self.add_receipt()
+        value = json.loads(path.read_text())
+        value['binaryHash'] = 'b' * 64
+        path.write_text(json.dumps(value), encoding='utf-8')
+        self.data['evidenceReceipts'][0]['sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('binaryHash mismatch' in x for x in result['errors']))
+
+    def test_native_data_assertions_are_not_counted_as_instructions(self):
+        path = self.add_receipt()
+        value = json.loads(path.read_text())
+        value['checks'][0].update({'bytes': '00000040', 'mnemonic': 'data-float32', 'evidenceKind': 'data'})
+        path.write_text(json.dumps(value), encoding='utf-8')
+        self.data['evidenceReceipts'][0]['sha256'] = hashlib.sha256(path.read_bytes()).hexdigest()
+        result = native.verify(self.data, self.path)
+        self.assertTrue(result['passed'], result['errors'])
+        self.assertEqual(result['byteAssertionsRecorded'], 2)
+        self.assertEqual(result['instructionAssertionsRecorded'], 1)
+
+    def test_additional_receipt_cannot_escape_or_repeat(self):
+        self.add_receipt()
+        self.data['evidenceReceipts'].append(copy.deepcopy(self.data['evidenceReceipts'][0]))
+        self.data['evidenceReceipts'].append({'path': '../outside.json', 'sha256': 'c' * 64})
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('Duplicate evidence receipt' in x for x in result['errors']))
+        self.assertTrue(any('escapes' in x for x in result['errors']))
+
+    def test_additional_receipt_source_conflict_is_rejected(self):
+        self.add_receipt()
+        initial = self.root / 'semantic-validation.json'
+        value = json.loads(initial.read_text())
+        value['sourceHashes'] = {'vanillaPath/templates.xml': 'd' * 64}
+        initial.write_text(json.dumps(value), encoding='utf-8')
+        later = self.root / 'later.json'
+        value = json.loads(later.read_text())
+        value['sourceHashes'] = {'vanillaPath/templates.xml': 'e' * 64}
+        later.write_text(json.dumps(value), encoding='utf-8')
+        self.data['evidenceReceipts'][0]['sha256'] = hashlib.sha256(later.read_bytes()).hexdigest()
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('Conflicting Vanilla source fingerprints' in x for x in result['errors']))
+
+    def test_reviewed_leaf_span_is_separate_from_runtime_verification(self):
+        self.data['functions'][0]['codeRange'] = {
+            'startRva': '0x10', 'endRvaExclusive': '0x11',
+            'bytesSha256': hashlib.sha256(b'\xc3').hexdigest()}
+        result = native.verify(self.data, self.path)
+        self.assertTrue(result['passed'], result['errors'])
+        self.assertEqual(result['reviewedCodeRangesRecorded'], 1)
+        self.assertFalse(result['executableChecked'])
+        self.data['functions'][0]['codeRange']['endRvaExclusive'] = '0x10'
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('Invalid reviewed code span' in x for x in result['errors']))
+
+    def add_chain(self):
+        chain = {'id': 'state.[bounded]', 'status': 'closed-static', 'source': 'audit.md',
+                 'boundary': 'Only the documented producer-to-consumer boundary.',
+                 'phases': [{'functionRva': '0x10', 'role': 'producer'},
+                            {'functionRva': '0x20', 'role': 'consumer'}],
+                 'remaining': ['Runtime and unexamined upstream initialization.']}
+        self.data['stateChains'] = [chain]
+        return chain
+
+    def test_chain_query_preserves_scope_and_remaining_unknowns(self):
+        self.add_chain()
+        before = copy.deepcopy(self.data)
+        found = native.query(self.data, 'chain', '[bounded]')
+        self.assertEqual(len(found), 1)
+        self.assertIn('Runtime', found[0]['remaining'][0])
+        self.assertEqual(native.query(self.data, 'chain', '.*'), [])
+        self.assertEqual(native.query(self.data, 'stats')['chainStatus'], {'closed-static': 1})
+        self.assertEqual(native.query(self.data, 'gaps')['stateChains'], found)
+        self.assertEqual(self.data, before)
+        self.assertTrue(native.verify(self.data, self.path)['passed'])
+
+    def test_chain_rejects_duplicate_identity_and_missing_function(self):
+        chain = self.add_chain()
+        self.data['stateChains'].append(copy.deepcopy(chain))
+        chain['phases'][0]['functionRva'] = '0x30'
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('duplicate state-chain' in x for x in result['errors']))
+        self.assertTrue(any('no function dossier' in x for x in result['errors']))
+
+    def test_chain_does_not_accept_unqualified_completion(self):
+        chain = self.add_chain()
+        chain['status'] = 'fully-understood'
+        del chain['boundary']
+        chain['phases'] = []
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('Unknown state-chain status' in x for x in result['errors']))
+        self.assertTrue(any('Missing state-chain boundary' in x for x in result['errors']))
+
+    def test_followup_preserves_original_contract_and_requires_source(self):
+        original = copy.deepcopy(self.data['functions'][0])
+        self.data['functions'][0]['followups'] = [{'source': 'audit.md', 'reason': 'Closed one historical frontier.',
+                                                'findings': {'state': 'bounded new consumer'}}]
+        result = native.verify(self.data, self.path)
+        self.assertTrue(result['passed'], result['errors'])
+        found = native.query(self.data, 'function', '0x10')[0]
+        for key, value in original.items():
+            self.assertEqual(found[key], value)
+        self.assertEqual(native.query(self.data, 'gaps')['functions'][0]['followups'], found['followups'])
+        found['followups'][0]['source'] = 'unreviewed.md'
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('unpinned follow-up' in x for x in result['errors']))
+
+    def test_chain_refinement_preserves_and_checks_prior_scope(self):
+        chain = self.add_chain()
+        original = copy.deepcopy(chain)
+        chain['history'] = [{'snapshot': original, 'reason': 'New independently audited consumer.',
+                             'previousCatalogueSha256': 'd' * 64}]
+        chain['boundary'] = 'Extended producer-to-terminal-consumer boundary.'
+        result = native.verify(self.data, self.path)
+        self.assertTrue(result['passed'], result['errors'])
+        found = native.query(self.data, 'chain', '[bounded]')[0]
+        self.assertEqual(found['history'][0]['snapshot'], original)
+        chain['history'][0]['snapshot']['source'] = 'not-pinned.md'
+        chain['history'][0]['snapshot']['phases'][0]['functionRva'] = '0x999'
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('unpinned chain history source' in x for x in result['errors']))
+        self.assertTrue(any('Invalid chain history phases' in x for x in result['errors']))
+
 
 if __name__ == '__main__':
     unittest.main()

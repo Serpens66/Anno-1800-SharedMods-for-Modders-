@@ -1,4 +1,4 @@
-﻿# Coverage and continuation ledger
+# Coverage and continuation ledger
 
 Current entry point: [README](../README.md); [setup](../setup.md) uses each user's own paths and extracted game data. Historical research counts, paths and checks below retain their original scope and dates. See [consolidation](consolidation.md).
 
@@ -52,6 +52,14 @@ This is a working knowledge base, **not yet the fully completed documentation re
 - [The validation receipt](../reverse-engineering/baseline/validation.json) records generation/input/export fingerprints, 35 instruction anchors, 306 semantic/source/byte integrity checks, six real-index query assertions and 46 passing automated tests. Raw-index verification includes the installed executable hash and full serialized-record/SQLite consistency. Capstone module and distribution report different version strings; both are preserved. No new game/save/multiplayer test or full interprocedural semantic reconstruction.
 - [Stronghold provenance](../reverse-engineering/baseline/stronghold-transfer.json) identifies 43 reviewed source records and a 63-file Script Extender reverse-engineering inventory. Large game-specific headers/projects and the full historical feature archive remain explicitly outside completed review. Deep P-code/memory slicing, automated vtable closure, version diffs and transactional semantic-project annotation are continuation work, not implemented capabilities of the initial Anno index.
 - README, documentation instructions, native audit guidance, maintenance and tool/setup navigation now link the baseline. Raw generated data remains under ignored outputPath; portable dossiers, tools and compact receipts are maintained here. No commit, publication, game installation or native patch was performed.
+
+## Native systems continuation (2026-12-13)
+
+- Four original static audits add [unlock scope/state](../reverse-engineering/unlock-state.md), [pause/speed/clock settings](../reverse-engineering/simulation-clock.md), [area/meta storage](../reverse-engineering/economy-storage.md) and [message framing/context/consumption](../reverse-engineering/meta-message-pipeline.md). They follow complete bounded parameter/state chains with explicit alternative/error branches and outside-scope frontiers. No whole-system or runtime certification is implied.
+- The catalogue grows from 42 to 113 function dossiers,20 to 64 fields and10 to 91 typed relationships. New receipts contain 283 native byte assertions, including data/vtable observations; the initial 35 assertions remain unchanged. The source join includes current owning XML/schema/default/dataset definitions where the native claim depends on them.
+- The new code-level conclusions include GUID-keyed lock state and its absent-node predicate; request/current/remembered speed with explicit multiplayer policy; AddAmount's two overloads/four message variants and storage clamps; and local message staging distinct from transport or gameplay success.
+- The raw query tool retains exact incoming edges for leaf entries without unwind ranges and explicitly withholds outgoing-body completeness. The portable verifier supports independently pinned audit receipts and manually reviewed code-span hashes. Initial native generation and validation receipts remain historical; a new generation incorporates the extended catalogue.
+- Open: entitlement/default seeding and lock persistence; complete clock/tick integration and requester lifecycle; storage/capacity/negative-gate initialization and special-counter consumers; transport/context-map/observer lifecycle. No game/save/multiplayer execution or native patch in this continuation.
 
 ## In-game automation groundwork (2026-12-12)
 
@@ -198,3 +206,15 @@ For runtime behavior, preserve the original test's limits. Offline XML/Lua check
 ## Annomod CLI (2026-12-09)
 
 - Added the [Anno 1800 Annomod workflow](../modding-tools/annomod.md) for asset inspection, patch tests, dependency ordering, mod diagnostics, extraction and packaging. Tested Windows x64 3.3.0 against the local Vanilla asset database and infotip archive. Verified an include and prepatch-dependent diff, checked versus skipped patch execution, warning exit status, and 556 appended RefGuid values in decoded output. Game and multiplayer behavior remain unverified.
+
+## Native parameter/state-chain continuation (2026-12-13)
+
+[The lifecycle continuation](../reverse-engineering/baseline/README.md#parameter-and-state-chain-continuation) adds targeted Rizin/Ghidra and independent Capstone/byte audits for timer-to-tick integration, storage initialization/capacity rebuild, unlock lifecycle/telemetry and trigger registration. Read the [chain register](../reverse-engineering/baseline/state-chains.md) for precise closed versus partial boundaries. Native identity and current relevant schema/default/template/dataset/asset hashes are pinned per audit. Historical sources and validation receipts are retained; later corrections are additive follow-ups.
+
+New portable `chain` queries expose ordered function endpoints, resolved parameters and remaining state/lifetime frontiers. Exact byte/source integrity, bounded semantic tracing and runtime acceptance are separate evidence categories. No new game/save/multiplayer run was performed.
+
+## Four native frontier continuations (2026-12-13)
+
+[Current chain coverage](../reverse-engineering/baseline/state-chains.md) now includes the ordinary-area auxiliary map's actual reader/clear/meta forwarder and resolved synchronous context traversal. The selected storage chain is closed-static. Two unlock chains add concrete owners, selector bootstrap callbacks, VisibleWhenLocked list consumers and outer component-to-map codecs; a trigger chain adds creator/index/runtime/evaluation/action/common-serialization links. These three retain their remaining world bootstrap, outer save/version/graph or active-result boundaries.
+
+The catalogue contains 235 function dossiers, 164 fields, 182 typed relationships and 11 chains (8 closed-static, 3 partial-static). [The separate receipt](../reverse-engineering/baseline/validation-frontiers-20261213.json) records verification and preserves earlier source/receipt hashes. Current chains retain queryable history snapshots. No new game/save/MP execution or publication is implied.

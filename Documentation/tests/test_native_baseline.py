@@ -194,6 +194,26 @@ class SyntheticBaselineTests(unittest.TestCase):
         self.assertEqual(callers["total"], 2)
         self.assertTrue(callers["truncated"])
 
+    def test_leaf_without_unwind_keeps_exact_callers_and_unknown_body(self):
+        raw = bytearray(tiny_pe())
+        # Remove the second unwind entry while keeping its real code and callers.
+        struct.pack_into("<I", raw, 0x98 + 112 + 3 * 8 + 4, 12)
+        self.executable.write_bytes(raw)
+        native.write_json(self.contracts, {"binaryHash": native.sha256(self.executable),
+                          "functions": [{"rva": "0x1100", "name": "AuditedLeaf", "parameters": []}]})
+        directory, _ = native.build(self.executable, self.contracts)
+        for token in ("AuditedLeaf", "0x1100", "0x140001100"):
+            result = native.query(directory, "function", token, limit=1)
+            self.assertFalse(result["indexed_body"])
+            self.assertEqual(len(result["unmapped_contracts"]), 1)
+            self.assertEqual(result["incoming_edges_total"], 2)
+            self.assertTrue(result["incoming_edges_truncated"])
+            callers = native.query(directory, "callers", token)
+            self.assertEqual(len(callers["edges"]), 2)
+            callees = native.query(directory, "callees", token)
+            self.assertIsNone(callees["total"])
+            self.assertIn("unavailable", callees["status"])
+
     def test_verify_rejects_modified_database_with_unchanged_counts(self):
         import sqlite3
         with closing(sqlite3.connect(self.directory / "index.sqlite")) as connection:

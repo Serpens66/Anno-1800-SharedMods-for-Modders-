@@ -1,4 +1,4 @@
-﻿# Reverse engineering Anno 1800
+# Reverse engineering Anno 1800
 
 Use this chapter to investigate a gameplay, UI or rendering defect that needs a native patch or hook because the available XML, Lua or resource interfaces cannot reach the relevant behavior. The [tool inventory](tools.md) covers local tooling. [Public projects](public-projects.md) point to reviewed Anno 1800 examples, including a historical runtime patch and a loader hook.
 
@@ -17,6 +17,10 @@ The [parent-condition object filter audit](object-use-parent-condition-objects.m
 ## Shared native baseline
 
 Read the [native baseline](baseline/README.md) before starting a new game-code investigation. It provides reproducible PE/Capstone indexes and read-only function/caller/callee queries, targeted Rizin/Ghidra exports, and a curated [game-system catalogue](baseline/game-systems.md) linking parameter origins, native fields, branches and downstream state. The [Stronghold methodology transfer](baseline/stronghold-methodology.md) explains the evidence, layout, diagnosis and hook-lifetime rules adapted to Anno. Use the [native contract worksheet](../templates/native-contract.md) to close the selected feature audit. Automatically indexed code ranges and call edges are research leads, not a completed semantic or ABI audit.
+
+## Additional native system audits
+
+The [unlock-state audit](unlock-state.md), [simulation-clock audit](simulation-clock.md), [economy-storage audit](economy-storage.md) and [shared message-pipeline audit](meta-message-pipeline.md) extend the baseline with original scoped instruction/dataflow research. They connect Lua parameters, native payload fields, manager state and downstream consumers while retaining initialization, policy, lifetime and runtime frontiers. Use the [system map](baseline/game-systems.md) to choose the owning audit before using a function address.
 
 ## Trace the defect to its owner
 
@@ -116,3 +120,5 @@ prototype build under its then-current name.
 - Record the game build and module hash, target RVA, evidence for the caller and ABI, baseline and fixed observations, original bytes for a direct patch, dependencies, and rollback results. Link public sources at the reviewed revision. Label disassembly evidence, source evidence, game observations and unresolved behavior separately. Use the [finding template](../templates/finding.md) and [maintenance workflow](../maintenance.md).
 
 This chapter documents the workflow and public precedents. A future patch needs its own feature audit and game verification.
+
+The [parameter/state-chain continuation](baseline/state-chains.md) connects timer-to-tick integration, storage configuration/capacity, unlock lifecycle/telemetry and trigger registration to their bounded function dossiers. Each chain records resolved parameters and remaining initialization, consumer or persistence frontiers.

@@ -56,12 +56,16 @@ def query(data, command, text=None):
         return {'binaryHash': data.get('binaryHash'), 'scope': data.get('scope'),
                 'functions': len(functions), 'fields': len(fields),
                 'edges': len(data.get('edges', [])),
+                'stateChains': len(data.get('stateChains', [])),
+                'chainStatus': dict(Counter(x.get('status', 'unknown') for x in data.get('stateChains', []))),
                 'confidence': dict(Counter(row.get('confidence', 'unknown') for row in functions)),
                 'parameterListsUndocumented': sum(not row.get('parameters') for row in functions),
                 'parameterInterpretation': 'Empty/missing parameter lists are undocumented, not zero arity.'}
     if command == 'search':
         return {key: [row for row in data.get(key, []) if literal_matches(row, text)]
-                for key in ('functions', 'fields', 'edges', 'sources')}
+                for key in ('functions', 'fields', 'edges', 'sources', 'stateChains')}
+    if command == 'chain':
+        return [row for row in data.get('stateChains', []) if literal_matches(row, text)]
     if command == 'function':
         return find_functions(data, text)
     if command == 'field':
@@ -78,12 +82,15 @@ def query(data, command, text=None):
                 address(row['fromRva']) in selected or address(row['toRva']) in selected]
     if command == 'gaps':
         return {'limitations': data.get('limitations', []),
+                'stateChains': data.get('stateChains', []),
+                'chainInterpretation': 'Closed-static applies only to the recorded boundary. Historical function limitations remain visible beside follow-up findings.',
                 'functions': [{'rva': row['rva'], 'name': row['name'],
                                'parameterContractUndocumented': not bool(row.get('parameters')),
                                'parametersWithUnknowns': [p for p in row.get('parameters', [])
                                                          if p.get('unknown') or any(
                                                              p.get(k) is None for k in ('position', 'location', 'nativeType'))],
-                               'returns': row.get('returns'), 'limitations': row.get('limitations', [])}
+                               'returns': row.get('returns'), 'limitations': row.get('limitations', []),
+                               'followups': row.get('followups', [])}
                               for row in functions if not row.get('parameters') or
                               row.get('limitations') or any(p.get('unknown') for p in row.get('parameters', []))]}
     raise ValueError(f'Unknown command: {command}')
@@ -116,6 +123,7 @@ def verify(data, contracts_path, exe=None, vanilla=None):
     checked('binaryHash', bool(HEX_HASH.fullmatch(str(data.get('binaryHash', '')))), 'Invalid binaryHash.')
     rows = data.get('functions', [])
     ids = set()
+    reviewed_ranges = []
     for row in rows:
         try:
             rva = address(row['rva'])
@@ -132,6 +140,21 @@ def verify(data, contracts_path, exe=None, vanilla=None):
                     isinstance(parameter, dict) and PARAMETER_KEYS <= parameter.keys(),
                     f'Incomplete parameter/unknown schema at {row["rva"]}/{index}.')
 
+    for row in rows:
+        span = row.get('codeRange')
+        if span is None:
+            continue
+        try:
+            start = address(span['startRva'])
+            end = address(span['endRvaExclusive'])
+            valid = start == address(row['rva']) and end > start and bool(HEX_HASH.fullmatch(str(span.get('bytesSha256', ''))))
+            checked(f'reviewed code range {row["rva"]}', valid, f'Invalid reviewed code span at {row["rva"]}.')
+            if valid:
+                reviewed_ranges.append((start, end, span['bytesSha256']))
+        except (KeyError, ValueError, TypeError) as error:
+            errors.append(f'Invalid reviewed code span: {error}')
+    result['reviewedCodeRangesRecorded'] = len(reviewed_ranges)
+
     for edge in data.get('edges', []):
         for key in ('fromRva', 'toRva'):
             try:
@@ -140,6 +163,26 @@ def verify(data, contracts_path, exe=None, vanilla=None):
             except (KeyError, ValueError, TypeError) as error:
                 errors.append(f'Invalid edge endpoint: {error}')
         checked('edge kind', bool(edge.get('kind')), 'Edge kind missing; indirect/dataflow relations must remain distinct.')
+
+    chain_ids = set()
+    for chain in data.get('stateChains', []):
+        identity = chain.get('id')
+        checked(f'state chain identity {identity}', isinstance(identity, str) and bool(identity) and identity not in chain_ids,
+                'Missing or duplicate state-chain identity.')
+        if isinstance(identity, str):
+            chain_ids.add(identity)
+        checked(f'state chain status {identity}', chain.get('status') in {'closed-static', 'partial-static', 'pending'},
+                f'Unknown state-chain status: {identity}')
+        checked(f'state chain boundary {identity}', bool(chain.get('boundary')), f'Missing state-chain boundary: {identity}')
+        phases = chain.get('phases', [])
+        checked(f'state chain phases {identity}', isinstance(phases, list) and len(phases) >= 2,
+                f'State chain needs at least two recorded phases: {identity}')
+        for phase in phases if isinstance(phases, list) else []:
+            try:
+                checked(f'state chain function {identity}/{phase.get("functionRva")}', address(phase['functionRva']) in ids,
+                        f'State-chain phase has no function dossier: {identity}')
+            except (KeyError, ValueError, TypeError) as error:
+                errors.append(f'Invalid state-chain phase: {error}')
 
     pinned = {}
     for item in data.get('sources', []):
@@ -153,7 +196,7 @@ def verify(data, contracts_path, exe=None, vanilla=None):
         except (KeyError, ValueError, TypeError, OSError) as error:
             errors.append(f'Invalid source pin: {error}')
     checked('source pins present', bool(pinned), 'No pinned source evidence is present.')
-    for key in ('functions', 'fields', 'edges'):
+    for key in ('functions', 'fields', 'edges', 'stateChains'):
         for item in data.get(key, []):
             try:
                 path = source_file(base, item['source'])
@@ -162,22 +205,89 @@ def verify(data, contracts_path, exe=None, vanilla=None):
             except (KeyError, ValueError, TypeError) as error:
                 errors.append(f'Invalid {key} source: {error}')
 
-    receipt_path = base / 'semantic-validation.json'
-    receipt = None
-    try:
-        receipt = json.loads(receipt_path.read_text(encoding='utf-8-sig'))
-        checked('receipt binaryHash', receipt.get('binaryHash') == data.get('binaryHash'), 'Receipt binaryHash mismatch.')
-        assertions = receipt.get('checks', [])
-        checked('receipt assertions present', bool(assertions), 'Receipt contains no instruction evidence.')
-        checked('receipt assertion count', receipt.get('assertionCount') == len(assertions), 'Receipt assertionCount mismatch.')
-        checked('receipt passed', receipt.get('passed') is True and all(x.get('passed') is True for x in assertions),
-                'Receipt records missing or failed assertions.')
-        for assertion in assertions:
-            address(assertion['rva'])
-            if not bytes.fromhex(assertion['bytes']):
-                raise ValueError('Empty instruction bytes in receipt.')
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        errors.append(f'Missing or invalid semantic-validation.json evidence: {error}')
+    for row in rows:
+        for followup in row.get('followups', []):
+            try:
+                path = source_file(base, followup['source'])
+                checked(f'followup source {row["rva"]}', path.is_file() and path in pinned,
+                        f'Missing or unpinned follow-up source: {row["rva"]}')
+                checked(f'followup reason {row["rva"]}', bool(followup.get('reason')),
+                        f'Follow-up needs an explicit reason: {row["rva"]}')
+            except (KeyError, ValueError, TypeError) as error:
+                errors.append(f'Invalid function follow-up: {error}')
+
+    # A refined chain keeps its earlier scope queryable instead of rewriting history.
+    for chain in data.get('stateChains', []):
+        history = chain.get('history', [])
+        checked(f'chain history list {chain.get("id")}', isinstance(history, list),
+                'State-chain history must be a list.')
+        for revision in history if isinstance(history, list) else []:
+            try:
+                prior = revision['snapshot']
+                path = source_file(base, prior['source'])
+                checked(f'chain history source {chain["id"]}', path.is_file() and path in pinned,
+                        f'Missing or unpinned chain history source: {chain["id"]}')
+                valid = (prior['id'] == chain['id'] and bool(prior.get('boundary'))
+                         and prior.get('status') in {'closed-static', 'partial-static', 'pending'}
+                         and bool(revision.get('reason'))
+                         and bool(HEX_HASH.fullmatch(str(revision.get('previousCatalogueSha256', '')))))
+                checked(f'chain history scope {chain["id"]}', valid,
+                        f'Invalid chain history identity, scope or provenance: {chain["id"]}')
+                phases = prior.get('phases', [])
+                valid = (isinstance(phases, list) and len(phases) >= 2
+                         and all(address(phase['functionRva']) in ids for phase in phases))
+                checked(f'chain history phases {chain["id"]}', valid,
+                        f'Invalid chain history phases: {chain["id"]}')
+            except (KeyError, ValueError, TypeError) as error:
+                errors.append(f'Invalid chain history: {error}')
+
+    # Keep the initial dated receipt immutable; later audits add separately pinned evidence.
+    receipt_specs = [('semantic-validation.json', None)]
+    for item in data.get('evidenceReceipts', []):
+        if not isinstance(item, dict) or not HEX_HASH.fullmatch(str(item.get('sha256', ''))):
+            errors.append('Invalid additional evidence receipt specification.')
+            continue
+        receipt_specs.append((item.get('path'), item['sha256']))
+    receipts = []
+    receipt_paths = set()
+    all_assertions = []
+    source_hashes = {}
+    for link, expected_hash in receipt_specs:
+        try:
+            receipt_path = source_file(base, link)
+            if not receipt_path.is_relative_to(base):
+                raise ValueError('Evidence receipt escapes its baseline directory.')
+            if receipt_path in receipt_paths:
+                raise ValueError('Duplicate evidence receipt.')
+            receipt_paths.add(receipt_path)
+            content = receipt_path.read_bytes()
+            if expected_hash is not None:
+                checked(f'receipt hash {link}', hashlib.sha256(content).hexdigest() == expected_hash,
+                        f'Evidence receipt drift: {link}; preserve original evidence and review changes.')
+            receipt = json.loads(content.decode('utf-8-sig'))
+            checked(f'receipt binaryHash {link}', receipt.get('binaryHash') == data.get('binaryHash'), 'Receipt binaryHash mismatch.')
+            assertions = receipt.get('checks', [])
+            checked(f'receipt assertions present {link}', bool(assertions), 'Receipt contains no native byte evidence.')
+            checked(f'receipt assertion count {link}', receipt.get('assertionCount') == len(assertions), 'Receipt assertionCount mismatch.')
+            checked(f'receipt passed {link}', receipt.get('passed') is True and all(x.get('passed') is True for x in assertions),
+                    'Receipt records missing or failed assertions.')
+            for assertion in assertions:
+                address(assertion['rva'])
+                if not bytes.fromhex(assertion['bytes']):
+                    raise ValueError('Empty instruction bytes in receipt.')
+            for identity, digest in receipt.get('sourceHashes', {}).items():
+                if identity in source_hashes and source_hashes[identity] != digest:
+                    errors.append(f'Conflicting Vanilla source fingerprints: {identity}')
+                source_hashes[identity] = digest
+            receipts.append(receipt)
+            all_assertions.extend(assertions)
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            errors.append(f'Missing or invalid {link} evidence: {error}')
+    result['evidenceReceiptsChecked'] = len(receipts)
+    result['byteAssertionsRecorded'] = len(all_assertions)
+    result['instructionAssertionsRecorded'] = sum(
+        item.get('evidenceKind') != 'data' and not item.get('mnemonic', '').startswith('data-')
+        for item in all_assertions)
 
     if exe is not None:
         try:
@@ -189,14 +299,18 @@ def verify(data, contracts_path, exe=None, vanilla=None):
                 target = Path(exe)
                 match = hashlib.sha256(target.read_bytes()).hexdigest() == data.get('binaryHash')
                 checked('executable hash', match, 'Executable hash differs; do not apply old RVA assertions.')
-                if match and receipt is not None:
+                if match and receipts:
                     pe = pefile.PE(str(target), fast_load=True)
                     try:
-                        for item in receipt.get('checks', []):
+                        for item in all_assertions:
                             expected = bytes.fromhex(item['bytes'])
-                            checked(f'instruction bytes {item["rva"]}',
+                            checked(f'native bytes {item["rva"]}',
                                     pe.get_data(address(item['rva']), len(expected)) == expected,
-                                    f'Instruction bytes differ at {item["rva"]}.')
+                                    f'Native bytes differ at {item["rva"]}.')
+                        for start, end, digest in reviewed_ranges:
+                            checked(f'reviewed code bytes {hex(start)}',
+                                    hashlib.sha256(pe.get_data(start, end - start)).hexdigest() == digest,
+                                    f'Reviewed code span differs at {hex(start)}.')
                         result['executableChecked'] = True
                     finally:
                         pe.close()
@@ -204,11 +318,11 @@ def verify(data, contracts_path, exe=None, vanilla=None):
                 errors.append(f'Executable verification failed: {error}')
 
     if vanilla is not None:
-        if receipt is None:
+        if not receipts:
             errors.append('Vanilla verification requires the semantic receipt.')
         else:
             prefix = 'vanillaPath/'
-            hashes = receipt.get('sourceHashes', {})
+            hashes = source_hashes
             checked('Vanilla hash evidence present', bool(hashes), 'No Vanilla source hash evidence present.')
             for identity, expected in hashes.items():
                 if not identity.startswith(prefix) or '..' in Path(identity).parts:
@@ -232,7 +346,7 @@ def main(argv=None):
     commands = parser.add_subparsers(dest='command', required=True)
     for command in ('stats', 'gaps'):
         commands.add_parser(command)
-    for command in ('search', 'function', 'field', 'edges'):
+    for command in ('search', 'function', 'field', 'edges', 'chain'):
         commands.add_parser(command).add_argument('text')
     check = commands.add_parser('verify')
     check.add_argument('--exe', type=Path, help='Also compare module hash and recorded RVA instruction bytes (requires pefile).')

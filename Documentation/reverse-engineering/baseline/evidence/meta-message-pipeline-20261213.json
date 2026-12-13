@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 1,
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "date": "2026-12-13",
+  "tools": {
+    "pefile": "2023.2.7",
+    "capstoneModule": "5.0.7",
+    "capstoneDistribution": "5.0.9",
+    "rizin": "0.8.1"
+  },
+  "checks": [
+    {
+      "rva": "0x9aae1f",
+      "bytes": "385162",
+      "mnemonic": "cmp",
+      "operands": "byte ptr [rcx + 0x62], dl",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "[rcx + 0x62]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae22",
+      "bytes": "7538",
+      "mnemonic": "jne",
+      "operands": "0x9aae5c",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "jne",
+      "expectedOperand": "0x9aae5c",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae2d",
+      "bytes": "480fbf8a00020000",
+      "mnemonic": "movsx",
+      "operands": "rcx, word ptr [rdx + 0x200]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movsx",
+      "expectedOperand": "word ptr [rdx + 0x200]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae35",
+      "bytes": "488b4340",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rbx + 0x40]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 0x40]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae39",
+      "bytes": "4803c9",
+      "mnemonic": "add",
+      "operands": "rcx, rcx",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rcx, rcx",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae40",
+      "bytes": "488b4cc808",
+      "mnemonic": "mov",
+      "operands": "rcx, qword ptr [rax + rcx*8 + 8]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rax + rcx*8 + 8]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae50",
+      "bytes": "e8cba46eff",
+      "mnemonic": "call",
+      "operands": "0x95320",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x95320",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae58",
+      "bytes": "48894308",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx + 8], rax",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + 8], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x9aaf47",
+      "bytes": "48c1e304",
+      "mnemonic": "shl",
+      "operands": "rbx, 4",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "shl",
+      "expectedOperand": "rbx, 4",
+      "passed": true
+    },
+    {
+      "rva": "0x9aaf8d",
+      "bytes": "430fb70448",
+      "mnemonic": "movzx",
+      "operands": "eax, word ptr [r8 + r9*2]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "word ptr [r8 + r9*2]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aaf92",
+      "bytes": "668906",
+      "mnemonic": "mov",
+      "operands": "word ptr [rsi], ax",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "word ptr [rsi], ax",
+      "passed": true
+    },
+    {
+      "rva": "0x9aaf99",
+      "bytes": "e812a58fff",
+      "mnemonic": "call",
+      "operands": "0x2a54b0",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x2a54b0",
+      "passed": true
+    },
+    {
+      "rva": "0x9aafa4",
+      "bytes": "e897726eff",
+      "mnemonic": "call",
+      "operands": "0x92240",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x92240",
+      "passed": true
+    },
+    {
+      "rva": "0x9aafaa",
+      "bytes": "66413bec",
+      "mnemonic": "cmp",
+      "operands": "bp, r12w",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "bp, r12w",
+      "passed": true
+    },
+    {
+      "rva": "0x9aafb0",
+      "bytes": "66892e",
+      "mnemonic": "mov",
+      "operands": "word ptr [rsi], bp",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "word ptr [rsi], bp",
+      "passed": true
+    },
+    {
+      "rva": "0x9aafb6",
+      "bytes": "6683ff10",
+      "mnemonic": "cmp",
+      "operands": "di, 0x10",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "di, 0x10",
+      "passed": true
+    },
+    {
+      "rva": "0x2a54db",
+      "bytes": "c74424280c000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rsp + 0x28], 0xc",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rsp + 0x28], 0xc",
+      "passed": true
+    },
+    {
+      "rva": "0x2a54e3",
+      "bytes": "0fb6432c",
+      "mnemonic": "movzx",
+      "operands": "eax, byte ptr [rbx + 0x2c]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "[rbx + 0x2c]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a54eb",
+      "bytes": "0fb6432d",
+      "mnemonic": "movzx",
+      "operands": "eax, byte ptr [rbx + 0x2d]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "[rbx + 0x2d]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a54f3",
+      "bytes": "0fb6432e",
+      "mnemonic": "movzx",
+      "operands": "eax, byte ptr [rbx + 0x2e]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "[rbx + 0x2e]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a556d",
+      "bytes": "e84e210000",
+      "mnemonic": "call",
+      "operands": "0x2a76c0",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x2a76c0",
+      "passed": true
+    },
+    {
+      "rva": "0x2a557d",
+      "bytes": "8b11",
+      "mnemonic": "mov",
+      "operands": "edx, dword ptr [rcx]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "edx, dword ptr [rcx]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a557f",
+      "bytes": "4803d1",
+      "mnemonic": "add",
+      "operands": "rdx, rcx",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "add",
+      "expectedOperand": "rdx, rcx",
+      "passed": true
+    },
+    {
+      "rva": "0x2a5585",
+      "bytes": "41c740080c000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [r8 + 8], 0xc",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[r8 + 8], 0xc",
+      "passed": true
+    },
+    {
+      "rva": "0x2a55ba",
+      "bytes": "80791400",
+      "mnemonic": "cmp",
+      "operands": "byte ptr [rcx + 0x14], 0",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "[rcx + 0x14], 0",
+      "passed": true
+    },
+    {
+      "rva": "0x2a55de",
+      "bytes": "0fb70411",
+      "mnemonic": "movzx",
+      "operands": "eax, word ptr [rcx + rdx]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "word ptr [rcx + rdx]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a55ef",
+      "bytes": "e82cfddeff",
+      "mnemonic": "call",
+      "operands": "0x95320",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x95320",
+      "passed": true
+    },
+    {
+      "rva": "0x2a55f6",
+      "bytes": "40387b15",
+      "mnemonic": "cmp",
+      "operands": "byte ptr [rbx + 0x15], dil",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "[rbx + 0x15]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a5619",
+      "bytes": "b201",
+      "mnemonic": "mov",
+      "operands": "dl, 1",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "dl, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x2a563a",
+      "bytes": "e8e1fcdeff",
+      "mnemonic": "call",
+      "operands": "0x95320",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x95320",
+      "passed": true
+    },
+    {
+      "rva": "0x2a563f",
+      "bytes": "40387b16",
+      "mnemonic": "cmp",
+      "operands": "byte ptr [rbx + 0x16], dil",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "cmp",
+      "expectedOperand": "[rbx + 0x16]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a565f",
+      "bytes": "0fb77808",
+      "mnemonic": "movzx",
+      "operands": "edi, word ptr [rax + 8]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "movzx",
+      "expectedOperand": "word ptr [rax + 8]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a567a",
+      "bytes": "e8a1fcdeff",
+      "mnemonic": "call",
+      "operands": "0x95320",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x95320",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdb0",
+      "bytes": "83c00c",
+      "mnemonic": "add",
+      "operands": "eax, 0xc",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "add",
+      "expectedOperand": "eax, 0xc",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdc6",
+      "bytes": "c741044c091d03",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 4], 0x31d094c",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 4], 0x31d094c",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdcd",
+      "bytes": "c7410854bd68ee",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 8], 0xee68bd54",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rcx + 8], 0xee68bd54",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdd4",
+      "bytes": "488d4b18",
+      "mnemonic": "lea",
+      "operands": "rcx, [rbx + 0x18]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "lea",
+      "expectedOperand": "rcx, [rbx + 0x18]",
+      "passed": true
+    },
+    {
+      "rva": "0x77fdd8",
+      "bytes": "e8d357b2ff",
+      "mnemonic": "call",
+      "operands": "0x2a55b0",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x2a55b0",
+      "passed": true
+    },
+    {
+      "rva": "0x77fe14",
+      "bytes": "891401",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + rax], edx",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "dword ptr [rcx + rax], edx",
+      "passed": true
+    },
+    {
+      "rva": "0x2a76ca",
+      "bytes": "8b4204",
+      "mnemonic": "mov",
+      "operands": "eax, dword ptr [rdx + 4]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, dword ptr [rdx + 4]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a77a8",
+      "bytes": "8b4208",
+      "mnemonic": "mov",
+      "operands": "eax, dword ptr [rdx + 8]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "eax, dword ptr [rdx + 8]",
+      "passed": true
+    },
+    {
+      "rva": "0x2a77bd",
+      "bytes": "e82e772801",
+      "mnemonic": "call",
+      "operands": "0x152eef0",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x152eef0",
+      "passed": true
+    },
+    {
+      "rva": "0x2a77c2",
+      "bytes": "b001",
+      "mnemonic": "mov",
+      "operands": "al, 1",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "al, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x2a9e30",
+      "bytes": "32c0",
+      "mnemonic": "xor",
+      "operands": "al, al",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "xor",
+      "expectedOperand": "al, al",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae76",
+      "bytes": "ff4168",
+      "mnemonic": "inc",
+      "operands": "dword ptr [rcx + 0x68]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "inc",
+      "expectedOperand": "[rcx + 0x68]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae7f",
+      "bytes": "83e101",
+      "mnemonic": "and",
+      "operands": "ecx, 1",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "and",
+      "expectedOperand": "ecx, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae82",
+      "bytes": "488b4ccb58",
+      "mnemonic": "mov",
+      "operands": "rcx, qword ptr [rbx + rcx*8 + 0x58]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rbx + rcx*8 + 0x58]",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae87",
+      "bytes": "e824a68fff",
+      "mnemonic": "call",
+      "operands": "0x2a54b0",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x2a54b0",
+      "passed": true
+    },
+    {
+      "rva": "0x9aae99",
+      "bytes": "e8a2736eff",
+      "mnemonic": "call",
+      "operands": "0x92240",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "call",
+      "expectedOperand": "0x92240",
+      "passed": true
+    },
+    {
+      "rva": "0x92267",
+      "bytes": "488d041a",
+      "mnemonic": "lea",
+      "operands": "rax, [rdx + rbx]",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "lea",
+      "expectedOperand": "rax, [rdx + rbx]",
+      "passed": true
+    },
+    {
+      "rva": "0x922aa",
+      "bytes": "48894708",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rdi + 8], rax",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "mov",
+      "expectedOperand": "[rdi + 8], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x95347",
+      "bytes": "492bf0",
+      "mnemonic": "sub",
+      "operands": "rsi, r8",
+      "assertion": "mnemonic equals expected and operand contains expected text",
+      "expectedMnemonic": "sub",
+      "expectedOperand": "rsi, r8",
+      "passed": true
+    }
+  ],
+  "assertionCount": 52,
+  "passed": true,
+  "sourceHashes": {},
+  "limitations": [
+    "Instruction anchors and full selected function reading support the bounded framing/staging/consumption audit; no network transport or whole-game semantic closure.",
+    "No game/save/MP execution; observer callbacks and mapping lifecycle remain unresolved."
+  ]
+}
