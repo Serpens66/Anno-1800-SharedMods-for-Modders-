@@ -250,6 +250,29 @@ class ContractQueries(unittest.TestCase):
         self.assertTrue(any('unpinned chain history source' in x for x in result['errors']))
         self.assertTrue(any('Invalid chain history phases' in x for x in result['errors']))
 
+    def test_access_query_preserves_exposure_and_runtime_boundary(self):
+        entry = {'id': 'event.[native]', 'source': 'audit.md', 'availability': 'static-wired',
+                 'targetRvas': ['0x10'], 'runtimeTested': False,
+                 'unknowns': ['Payload lifetime and multiplayer authority.']}
+        self.data['accessPoints'] = [entry]
+        before = copy.deepcopy(self.data)
+        self.assertEqual(native.query(self.data, 'access', '[native]'), [entry])
+        self.assertEqual(native.query(self.data, 'access', '.*'), [])
+        self.assertEqual(native.query(self.data, 'stats')['accessAvailability'], {'static-wired': 1})
+        self.assertEqual(native.query(self.data, 'gaps')['accessPoints'], [entry])
+        self.assertEqual(self.data, before)
+        result = native.verify(self.data, self.path)
+        self.assertTrue(result['passed'], result['errors'])
+
+    def test_access_rejects_missing_dossier_and_unqualified_readiness(self):
+        self.data['accessPoints'] = [{'id': 'event.bad', 'source': 'unreviewed.md',
+                                     'availability': 'ready-to-call', 'targetRvas': ['0x999']}]
+        result = native.verify(self.data, self.path)
+        self.assertFalse(result['passed'])
+        self.assertTrue(any('accessPoints source' in error for error in result['errors']))
+        self.assertTrue(any('audited function dossiers' in error for error in result['errors']))
+        self.assertTrue(any('runtime acceptance' in error for error in result['errors']))
+
 
 if __name__ == '__main__':
     unittest.main()

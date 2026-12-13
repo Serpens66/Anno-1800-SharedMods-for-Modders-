@@ -2,6 +2,8 @@
 
 Start here when a task depends on how Anno 1800 implements a feature. Read the [game-system contracts](game-systems.md), then the original topic audit linked there. Use [the Stronghold comparison](stronghold-methodology.md) for the reasoning and preservation rules behind this baseline. It transfers an investigation method, not Stronghold's game contracts.
 
+**Current broad entry point:** [Reusable engine foundations and richer scripting access](platform-overview.md), with [coverage/depth decisions](platform-coverage.json). The maintained catalogue now has 323 functions, 211 fields, 251 typed relationships and 36 access points. Earlier counts/receipts below remain historical. Twenty of the new function dossiers are tiny event-selector thunks; event payload coverage remains separately bounded.
+
 This baseline has two distinct deliverables: a maintained, portable semantic catalogue in [contracts.json](contracts.json), and reproducible local machine-code indexes generated from the user's executable. A queryable index helps locate evidence. A feature audit determines whether that evidence supports a change. Neither a decompiler project nor an automatically reconstructed call graph is a complete description of the game.
 
 ## Reading order for a new chat
@@ -146,3 +148,13 @@ The [new frontier receipt](validation-frontiers-20261213.json) records **54 addi
 - [Trigger runtime lifecycle](../trigger-runtime-lifecycle.md): extends keys, creator tables, strong/weak index membership, selected condition update/evaluator/action gates and common serialization. A third key ordinal is not established; complete special creation, scheduler/graph restoration and active XML restart outcome remain partial.
 
 The [current chain register](state-chains.md) is the reading entry point. Query `chain` returns both current scope and preserved `history` snapshots. New checks reject unpinned historical sources, missing phase dossiers and absent previous-catalogue provenance. Exact bytes/source hashes, bounded semantic tracing and game/save/MP acceptance remain separate.
+
+## Broad engine foundations and existing script access
+
+[The platform continuation receipt](validation-platform-20261213.json) records 88 additional dossiers, 47 fields, 69 relationships and 596 byte/data assertions. The [overview](platform-overview.md) covers all five engine domains and explains why identity, existing Python/event routes and a selected configuration reader received deeper effort while outer save/transport and generic factory/lifetime remain bounded frontiers.
+
+New owned chapters: [object/component foundations](../object-component-foundations.md), [events/update](../event-update-foundations.md), [script runtimes](../script-runtime-bridges.md) and [modifiers/effects](../modifier-effect-foundations.md). Native code establishes current CPython initialization, module publication, selected event-list lazy subscriptions and Python callable invocation; current shipped scripts independently demonstrate selected usage. This is stronger than old metadata, while live switch/restore, payload fields, full lifetime and MP remain untested here.
+
+Use `python tools/native_contracts.py access ObjectBuilt` or `access python` for evidence-qualified paths, target dossiers, requirements and unknowns. The 36 access entries include existing exposed routes and native-only candidates; they are not 36 certified external-call APIs. [The metadata helper](../../tools/dump_python_bindings.py) supports later passive inventory without invoking native event getters. New decompiler recognition accepts actual PE-named sym functions as well as anonymous fcn functions; the earlier flagged PyInit observation is preserved and a fresh accepted export is pinned.
+
+The current storage chain retains its prior history while correcting 32 to 64 potential context slots. Source identity, semantic role, storage/ABI confidence, script exposure and runtime acceptance remain independent layers.

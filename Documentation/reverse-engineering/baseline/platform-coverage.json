@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "scope": "Broad engine-foundation overview with selected high-value native audits; not exhaustive game reconstruction or live bridge implementation.",
+  "goal": "Reusable RE basis for other chats, prioritizing mod benefit versus investigation cost.",
+  "domains": [
+    {
+      "id": "objects-components",
+      "overview": "platform-overview.md#the-five-domain-map",
+      "evidence": [
+        "../object-component-foundations.md"
+      ],
+      "depth": "selected native identity/context/registry/path chains plus component lifecycle map",
+      "remaining": [
+        "delete/reuse and global lifetime/thread contracts",
+        "universal factory/component creation"
+      ]
+    },
+    {
+      "id": "events-updates",
+      "overview": "platform-overview.md#the-five-domain-map",
+      "evidence": [
+        "../event-update-foundations.md",
+        "../game-clock-integration.md"
+      ],
+      "depth": "selected existing Python and Lua/native registration, dispatch and list lifetime",
+      "remaining": [
+        "all payload fields and timers",
+        "live firing, teardown and authority"
+      ]
+    },
+    {
+      "id": "serialization-restoration",
+      "overview": "platform-overview.md#the-five-domain-map",
+      "evidence": [
+        "../object-component-foundations.md",
+        "../unlock-bootstrap-persistence.md",
+        "../trigger-runtime-lifecycle.md"
+      ],
+      "depth": "cross-system map with existing concrete codecs and reset/owner distinctions",
+      "remaining": [
+        "outer load/file/version envelopes",
+        "script-owned persistence service"
+      ]
+    },
+    {
+      "id": "modifiers-effects",
+      "overview": "platform-overview.md#the-five-domain-map",
+      "evidence": [
+        "../modifier-effect-foundations.md",
+        "property-families.json",
+        "../economy-storage-lifecycle.md"
+      ],
+      "depth": "40-property schema index, selected native reader/binder, reused capacity contributor chain",
+      "remaining": [
+        "arbitrary live stacking/apply/remove",
+        "production-cycle consumers and refresh"
+      ]
+    },
+    {
+      "id": "commands-multiplayer",
+      "overview": "platform-overview.md#commands-context-and-multiplayer",
+      "evidence": [
+        "../meta-message-pipeline.md",
+        "../lua-multiplayer-audit.md",
+        "../economy-storage.md",
+        "../simulation-clock.md"
+      ],
+      "depth": "connected current bounded framing/context/command classifications",
+      "remaining": [
+        "MP transport/authority and duplicate-execution acceptance",
+        "all operation-specific receiver/ownership rules"
+      ]
+    }
+  ],
+  "scriptingAccess": {
+    "overview": "platform-overview.md#existing-python-is-a-concrete-access-route",
+    "evidence": [
+      "../script-runtime-bridges.md",
+      "../event-update-foundations.md"
+    ],
+    "catalogue": "contracts.json",
+    "query": "python tools/native_contracts.py access GameEvents",
+    "metadataTool": "../../tools/dump_python_bindings.py",
+    "interpretation": "Existing source/native-wired routes and explicit prerequisites. No new game/runtime/MP validation or installed custom host is claimed."
+  },
+  "prioritization": "platform-overview.md#effortvalue-decisions",
+  "runtimeTested": false
+}

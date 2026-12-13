@@ -35,7 +35,7 @@ For a progressive, human-readable introduction with collapsible code examples an
 | Make mods compose safely and decide when to use a shared mod | [Mod compatibility](foundations/mod-compatibility.md) |
 | Allocate identifiers and convert binary formats | [Identifiers and tools](foundations/identifiers-and-tools.md) |
 | Choose external editors, viewers and converters; use and update Anno Toolbox | [Modding tools](modding-tools/README.md) |
-| Investigate native game behavior and design build-specific patches or hooks | [Reverse engineering](reverse-engineering/README.md), [native baseline and queries](reverse-engineering/baseline/README.md), [function/parameter/state contracts](reverse-engineering/baseline/game-systems.md) |
+| Investigate native game behavior and design build-specific patches or hooks | [Engine foundations and scripting access](reverse-engineering/baseline/platform-overview.md), [Reverse engineering](reverse-engineering/README.md), [native baseline and queries](reverse-engineering/baseline/README.md), [function/parameter/state contracts](reverse-engineering/baseline/game-systems.md) |
 | Configure authoring tools and inspect generated deployment | [Authoring tools](foundations/authoring-tools.md) |
 | Write an XML patch | [ModOps](xml/modops.md) and [XPath](xml/xpath.md) |
 | Copy nodes or construct lists | [Dynamic content](xml/content-and-lists.md) |

@@ -196,3 +196,15 @@ The previous lifecycle frontier paragraph is further refined by [the new chain a
 - Both inspected trigger key formatters use AutoRegister%d_%d. The older zero-ordinal inference is unsupported by the actual two-placeholder literal/argument flow. Concrete trigger update/action/index/serialization links are traced, while other creators, full scheduler/restoration and Serp's active XML restart result remain unresolved.
 
 Earlier receipts are unchanged; current-chain history and function follow-ups preserve the original claim and identify the new evidence.
+
+## Platform and existing Python boundary refinements (2026-12-13)
+
+[The reusable platform audit](../reverse-engineering/baseline/platform-overview.md) refines the following points:
+
+- Python is not merely legacy binding metadata in this image: a constructor-bound lifecycle calls CPython bootstrap; real modules/instances and selected event subscriptions/callables are wired. Live input switching/restoration, all file-entry routes, overloads, lifetime, teardown and MP remain distinct untested boundaries.
+- Python event property access can register a native listener. Empty-list emission can detach it, so appending to a retained list alias does not necessarily re-arm it. Passive inventory must leave descriptors unevaluated.
+- ADE000 validates a cached identity/context and uses mask 0x7F; that is not an established universal IsAlive or ownership contract. Another Session lookup uses mask 1. Cached pointers require initialized owners and safe lifetime.
+- The inspected context table contains 64 eight-byte slots over +0x48..+0x248, independently confirmed by the 0x3F indexed getter. The historical 32-slot statement was a counting error; the synchronous traversal conclusion remains valid. Old chapter/receipt bytes are retained; current chain history and function follow-ups carry the correction.
+- AdditionalOutput config getters use a zero-based index and can return fallback zero. They read configured item/buff values, not effective live-factory production or universal effect stacking.
+
+Current access classifications and the [coverage/depth register](../reverse-engineering/baseline/platform-coverage.json) preserve what was actually traced versus deferred. No new runtime or multiplayer acceptance is inferred from a green integrity check.

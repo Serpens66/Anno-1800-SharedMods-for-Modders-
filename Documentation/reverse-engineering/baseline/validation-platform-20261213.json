@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "extensionId": "native-platform-20261213",
+  "scope": "Broad engine-foundation overview with selected high-value native audits; not exhaustive game reconstruction or live bridge implementation.",
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "previous": {
+    "catalogueSha256": "a06112c9084d190127daf14cd6f365f15df035cf7deeb29e7b34d9ac6537b823",
+    "validationSha256": "21e65f90b11d96d53a7ae3ddd44f40b4a1aa13a6a8860a664740ea782fa07696",
+    "generation": "11314eaeaf0476405a20",
+    "manifestSha256": "899c41edda3799371480f2be7ae75379f684147643bf4ab47bc1ae43d29e0438"
+  },
+  "current": {
+    "catalogueSha256": "891d0504df4269fc184cebda9ee516f9fb5674bedaf9de15140324e866602a57",
+    "functions": 323,
+    "fields": 211,
+    "typedRelationships": 251,
+    "stateChains": 11,
+    "chainStatus": {
+      "closed-static": 8,
+      "partial-static": 3
+    },
+    "accessPoints": 36,
+    "accessAvailability": {
+      "observed-lua": 2,
+      "static-native": 3,
+      "parallel-native-binding": 1,
+      "static-wired": 19,
+      "native-only-candidate": 2,
+      "shipped-script-use": 9
+    },
+    "addedFunctions": 88,
+    "addedFields": 47,
+    "addedRelationships": 69,
+    "includedTinyEventSelectorThunks": 20,
+    "generation": "f055d009aaf1032f55b0",
+    "manifestSha256": "e06912c4e505c9c21e54e988f3baef0fc8f4c044e9b7b78f6721e2b279a8b13d",
+    "recordFiles": {
+      "contracts.jsonl": {
+        "records": 4276,
+        "sha256": "15d6889c7521c1811232e43f189f480cb6142fd2f4222a0e2b370f54813908ad"
+      },
+      "edges.jsonl": {
+        "records": 1630702,
+        "sha256": "fc6b224487b71333cda1518e531d070581082063e08d2d3c527cf1f86bb505d4"
+      },
+      "imports.jsonl": {
+        "records": 745,
+        "sha256": "7b75372892dab9b216fa537c0b7c1219ad5b58eeafd0138e0e512c87bd7e4413"
+      },
+      "ranges.jsonl": {
+        "records": 279487,
+        "sha256": "1861aacba2fc1580951b136454896245c88ccecc3b84093f079c75809ba7991f"
+      },
+      "references.jsonl": {
+        "records": 921222,
+        "sha256": "1d89b2337ef92274f0df2eb34d0469fa2433c39ec03cf68d9823941cefab9838"
+      }
+    },
+    "extractor": {
+      "capstone": "5.0.9",
+      "name": "native_baseline.py",
+      "pefile": "2023.2.7",
+      "python": "3.12.8",
+      "sha256": "6c8709a595860d5709ad0589b09f995118abd7f91324bb922176d4a59699189c"
+    },
+    "verifierSha256": "0706cb6be03929d4fa92b14d1e1b179510bd8921379456f5b2538c4c7cc5cf41",
+    "targetedExporterSha256": "dfe5e9718d2888e0bb72ce7228c11db0dbee163f1097fae33f0c8e2dd91812c6"
+  },
+  "newSources": [
+    {
+      "path": "../object-component-foundations.md",
+      "sha256": "445ac2eba2633e4aa4eec5c8d339653f6df1f1fb564528da0b659cbf85046ba7",
+      "reviewScope": "broad identity/lifecycle/serializationnavigation plus new complete bounded lookup/reference/pathcompiler/parallelidentitywrapper audit; remainingglobalcontracts explicit"
+    },
+    {
+      "path": "../script-runtime-bridges.md",
+      "sha256": "9e6331c6f114b8208efd91c91b18d41d641b269770a0153ebc1ae4505e8263ae",
+      "reviewScope": "Current interpreter initialization, selected namespace publication/input flag/execution and owner release; complete live/MP/teardown excluded."
+    },
+    {
+      "path": "../event-update-foundations.md",
+      "sha256": "62a4ab61c945095150486587899875a075f8b5454147eaed2cb285c871e65522",
+      "reviewScope": "Broad event surfaces plus selected Python native lazy-list bridge, Lua adapters and phase map; live/thread/MP/teardown frontiers explicit"
+    },
+    {
+      "path": "../modifier-effect-foundations.md",
+      "sha256": "84c70749842fe46da1fc56ffb4cb964249f822942e9c62b3e9991532dcc921e6",
+      "reviewScope": "broad schema map plus selected parameter/configuration getter/binder native chain"
+    }
+  ],
+  "evidenceReceipts": [
+    {
+      "path": "evidence/object-component-foundations-20261213.json",
+      "sha256": "4ebc02fe3daba0a7dd8e8d3fac56fbd4e9cc8076d7b3dee880c5a3e8a77b077c"
+    },
+    {
+      "path": "evidence/script-runtime-bridges-20261213.json",
+      "sha256": "0cfd9e3ea1c3a9dd66fc1fd48991fe7925af19bdb370cf1dab66fd4da26a627d"
+    },
+    {
+      "path": "evidence/event-update-foundations-20261213.json",
+      "sha256": "2116220960956bc29932cf428e6b6f98d16e207ed2488fec1035fa4f633ff493"
+    },
+    {
+      "path": "evidence/modifier-effect-foundations-20261213.json",
+      "sha256": "91e9a70718c0dfa455016db16b1d3167d3665630cfa482cdc0664863de511e56"
+    }
+  ],
+  "nativeVerification": {
+    "passed": true,
+    "checks": 5213,
+    "byteAssertions": 1607,
+    "instructionAssertions": 1444,
+    "newByteAssertions": 596,
+    "reviewedCodeRangesChecked": 34,
+    "receiptCount": 16,
+    "executableChecked": true,
+    "vanillaChecked": true,
+    "reportSha256": "18e4c7ae9f7dc4ce90ee73632067e16db8febb8a201fc56e453e7dbfbec10724"
+  },
+  "decompilation": {
+    "passed": true,
+    "runs": [
+      {
+        "run": "42701bf6e5364eaeb003b068803df9de",
+        "targets": 4
+      },
+      {
+        "run": "2e4d3bf3198d43d2b81004852e809851",
+        "targets": 5
+      },
+      {
+        "run": "019eb9b8a0ed4fd899e2ee1495b94316",
+        "targets": 1
+      },
+      {
+        "run": "fb776711e42e4fa58e37acafaef2c980",
+        "targets": 3
+      },
+      {
+        "run": "eb477c3a737341b88316da8f00588dda",
+        "targets": 5
+      },
+      {
+        "run": "26118506e90d4d5691eb5c28dfd9bb26",
+        "targets": 6
+      },
+      {
+        "run": "1e8d6b5b44fa46f789aa35765037f435",
+        "targets": 4
+      },
+      {
+        "run": "234dd1aab4c9498ba822152089f0d3f1",
+        "targets": 6
+      },
+      {
+        "run": "fee6759b6ce44718bce0a91625aee6f6",
+        "targets": 8
+      },
+      {
+        "run": "119f9f389c694cc59937c91e5fdced14",
+        "targets": 5
+      },
+      {
+        "run": "e20445cbc7e84e529fa8a3060d08de4e",
+        "targets": 3
+      },
+      {
+        "run": "501d78d646934ea1b751e0f1abfd394b",
+        "targets": 2
+      },
+      {
+        "run": "4cd6f61eb03c4315bfd3d9520584e448",
+        "targets": 2
+      },
+      {
+        "run": "a7e34b6b99fe4cf6990090c0a693e9f9",
+        "targets": 2
+      }
+    ],
+    "manifestCount": 14,
+    "acceptedExports": 56,
+    "reportSha256": "cfbc662e8b26970bc019c64fd9a38431450a027e637e7bee98a50a425b24fc66",
+    "scope": "All retained accepted targets in four new receipts; prior named-export false negative retained, fresh accepted export pinned."
+  },
+  "rawIndexVerification": {
+    "passed": true,
+    "moduleCompared": true,
+    "reportSha256": "a95545ef96694f7f5f912188fdfd80af536744f6c00f13a30f85ce16b4fc709e",
+    "checks": "Record checksums, SQLite integrity/full ordered payload equality and installed module hash."
+  },
+  "preservation": {
+    "previousManifestPreserved": true,
+    "allPriorChapterReceiptAndValidationPinsUnchanged": true,
+    "priorFunctionClaimsPreservedWithAdditiveFollowups": true,
+    "priorEdgesPreservedAsPrefix": true,
+    "priorFieldsPreservedExceptDocumentedCorrections": true,
+    "fieldCorrections": [
+      {
+        "owner": "session enumeration complete manager",
+        "offset": "0x48",
+        "from": "pointer[32]",
+        "to": "pointer[64]",
+        "originalSnapshotPreserved": true
+      }
+    ],
+    "contextCountChainHistoryPreserved": true,
+    "rawRecordFilesIdenticalToPrior": [
+      "ranges.jsonl",
+      "edges.jsonl",
+      "references.jsonl",
+      "imports.jsonl"
+    ]
+  },
+  "researchCoverage": {
+    "domains": [
+      "objects-components",
+      "events-updates",
+      "serialization-restoration",
+      "modifiers-effects",
+      "commands-multiplayer"
+    ],
+    "coverageSha256": "6642a3513394adf229454ebf6a7432a6f32e0fb6c34fd7caa96a5e8a2e8d042d",
+    "overviewSha256": "789667f617bd9aa3bb467bbb3f4f01f2317e289139f4de64a7bc080159611c6e",
+    "propertyFamilies": 40,
+    "propertyInventorySha256": "a12a888b8f1c4c803e767aedb701fc389cac4e787caf84c043c724f326ba8fe4",
+    "goalAuditSha256": "3b81ed373d3c3f3c7e3ced432ecf86c7472b636a575647622e2ce671c00c6589",
+    "interpretation": "All requested broad research domains covered; selected high-value depth; explicit remaining native/runtime frontiers are not claimed solved."
+  },
+  "runtimeComponents": {
+    "python35.dll": {
+      "sha256": "77f7c39786ac5112d553afb3f31551cfc1a1c26e4b0425fff1c8c951e96ea82a",
+      "fileVersion": "3.5.2",
+      "productVersion": "3.5.2",
+      "scope": "Installed file independently hashed/version-read; live loaded module not observed."
+    }
+  },
+  "querySmokes": {
+    "passed": true,
+    "reportSha256": "47d381ec33673bf717049a6827ed1141b7be722bf2849c681e6fb5cfa940d656",
+    "scope": "Portable access CLI/queries, new leaf dossier, old leaf callers, chain history and corrected current field type."
+  },
+  "pythonInventoryTool": {
+    "passedOffline": true,
+    "python35SyntaxChecked": true,
+    "raisingDescriptorAndProxyTested": true,
+    "syntheticUtf8CrlfCaptureSha256": "8773d087e830205831f68b4767e7b36684b93250307c76a8a89d002d3eb1dcaa",
+    "toolSha256": "c279b483883af340608d8d14b0bb7d294ce9461b7a3dd0ff309f7c96a17c4898",
+    "gameExecutionTested": false
+  },
+  "automatedTests": {
+    "passed": true,
+    "tests": 66,
+    "reportSha256": "774813782086e417f1dd2225635b12240b4fb15518111baf57352eee6c49c03b",
+    "scope": "Curated access/history/source integrity, native generations/index, exporter named-function/error handling, descriptor-free inventory, Python35 syntax, setup/isolated docs."
+  },
+  "documentationValidation": {
+    "passed": true,
+    "textFilesChecked": 499,
+    "internalLinksChecked": 3639,
+    "xmlBlocksChecked": 733,
+    "findings": [],
+    "reportSha256": "b24d69a1d5572dcb06c95a9728f485cf4740afe0d1328593c166b72390f78f39",
+    "finalMetadataCheckPassed": true
+  },
+  "runtime": {
+    "game": false,
+    "save": false,
+    "multiplayer": false,
+    "newNativeHostInstalled": false
+  },
+  "limitations": [
+    "Research completion is the requested broad foundation plus selected evidence-based deeper audits, not complete reconstruction of every native system.",
+    "Existing script exposure/native wiring and shipped usage do not certify every live state, callable ABI, payload lifetime or multiplayer authority.",
+    "Live interpreter switch/restore, arbitrary event payloads, global teardown/thread ownership, outer save/version and transport remain explicit future acceptance/audit work."
+  ],
+  "gitDiffCheck": {
+    "passed": true,
+    "scope": "Final read-only git diff --check; no commit/publication."
+  }
+}

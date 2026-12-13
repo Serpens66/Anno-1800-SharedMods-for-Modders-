@@ -37,3 +37,11 @@ For XML/trigger/Lua reader scenarios and the one-time migration checks, see [con
 ## Curated state-chain queries
 
 `python tools/native_contracts.py chain clock` (or `chain unlock`, `chain storage`, `chain trigger`) reads the portable curated register without native tools. `stats`, `function`, `field`, `edges`, `search` and `gaps` remain available. Chains retain their boundary, ordered function phases and unresolved consumers. A function's additive `followups` preserve later corrections next to its original source. Refined chains retain a `history` snapshot of the previous boundary, status, phases and remaining frontiers. Verification checks the historical source pin, phase dossiers and previous-catalogue fingerprint; queries return current and historical scopes together. See [the state-chain guide](../reverse-engineering/baseline/state-chains.md).
+
+## Existing-script access and passive Python discovery
+
+`python tools/native_contracts.py access ObjectBuilt` searches the curated access register using only the standard library. Results keep exposure category, audited target dossiers, context/lifetime/error/MP unknowns and a separate runtime-tested flag. `stats`, `search` and `gaps` include the access register. An exposed name is not a complete callable ABI or permission to invoke an arbitrary native address.
+
+[The platform guide](../reverse-engineering/baseline/platform-overview.md#discover-names-without-activating-event-getters) explains `dump_python_bindings.py`. It defines Python-3.5-syntax helpers for an already selected game interpreter; it performs no automatic game import, getter evaluation or command call. An explicit call writes only the selected metadata output. Use a fresh capture filename. Offline tests verify descriptor/proxy avoidance, bounded discovery and syntax; actual in-game execution was not performed.
+
+The targeted native exporter now recognizes both fcn and PE-named sym decompiler definitions. Named-function/disassembly/diagnostic/timeout cases are tested. Historical rejected or timed-out exports remain historical; accepting a fresh export does not rewrite an older receipt.

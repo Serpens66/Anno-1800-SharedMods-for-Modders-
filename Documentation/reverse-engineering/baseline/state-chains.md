@@ -23,3 +23,7 @@ Historical function conclusions remain readable. Later `followups` carry their o
 The [frontier continuation receipt](validation-frontiers-20261213.json) records the further audit of the four formerly partial chains. The catalogue now holds **235 functions, 164 fields and 182 typed relationships**, with **8 closed-static and 3 partial-static chains**. A local closure does not certify its excluded scheduler or runtime lifetime.
 
 Each refined chain retains its prior status, boundary, phases and frontiers under `history`, tied to the previous catalogue fingerprint and pinned original chapter. Current conclusions point to the newer audit. Function follow-ups correct the inferred trigger ordinal without erasing its earlier evidence.
+
+## Platform continuation and context-count correction
+
+The [new platform map](platform-overview.md) covers the broader engine/scripting foundation. Current catalogue totals are 323 functions, 211 fields and 251 relationships, with the same 8 closed-static/3 partial-static chains and 36 separately qualified access entries. The object audit independently bounds context index to 0..63: the inspected traversal covers **64 pointer slots**, not the earlier stated 32. The storage chain's current phase wording/source and history retain this correction without changing its synchronous/flush conclusion or rewriting the old receipt. Read [the precise correction](../object-component-foundations.md#correction-the-inspected-session-pointer-table-has-64-slots).

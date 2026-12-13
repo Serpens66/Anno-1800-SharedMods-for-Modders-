@@ -17,6 +17,8 @@ from pathlib import Path
 DEFAULT_CONTRACTS = Path(__file__).resolve().parents[1] / 'reverse-engineering/baseline/contracts.json'
 PARAMETER_KEYS = {'position', 'location', 'nativeType', 'meaning', 'unit', 'transform', 'unknown'}
 HEX_HASH = re.compile(r'[0-9a-fA-F]{64}')
+ACCESS_AVAILABILITY = {'observed-lua', 'static-wired', 'shipped-script-use', 'static-native',
+                       'parallel-native-binding', 'native-only-candidate', 'candidate'}
 
 
 def load_contracts(path=DEFAULT_CONTRACTS):
@@ -58,12 +60,17 @@ def query(data, command, text=None):
                 'edges': len(data.get('edges', [])),
                 'stateChains': len(data.get('stateChains', [])),
                 'chainStatus': dict(Counter(x.get('status', 'unknown') for x in data.get('stateChains', []))),
+                'accessPoints': len(data.get('accessPoints', [])),
+                'accessAvailability': dict(Counter(x.get('availability', 'unknown') for x in data.get('accessPoints', []))),
+                'accessInterpretation': 'Exposure evidence is not runtime acceptance, full callable ABI or multiplayer authority.',
                 'confidence': dict(Counter(row.get('confidence', 'unknown') for row in functions)),
                 'parameterListsUndocumented': sum(not row.get('parameters') for row in functions),
                 'parameterInterpretation': 'Empty/missing parameter lists are undocumented, not zero arity.'}
     if command == 'search':
         return {key: [row for row in data.get(key, []) if literal_matches(row, text)]
-                for key in ('functions', 'fields', 'edges', 'sources', 'stateChains')}
+                for key in ('functions', 'fields', 'edges', 'sources', 'stateChains', 'accessPoints')}
+    if command == 'access':
+        return [row for row in data.get('accessPoints', []) if literal_matches(row, text)]
     if command == 'chain':
         return [row for row in data.get('stateChains', []) if literal_matches(row, text)]
     if command == 'function':
@@ -82,6 +89,7 @@ def query(data, command, text=None):
                 address(row['fromRva']) in selected or address(row['toRva']) in selected]
     if command == 'gaps':
         return {'limitations': data.get('limitations', []),
+                'accessPoints': data.get('accessPoints', []),
                 'stateChains': data.get('stateChains', []),
                 'chainInterpretation': 'Closed-static applies only to the recorded boundary. Historical function limitations remain visible beside follow-up findings.',
                 'functions': [{'rva': row['rva'], 'name': row['name'],
@@ -196,7 +204,7 @@ def verify(data, contracts_path, exe=None, vanilla=None):
         except (KeyError, ValueError, TypeError, OSError) as error:
             errors.append(f'Invalid source pin: {error}')
     checked('source pins present', bool(pinned), 'No pinned source evidence is present.')
-    for key in ('functions', 'fields', 'edges', 'stateChains'):
+    for key in ('functions', 'fields', 'edges', 'stateChains', 'accessPoints'):
         for item in data.get(key, []):
             try:
                 path = source_file(base, item['source'])
@@ -204,6 +212,26 @@ def verify(data, contracts_path, exe=None, vanilla=None):
                         f'Missing or unpinned {key} source: {item["source"]}')
             except (KeyError, ValueError, TypeError) as error:
                 errors.append(f'Invalid {key} source: {error}')
+
+    access_ids = set()
+    for access in data.get('accessPoints', []):
+        try:
+            identity = access['id']
+            checked(f'access identity {identity}', isinstance(identity, str) and bool(identity) and identity not in access_ids,
+                    'Missing or duplicate access-point identity.')
+            access_ids.add(identity)
+            checked(f'access availability {identity}', access.get('availability') in ACCESS_AVAILABILITY,
+                    f'Unknown access evidence classification: {identity}')
+            targets = access.get('targetRvas', [])
+            checked(f'access targets {identity}', isinstance(targets, list) and bool(targets)
+                    and all(address(target) in ids for target in targets),
+                    f'Access point needs audited function dossiers: {identity}')
+            checked(f'access limits {identity}', bool(access.get('limitations') or access.get('unknowns')),
+                    f'Access point needs explicit limitations/unknowns: {identity}')
+            checked(f'access runtime evidence {identity}', isinstance(access.get('runtimeTested'), bool),
+                    f'Access point must separate runtime acceptance from exposure: {identity}')
+        except (KeyError, ValueError, TypeError) as error:
+            errors.append(f'Invalid access point: {error}')
 
     for row in rows:
         for followup in row.get('followups', []):
@@ -346,7 +374,7 @@ def main(argv=None):
     commands = parser.add_subparsers(dest='command', required=True)
     for command in ('stats', 'gaps'):
         commands.add_parser(command)
-    for command in ('search', 'function', 'field', 'edges', 'chain'):
+    for command in ('search', 'function', 'field', 'edges', 'chain', 'access'):
         commands.add_parser(command).add_argument('text')
     check = commands.add_parser('verify')
     check.add_argument('--exe', type=Path, help='Also compare module hash and recorded RVA instruction bytes (requires pefile).')

@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 import uuid
 
@@ -17,6 +18,14 @@ from workspace_paths import DOC, configured_path, output_path
 def sha256(path):
     with path.open('rb') as stream:
         return hashlib.file_digest(stream, 'sha256').hexdigest()
+
+
+def decompilation_observed(text, error_text, exit_code, timed_out=False):
+    """Accept reconstructed anonymous or PE-named functions, not disassembly alone."""
+    header = re.search(r'^\s*[^\n;{}]*\b(?:fcn|sym)\.[\w.$]+\([^\n]*\)\s*\n\s*\{', text, re.MULTILINE)
+    decoder_error = any(word in error_text.casefold() for word in
+                        ('error:', 'cannot decompile', 'failed to', 'not found'))
+    return exit_code == 0 and not timed_out and bool(header) and '}' in text and not decoder_error
 
 
 def main():
@@ -84,13 +93,11 @@ def main():
         text = prefix.with_suffix('.txt').read_text('utf-8', errors='replace')
         error_text = prefix.with_suffix('.stderr.txt').read_text('utf-8', errors='replace')
         # Exit status alone does not establish an export. Retain stderr and withhold success on backend errors.
-        decompiled = '{' in text and '}' in text and 'fcn.' in text
-        decoder_error = any(word in error_text.casefold() for word in ('error:', 'cannot decompile', 'failed to', 'not found'))
         entry = {
             'rva': hex(rva), 'va': hex(image_base + rva), 'commands': commands,
             'elapsedSeconds': round((datetime.now(timezone.utc) - started).total_seconds(), 3),
             'exitCode': exit_code, 'timedOut': timed_out,
-            'exportObserved': exit_code == 0 and decompiled and not decoder_error,
+            'exportObserved': decompilation_observed(text, error_text, exit_code, timed_out),
             'stdout': prefix.with_suffix('.txt').name,
             'stdoutSha256': sha256(prefix.with_suffix('.txt')),
             'stderr': prefix.with_suffix('.stderr.txt').name,

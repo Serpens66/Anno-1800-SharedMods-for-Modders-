@@ -1,0 +1,943 @@
+{
+  "properties": [
+    {
+      "property": "ConditionIsBuffed",
+      "fields": [
+        {
+          "name": "Buff",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "RequiredAmount",
+          "dataType": "Integer",
+          "upgradeName": null
+        },
+        {
+          "name": "UseEffectHandler",
+          "dataType": "Boolean",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ActionBuff",
+      "fields": [
+        {
+          "name": "BuffAsset",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "AddBuff",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "BuffProcessingParticipant",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "AffectedParticipant",
+          "dataType": "Choice",
+          "upgradeName": null
+        },
+        {
+          "name": "BuffTimeout",
+          "dataType": "Time",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "IncidentBuffConfig",
+      "fields": [
+        {
+          "name": "PerIncidentBuffConfig",
+          "dataType": "Array",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "MetaBuffHandler",
+      "fields": [],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "BuffFactory",
+      "fields": [
+        {
+          "name": "ProductionBuffs",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "ProductionBuffScope",
+          "dataType": "Choice",
+          "upgradeName": null
+        },
+        {
+          "name": "ProductionBuffDistance",
+          "dataType": "Integer",
+          "upgradeName": null
+        },
+        {
+          "name": "BaseBuff",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "BaseBuffScope",
+          "dataType": "Choice",
+          "upgradeName": null
+        },
+        {
+          "name": "BaseBuffDistance",
+          "dataType": "Integer",
+          "upgradeName": null
+        },
+        {
+          "name": "CanBeAffectedByAdditionalWorkforce",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "RangeIncreasePerHundredAdditionalWorkforce",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "ProvidesPublicServiceNeed",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "PublicServiceData",
+          "dataType": "Struct",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "AttackableUpgrade",
+      "fields": [
+        {
+          "name": "MaxHitpointsUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MaximumHitPoints"
+        },
+        {
+          "name": "SelfHealUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "SelfHealPerHealTick"
+        },
+        {
+          "name": "SelfHealPausedTimeIfAttackedUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "SelfHealPausedTimeIfAttacked"
+        },
+        {
+          "name": "MoralePowerUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MoralePower"
+        },
+        {
+          "name": "DamageReceiveFactor",
+          "dataType": "Array",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "AttackerUpgrade",
+      "fields": [
+        {
+          "name": "AttackRangeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "AttackRange"
+        },
+        {
+          "name": "BaseDamageUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "BaseDamage"
+        },
+        {
+          "name": "ReloadTimeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ReloadTime"
+        },
+        {
+          "name": "AccuracyUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "AccuracyBaseIncreasePercentage"
+        },
+        {
+          "name": "UseProjectile",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "AddStatusEffects",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "LineOfSightRangeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "LineOfSightRange"
+        },
+        {
+          "name": "MoraleDamage",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "HitpointDamage",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "DamageFactor",
+          "dataType": "Array",
+          "upgradeName": null
+        },
+        {
+          "name": "AttackSpeedUpgrade",
+          "dataType": "Integer",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "Buff",
+      "fields": [
+        {
+          "name": "PossibleFluffTexts",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "AddedInfolayer",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "ShortName",
+          "dataType": "Text",
+          "upgradeName": null
+        },
+        {
+          "name": "ShouldBeShownInForeignObjectMenu",
+          "dataType": "Boolean",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "BuildingUpgrade",
+      "fields": [
+        {
+          "name": "MaintenanceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MaintenanceAmountFactor"
+        },
+        {
+          "name": "PublicServiceFullSatisfactionDistance",
+          "dataType": "Upgrade",
+          "upgradeName": "FullSatisfactionDistance"
+        },
+        {
+          "name": "PublicServiceNoSatisfactionDistance",
+          "dataType": "Upgrade",
+          "upgradeName": "NoSatisfactionDistance"
+        },
+        {
+          "name": "ResolverUnitCountUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ResolverUnitCount"
+        },
+        {
+          "name": "ResolverUnitDecreaseUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IntensityDecreaseRate"
+        },
+        {
+          "name": "ResolverUnitMovementSpeedUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ResolverMovementSpeed"
+        },
+        {
+          "name": "WorkforceAmountUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "WorkforceAmountFactor"
+        },
+        {
+          "name": "ReplacingWorkforce",
+          "dataType": "Asset",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "CultureUpgrade",
+      "fields": [
+        {
+          "name": "ChangeModule",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "ForcedFeedbackVariation",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "AttractivenessUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "Attractiveness"
+        },
+        {
+          "name": "HideBuff",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "ShowInStatisticScreen",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "AdditionalModuleSoundLoop",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "ItemSetUpgrade",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "AttractivenessPerSetUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "AdditionalAttractivenessPerSet"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "DistributionUpgrade",
+      "fields": [
+        {
+          "name": "AddDeltas",
+          "dataType": "Vector",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "DivingBellUpgrade",
+      "fields": [
+        {
+          "name": "MinPickupTimeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MinPickupTime"
+        },
+        {
+          "name": "MaxPickupTimeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MaxPickupTime"
+        },
+        {
+          "name": "ScrapAmountLevelUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ScrapAmountLevel"
+        },
+        {
+          "name": "RarityWeightUpgrade",
+          "dataType": "Array",
+          "upgradeName": null
+        },
+        {
+          "name": "AllocationWeightUpgrade",
+          "dataType": "Array",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "EcoSystemProviderUpgrade",
+      "fields": [
+        {
+          "name": "DeltaValueUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "DeltaValue"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "EcoSystemUpgrade",
+      "fields": [
+        {
+          "name": "WaterRegenerationUpgrade100",
+          "dataType": "Upgrade",
+          "upgradeName": "WaterRegenerationUpgradeBase100"
+        },
+        {
+          "name": "AirRegenerationUpgrade100",
+          "dataType": "Upgrade",
+          "upgradeName": "AirRegenerationUpgradeBase100"
+        },
+        {
+          "name": "SoilRegenerationUpgrade100",
+          "dataType": "Upgrade",
+          "upgradeName": "SoilRegenerationUpgradeBase100"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "FactoryUpgrade",
+      "fields": [
+        {
+          "name": "ProductivityUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "BaseProductivity"
+        },
+        {
+          "name": "AddedFertility",
+          "dataType": "Asset",
+          "upgradeName": null
+        },
+        {
+          "name": "OutputAmountFactorUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "OutputAmountFactor"
+        },
+        {
+          "name": "AdditionalOutput",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "InputAmountUpgrade",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "ReplaceInputs",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "NeededAreaPercentUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "NeededAreaPercent"
+        },
+        {
+          "name": "MaxWorkerAmountUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MaxWorkerAmount"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "HeaterUpgrade",
+      "fields": [
+        {
+          "name": "HeatRangeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "HeatRange"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "IncidentInfectableUpgrade",
+      "fields": [
+        {
+          "name": "IncidentFireIncreaseUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IncidentFireIncreaseBase"
+        },
+        {
+          "name": "IncidentIllnessIncreaseUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IncidentIllnessIncreaseBase"
+        },
+        {
+          "name": "IncidentRiotIncreaseUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IncidentRiotIncreaseBase"
+        },
+        {
+          "name": "OverrideIncidentAttractiveness",
+          "dataType": "Array",
+          "upgradeName": null
+        },
+        {
+          "name": "IncidentExplosionIncreaseUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IncidentExplosionIncreaseBase"
+        },
+        {
+          "name": "IncidentArcticIllnessIncreaseUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IncidentArcticIllnessIncreaseBase"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "IncidentInfluencerUpgrade",
+      "fields": [
+        {
+          "name": "FireInfluenceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "FireInfluenceBase"
+        },
+        {
+          "name": "IllnessInfluenceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IllnessInfluenceBase"
+        },
+        {
+          "name": "RiotInfluenceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "RiotInfluenceBase"
+        },
+        {
+          "name": "DistanceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "DistanceMultiplier"
+        },
+        {
+          "name": "SpecialUnitHappinessThresholdUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "SpecialUnitHappinessThresholdBonus"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "IndustrializableUpgrade",
+      "fields": [
+        {
+          "name": "ProvideIndustrialization",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "ProvidedIndustrializationType",
+          "dataType": "Choice",
+          "upgradeName": null
+        },
+        {
+          "name": "ElectricityBoostUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ElectricityBoost"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "InfluenceSourceUpgrade",
+      "fields": [
+        {
+          "name": "InfluencePerModuleUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "InfluencePerModule"
+        },
+        {
+          "name": "InfluenceAmounUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "InfluenceAmount"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "IrrigationUpgrade",
+      "fields": [
+        {
+          "name": "PipeCapacityUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "PipeFillCapacity"
+        },
+        {
+          "name": "MaxDynamicFillCapacityUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "MaxDynamicFillCapacity"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ItemContainerUpgrade",
+      "fields": [
+        {
+          "name": "SocketCountUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "SocketCount"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "KontorUpgrade",
+      "fields": [
+        {
+          "name": "BlockHostileTakeover",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "BlockBuyShare",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "HappinessIgnoresMorale",
+          "dataType": "Boolean",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ModuleOwnerUpgrade",
+      "fields": [
+        {
+          "name": "ModuleLimitPercent",
+          "dataType": "Integer",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "MonumentUpgrade",
+      "fields": [
+        {
+          "name": "BonusRewardAmountUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "BonusRewardAmount"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "NewspaperUpgrade",
+      "fields": [
+        {
+          "name": "NewspaperArticleModifier",
+          "dataType": "Float",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "PassiveTradeGoodGenUpgrade",
+      "fields": [
+        {
+          "name": "GenProbability",
+          "dataType": "Integer",
+          "upgradeName": null
+        },
+        {
+          "name": "GenPool",
+          "dataType": "Asset",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "PierUpgrade",
+      "fields": [
+        {
+          "name": "PierSpeedUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "LoadingSpeed"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "PopulationUpgrade",
+      "fields": [
+        {
+          "name": "ResidentsUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ResidentMax"
+        },
+        {
+          "name": "StressUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "StressFactor"
+        },
+        {
+          "name": "InputBenefitModifier",
+          "dataType": "Vector",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "PowerplantUpgrade",
+      "fields": [
+        {
+          "name": "IndustrializationRangeUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IndustrializationDistance"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ProjectileUpgrade",
+      "fields": [
+        {
+          "name": "InnerDamageUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "InnerDamage"
+        },
+        {
+          "name": "OuterDamageRadiusUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "OuterDamageRadius"
+        },
+        {
+          "name": "PushForceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "PushForce"
+        },
+        {
+          "name": "PushDurationUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "PushDuration"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "RepairCraneUpgrade",
+      "fields": [
+        {
+          "name": "HealRadiusUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "HealRadius"
+        },
+        {
+          "name": "HealPerMinuteUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "HealPerMinute"
+        },
+        {
+          "name": "HealBuildingsPerMinuteUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "HealBuildingsPerMinute"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ResidenceUpgrade",
+      "fields": [
+        {
+          "name": "NeedProvideNeedUpgrade",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "AdditionalHappiness",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "AdditionalHeat",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "AdditionalResearch",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "GoodConsumptionUpgrade",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "WorkforceModifierInPercent",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "TaxModifierInPercent",
+          "dataType": "Float",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ResourceUpgrade",
+      "fields": [
+        {
+          "name": "FiniteResourceRegrowFactorUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "FiniteResourceRegrowFactor"
+        },
+        {
+          "name": "FiniteResourceRegrowIntervalUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "FiniteResourceRegrowInterval"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "ShipyardUpgrade",
+      "fields": [
+        {
+          "name": "ConstructionCostInPercent",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "ConstructionTimeInPercent",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "ReplaceAssemblyOptions",
+          "dataType": "Vector",
+          "upgradeName": null
+        },
+        {
+          "name": "AddAssemblyOptions",
+          "dataType": "Vector",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "TradeShipUpgrade",
+      "fields": [
+        {
+          "name": "ActiveTradePriceInPercent",
+          "dataType": "Float",
+          "upgradeName": null
+        },
+        {
+          "name": "LoadingSpeedUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "LoadingSpeedFactor"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "VehicleUpgrade",
+      "fields": [
+        {
+          "name": "ForwardSpeedUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "ForwardSpeed"
+        },
+        {
+          "name": "UpgradeDescription",
+          "dataType": "Text",
+          "upgradeName": null
+        },
+        {
+          "name": "MaintainanceUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "Maintenance"
+        },
+        {
+          "name": "ActivateWhiteFlag",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "ActivatePirateFlag",
+          "dataType": "Boolean",
+          "upgradeName": null
+        },
+        {
+          "name": "IgnoreWeightFactorUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IgnoreWeightFactor"
+        },
+        {
+          "name": "IgnoreDamageFactorUpgrade",
+          "dataType": "Upgrade",
+          "upgradeName": "IgnoreDamageFactor"
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "VisitorHarborUpgrade",
+      "fields": [
+        {
+          "name": "SpawnProbabilityFactor",
+          "dataType": "Upgrade",
+          "upgradeName": "SpawnProbabilityBase"
+        },
+        {
+          "name": "OverrideSpecialistPool",
+          "dataType": "Asset",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "VisitorUpgrade",
+      "fields": [],
+      "scope": "schema inventory; native arithmetic not inferred"
+    },
+    {
+      "property": "WarehouseUpgrade",
+      "fields": [
+        {
+          "name": "StorageCapacityModifier",
+          "dataType": "Integer",
+          "upgradeName": null
+        }
+      ],
+      "scope": "schema inventory; native arithmetic not inferred"
+    }
+  ],
+  "count": 40,
+  "schemaVersion": 1,
+  "source": "../modifier-effect-foundations.md",
+  "sourceHashes": {
+    "vanillaPath/data/config/export/main/asset/properties-toolone.xml": "bf8b81d19a54ab1e7086bc7d47e0239857335422cec6e299b527ef77d462593b",
+    "vanillaPath/data/config/export/main/asset/templates.xml": "099e887c72f97e3a443944e90d45ea544a3d83dd3dd440bf1e420ed709a187f8",
+    "vanillaPath/data/config/export/main/asset/properties.xml": "a9d10e0c450908ab8f7fb15d29852996a912eea536ccda7855f175cfd972c200",
+    "vanillaPath/data/config/export/main/asset/datasets.xml": "814e866f3bd38b271e0aa4fa91a1080e9e64121d54431d98c74d916739c30a48",
+    "vanillaPath/data/config/export/main/asset/assets.xml": "08b6cc7023aa1d834f2e6c2042848a3b3e2f13fcc44735a6248f6b6622d42c6a"
+  },
+  "interpretation": "Schema field index only; names and UpgradeName are not native arithmetic/lifetime/activation contracts."
+}

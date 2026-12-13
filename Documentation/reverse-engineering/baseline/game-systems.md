@@ -2,6 +2,8 @@
 
 This is the human-readable map of the curated [function and field dossiers](contracts.json). It connects the existing feature audits so a new chat can start from a state owner, a field or a consumer rather than an unexplained function address. It is a **partial semantic baseline**, tied to one executable. The raw function/call/reference catalogue supplies discovery coverage; neither its size nor this chapter closes every gameplay contract.
 
+The [platform overview](platform-overview.md) joins these dossiers into five reusable engine domains and existing scripting access routes. The object follow-up corrects the inspected context table to **64 slots**, using independent lookup bounds and traversal arithmetic; the earlier 32-slot wording remains only in its immutable historical audit. Current access entries separate exposure from callable ABI and runtime acceptance.
+
 ## Identity, confidence and reuse
 
 The independently hashed installed `Anno1800.exe` is SHA-256 `b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535`. The prior startup audit records PC build `18.4.1412158.165275`. All locations below are RVAs, not file offsets or ASLR-adjusted process addresses. The inspected preferred image base is `0x140000000`; use the actual loaded module base when observing a process.
