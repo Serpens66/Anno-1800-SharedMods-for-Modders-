@@ -2,6 +2,10 @@
 
 For explanation and research, read the topic chapters and their public links directly. No local configuration or access to Serp's computer is required. For creating or changing a mod, provide the current sources needed for its feature audit.
 
+## Choose the setup scope
+
+Ordinary modding uses extracted Vanilla data, mod sources and any relevant XML/Lua/resource tools below. Disassemblers, executable address maps, ABI checks and native hook tooling belong to the separate [native workflow](reverse-engineering/README.md). They are not routine modding prerequisites. See [retained local native references](reverse-engineering/local-references.md) for the workspace Steam copies; the temporary download tree is no longer an input.
+
 ## Give the chat access
 
 With a local assistant, open the downloaded Documentation folder and the relevant mod/source folders, or provide readable absolute paths. Explicitly ask it to read [AGENTS.md](AGENTS.md) when Documentation is not its working directory; do not assume instructions in a neighbouring folder are discovered automatically.
@@ -38,7 +42,6 @@ Copy [local.example.json](local.example.json) to ignored `local.json` in this fo
 | tools.annomod | Optional annomod executable for Anno 1800 patch testing and mod checks |
 | tools.xmltest | Optional actual Anno 1800 xmltest.exe for historical validation scripts |
 | tools.lua / tools.python | Optional interpreter paths |
-| tools.rizin / tools.sleigh | Optional Rizin executable and matching Sleigh specification directory for targeted native decompilation; see [native baseline](reverse-engineering/baseline/README.md) |
 | workspacePath | Optional root for research scans and historical workspace-relative identities |
 | researchPath | Optional directory containing explicitly obtained upstream research checkouts |
 | sources | Optional map from source identity to local file/directory, e.g. Anno-1800-Mods, SharedMods, notes:HowTo.xml, notes:info.txt, savegameTools |
@@ -60,3 +63,7 @@ Use an approved local PowerShell execution route; no machine-wide execution-poli
 Use [Annomod](modding-tools/annomod.md) for new command-line patch checks and diffs. The CLI works independently of VS Code. Configure the executable as `tools.annomod` and check its version before relying on its output.
 
 [Anno Modding Tools](https://github.com/anno-mods/vscode-anno/tree/19cda8edc73d65a622c9c5c588953a0170c337c6) includes an evaluator. Select its actual `external/xmltest.exe` for Anno 1800, not Anno 117's `xmltest2.exe`. Version 2.3.1 was the historical reviewed installation; verify the version/provenance of your own executable. VS Code is optional. The existing validation scripts that invoke `xmltest.exe` still require that executable.
+
+## Native research setup (separate workflow)
+
+For native EXE/DLL research and patch development, use the [native entry point](reverse-engineering/README.md), [baseline tools](reverse-engineering/baseline/README.md) and [local reference registry](reverse-engineering/local-references.md). Configure optional `tools.rizin` and `tools.sleigh` only for targeted decompilation. The retained Steam paths use the optional `nativeReferences` map: `steamExe`, `steamApi64`, and `manifest`. Their values are local paths in ignored local.json; binaries remain under ignored outputPath. Ordinary mods do not need these entries.

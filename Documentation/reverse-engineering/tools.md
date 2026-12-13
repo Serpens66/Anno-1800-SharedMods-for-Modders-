@@ -14,7 +14,7 @@ The local inventory was checked on 2026-12-12. The first six entries were found 
 
 Windows Debugger was also available locally for the 2026-12-12 follow-up. The x64 CDB 10.0.29708.1000 software breakpoint logged a known argument and let the control call return. See the [build-specific logging example](native-call-logging.md).
 
-For a native investigation, use a local copy of the game module and store the decompiler project under the research location selected in [local setup](../setup.md). Record the analyzer version and module identity with the result. For archive and serializer questions, start with the dedicated [Anno format tools](../foundations/identifiers-and-tools.md#filedbreader-conversion-pipeline). For patch selection and verification, return to the [reverse engineering workflow](README.md).
+For a native investigation, use the [retained workspace native references](local-references.md) or another independently identified local copy of the game module and store the decompiler project under the research location selected in [local setup](../setup.md). Record the analyzer version and module identity with the result. For archive and serializer questions, start with the dedicated [Anno format tools](../foundations/identifiers-and-tools.md#filedbreader-conversion-pipeline). For patch selection and verification, return to the [reverse engineering workflow](README.md).
 
 ## Executed native baseline tooling (2026-12-13)
 

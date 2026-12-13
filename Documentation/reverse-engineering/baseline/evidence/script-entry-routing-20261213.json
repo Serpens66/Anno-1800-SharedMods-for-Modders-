@@ -969,5 +969,7 @@
   "limitations": [
     "No native calls or game/save/MP execution.",
     "Complete Lua runner and post-read option semantics remain open."
-  ]
+  ],
+  "assertionCount": 116,
+  "passed": true
 }

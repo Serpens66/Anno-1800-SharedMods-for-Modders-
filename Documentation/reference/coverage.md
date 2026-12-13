@@ -231,3 +231,21 @@ The installed Python component and current code wiring establish a real existing
 
 - [The supplied-build comparison](../reverse-engineering/build-comparison.md) covers every file in both aligned Bin trees and the duplicate loose EXE: 26 shared identical files, two differing shared names, two Ubisoft-only and three supplied-only files. The supplied active loader identifies as UplayR2Unlocker; unchanged official Steam provenance is not established.
 - Both EXEs have 374 common named exports, but 362 RVAs move. Only nine of 323 32-byte dossier entry probes and 25 of 1572 historical receipt byte checks match at their prior RVA in the supplied image; all 1572 match the installed baseline. Counts describe static byte evidence, not migrated functions. Semantic cross-build audits, assets outside Bin, game/save/MP acceptance and cleanup remain pending.
+
+## Python function, event and binding continuation (2026-12-13)
+
+Added current [function/signature comparison](../reverse-engineering/python-function-surface.md), [selected event payload/converter contracts](../reverse-engineering/python-event-payloads.md), [XML/file entry routing](../reverse-engineering/script-entry-routing.md) and [actual binding machinery with a separate extension design](../reverse-engineering/script-binding-extension.md). Current native registrations supersede old predefinitions as an inventory source; scoped Lua absence and dynamic lookup remain qualified. The camera payload is an owned eight-byte scalar copy with signed fields; session public fields and object-event converter coverage remain unresolved. `.py` file routing is statically reachable independently of the text-input flag, without a shipped Python XML example or a live test.
+
+The [continuation validation](../reverse-engineering/baseline/validation-python-api-20261213.json) preserves previous pins and records exact native/source checks, fresh decompiler observations and structural tests. No game, save, multiplayer, hook installation or publication was performed.
+
+## NativeModBase preventive review checklist (2026-12-13)
+
+- Added [native safety and release gates](../reverse-engineering/native-safety.md), required by NativeModBase/AGENTS.md and linked from the host README and reverse-engineering workflow. Covers identity, native layout/ABI, hook/thread/error/rollback behavior, initialization publication, module/cache/save lifecycle and a verification matrix. Source-reviewed existing safeguards and pending host checks are explicit. Documentation only: no code change, build, game, save or multiplayer test.
+
+## Supplied Steam binary follow-up for shared patching (2026-12-13)
+
+[The replacement-file analysis](../reverse-engineering/build-comparison.md#replacement-file-follow-up-and-a-shared-patch-design-2026-12-13) confirms the same vendor-signed Steam EXE and restored original Ubisoft loader. The 363-entry discovery pass finds 254 equal normalized individual unwind ranges; one is rejected by eight mismatched string references, leaving 253 structural leads. Bounded complete spans of the current loader/attack observation boundaries were compared, including seven caller fragments and the profile-specific return guard. A shared DLL with exact per-build profiles is a development recommendation; host activation, full transitive contracts, Steam runtime/game/save/MP and general feature migration remain unverified. Historical receipts are unchanged.
+
+## Separate workstreams and retained native sources
+
+The main index now routes ordinary XML/Lua/assets/resources modding separately from native EXE/DLL reverse engineering and patching, with distinct setup, workflow and validation/tool entry points. The existing feature audit remains mandatory within its applicable scope. [Current native references](../reverse-engineering/local-references.md) point to the retained workspace Steam files; both SHA-256 values were rechecked after the temporary source was deleted. Historical receipts remain unchanged. This is documentation/source-location maintenance, not a new game or native runtime test.

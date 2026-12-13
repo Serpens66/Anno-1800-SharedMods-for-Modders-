@@ -124,6 +124,26 @@
       "path": "../modifier-effect-foundations.md",
       "sha256": "84c70749842fe46da1fc56ffb4cb964249f822942e9c62b3e9991532dcc921e6",
       "reviewScope": "broad schema map plus selected parameter/configuration getter/binder native chain"
+    },
+    {
+      "path": "../script-entry-routing.md",
+      "sha256": "359f46abe281418c31338083c2d85af1d4e95929438442e1103c000cdba95d43",
+      "reviewScope": "XML ActionExecuteScript schema/default/template/current owning asset, native extension dispatcher and selected source readers; runtime acceptance excluded."
+    },
+    {
+      "path": "../script-binding-extension.md",
+      "sha256": "0bd5459836912ab7387e33e4f473aee2f6c99ca035799302ea742f1c6bd0d1ae",
+      "reviewScope": "Original current registration/conversion/error/ownership audit; proposed host design explicitly separate from Vanilla facts."
+    },
+    {
+      "path": "../python-function-surface.md",
+      "sha256": "254c6e50d3466ebb7ba564060a10b94c3a1dd1c0c9d5e27f62e9df99ff36d366",
+      "reviewScope": "new bounded current Python registration inventory and six native bridge plus two upgrade state/frame routines and one tail-thunk audits; source/runtime limits explicit"
+    },
+    {
+      "path": "../python-event-payloads.md",
+      "sha256": "ec88761c30b6df14fcf77ef7b4a2f5f710a91948407026b16ed890021a24ccac",
+      "reviewScope": "New camera payload public properties, signed widths, copied snapshot; session class publication and converter registration prerequisite. No game execution."
     }
   ],
   "functions": [
@@ -13505,6 +13525,2066 @@
           "pinned exact code/data checks"
         ]
       }
+    },
+    {
+      "rva": "0xa9c8c0",
+      "name": "execute_script_file_action",
+      "summary": "Action path constructs wide filename and calls extension dispatcher with option byte1; earlier optional prelude rejoins.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "action pointer",
+          "meaning": "ActionExecuteScript instance; complete action ABI unknown",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Action path constructs wide filename and calls extension dispatcher with option byte1; earlier optional prelude rejoins."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0xa9c8c0",
+        "endRvaExclusive": "0xa9cdac",
+        "bytesSha256": "48f5efb0ae213e8ec0c35bb13941880268f5b949ae7d9e14f4efaf0248206280"
+      }
+    },
+    {
+      "rva": "0xa9c840",
+      "name": "serialize_script_file_action",
+      "summary": "Named ScriptFileName field bound to runtime action+40, then parent codec and legacy read alias.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "action pointer",
+          "meaning": "runtime filename storage+40",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "serializer pointer",
+          "meaning": "parent/legacy branch semantics bounded",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Named ScriptFileName field bound to runtime action+40, then parent codec and legacy read alias."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0xa9c840",
+        "endRvaExclusive": "0xa9c8bd",
+        "bytesSha256": "63ffff5844fe7e70ec07147573a41b265d5973eacdc0ec65f039929b4b37505a"
+      }
+    },
+    {
+      "rva": "0x204d0c0",
+      "name": "bind_script_file_configuration",
+      "summary": "Named ScriptFileName configuration binder to config+10.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "configuration pointer",
+          "meaning": "filename storage+10",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "property reader pointer",
+          "meaning": "current property configuration reader",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Named ScriptFileName configuration binder to config+10."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x204d0c0",
+        "endRvaExclusive": "0x204d11f",
+        "bytesSha256": "06a6ad6301981860d18c5e3efd4a970052b97f6acd04c6c76a858a380299866b"
+      }
+    },
+    {
+      "rva": "0x75fb20",
+      "name": "dispatch_script_file_by_extension",
+      "summary": "Compare extracted extension with .lua; select Lua+78 or Python+68 independently of manager+59.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "script manager pointer",
+          "meaning": "already initialized manager",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "wide string object pointer",
+          "meaning": "filename",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "R8B",
+          "nativeType": "byte",
+          "meaning": "option forwarded to Python; public meaning unknown",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": "AL boolean",
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Compare extracted extension with .lua; select Lua+78 or Python+68 independently of manager+59."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x75fb20",
+        "endRvaExclusive": "0x75fc6d",
+        "bytesSha256": "5f7156346379407d9d5a02c1d55cd6d435d8e294bba780a2dd04106a3fb8e492"
+      }
+    },
+    {
+      "rva": "0xbd9e0",
+      "name": "extract_script_path_extension",
+      "summary": "Return extension after final basename dot; scans slash, backslash and colon boundaries.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "wide filename object pointer",
+          "meaning": "path",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "output string object pointer",
+          "meaning": "extension",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Return extension after final basename dot; scans slash, backslash and colon boundaries."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0xbd9e0",
+        "endRvaExclusive": "0xbdb0e",
+        "bytesSha256": "5017031cba5366d6d8ad18cefe1bee753265f793c05453c96a9be211c471f330"
+      }
+    },
+    {
+      "rva": "0xc0780",
+      "name": "compare_native_wide_path_views",
+      "summary": "Wide path-style comparator selected for extension equality; not certified case-insensitive.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "wide path view pointer",
+          "meaning": "left",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "wide path view pointer",
+          "meaning": "right",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Wide path-style comparator selected for extension equality; not certified case-insensitive."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0xc0780",
+        "endRvaExclusive": "0xc0944",
+        "bytesSha256": "a497f8260187e7c796d1f69041c14ca88414a0011d1186aaa94212a7e9ff98bf"
+      }
+    },
+    {
+      "rva": "0x15ef1d0",
+      "name": "read_and_execute_python_script_file",
+      "summary": "Native file read accepts1..1048575bytes and calls existing Python runner; false on missing/size rejection.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "Python backend pointer",
+          "meaning": "initialized backend",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "wide filename object pointer",
+          "meaning": "filename",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "R8B",
+          "nativeType": "byte",
+          "meaning": "post-read path-helper option; meaning unknown",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": "AL boolean",
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Native file read accepts1..1048575bytes and calls existing Python runner; false on missing/size rejection."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x15ef1d0",
+        "endRvaExclusive": "0x15ef610",
+        "bytesSha256": "6b81bf7f2b0418736d2bab418a50e2c500e5a7fcab56e036e3702157abc21929"
+      }
+    },
+    {
+      "rva": "0x15f1dd0",
+      "name": "read_and_execute_lua_script_file",
+      "summary": "Native file read accepts1..1048575bytes; forwards source and chunk label to15F0CB0 with fourth option0.",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not a recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "Lua backend pointer",
+          "meaning": "initialized backend",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "wide filename object pointer",
+          "meaning": "filename",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": "AL boolean",
+        "meaning": "Only documented local behavior established; full callable ABI unknown."
+      },
+      "branches": [],
+      "effects": [
+        "Native file read accepts1..1048575bytes; forwards source and chunk label to15F0CB0 with fourth option0."
+      ],
+      "limitations": [
+        "Static bounded audit; no live call, save or MP acceptance; see owned chapter."
+      ],
+      "verification": {
+        "semanticBasis": "new instruction/control/dataflow plus accepted Rizin exports where recorded",
+        "currentRecheck": [
+          "exact instruction bytes and full reviewed unwind span"
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x15f1dd0",
+        "endRvaExclusive": "0x15f2335",
+        "bytesSha256": "d4f09eb7413d260534bcbb71ded156766a0717a8cd09d0ffac69df49d909c2ba"
+      }
+    },
+    {
+      "rva": "0x15f0560",
+      "name": "initialize_lua_backend_and_publish_libraries",
+      "summary": "Creates Lua state and retained registry-reference bundle, initializes selected libraries/logging, loads JSON and performs later binding stages.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua backend pointer",
+          "meaning": "Stores state at+60 and retained reference bundle at+68",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "owned adapter wrapper pointer",
+          "meaning": "Participates in bound logging/initialization and cleanup",
+          "unit": null,
+          "transform": null,
+          "unknown": "Complete wrapper interface ABI unestablished"
+        },
+        {
+          "position": 2,
+          "location": "R8",
+          "nativeType": "owned adapter wrapper pointer",
+          "meaning": "Participates in bound initialization and cleanup",
+          "unit": null,
+          "transform": null,
+          "unknown": "Complete wrapper interface ABI unestablished"
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Creates Lua state and retained registry-reference bundle, initializes selected libraries/logging, loads JSON and performs later binding stages."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x15f0560",
+        "endRvaExclusive": "0x15f0c25",
+        "bytesSha256": "184f822f10e6e4ffcfe3bdba0161522e809d5ecbe5465cbde12a68636c9f48f3"
+      }
+    },
+    {
+      "rva": "0x4087680",
+      "name": "lua_internal_set_named_field",
+      "summary": "Interns a field name, assigns a popped TValue into a target value with table fast path, GC barrier and general assignment fallback.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua VM-state pointer",
+          "meaning": "Selected state with top pointer at+10 and global state at+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "TValue pointer",
+          "meaning": "Target value address, not a Lua integer stack index",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "R8",
+          "nativeType": "const char pointer",
+          "meaning": "Field name",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Interns a field name, assigns a popped TValue into a target value with table fast path, GC barrier and general assignment fallback."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x4087680",
+        "endRvaExclusive": "0x408775f",
+        "bytesSha256": "4cce8962fe1f9cec4789f0edf069bb9c8b7071c7a95aa4117d46e9025be71761"
+      }
+    },
+    {
+      "rva": "0x4087290",
+      "name": "lua_push_native_function_or_upvalue_closure",
+      "summary": "Zero-upvalue function TValue or allocated C closure with captured top-stack upvalues; full reachable split span reviewed.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua VM-state pointer",
+          "meaning": "Selected state with top pointer at+10 and global state at+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "native function pointer",
+          "meaning": "Stored directly or in closure+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "R8D",
+          "nativeType": "signed count",
+          "meaning": "Number of top-stack upvalues to capture",
+          "unit": null,
+          "transform": null,
+          "unknown": "Range/error contract for invalid count unestablished"
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Zero-upvalue function TValue or allocated C closure with captured top-stack upvalues; full reachable split span reviewed."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x4087290",
+        "endRvaExclusive": "0x408736d",
+        "bytesSha256": "c0380c23f37889bc2d6ceedc997d2437f51a25a6b17e5e1f2fbfddcba1c2f91a"
+      }
+    },
+    {
+      "rva": "0x4086790",
+      "name": "lua_require_library_and_publish_global",
+      "summary": "Consults loaded-module table, calls missing/false module opener with name, caches result and publishes named global.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua VM-state pointer",
+          "meaning": "Selected state with top pointer at+10 and global state at+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "const char pointer",
+          "meaning": "Library/global name",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "R8",
+          "nativeType": "native opener pointer",
+          "meaning": "Called through Lua VM, one result requested",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Consults loaded-module table, calls missing/false module opener with name, caches result and publishes named global."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x4086790",
+        "endRvaExclusive": "0x4086930",
+        "bytesSha256": "302ff0b5decdfb2933dc8a4997ffd2dd25ed55d7dd89f1f9da0f08b763890119"
+      }
+    },
+    {
+      "rva": "0x4084fd0",
+      "name": "lua_lookup_or_create_named_registry_metatable",
+      "summary": "Reuses a truthy registry entry or creates a table, attaches name and stores it in registry.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua VM-state pointer",
+          "meaning": "Selected state with top pointer at+10 and global state at+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "const char pointer",
+          "meaning": "Registry metatable name",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Reuses a truthy registry entry or creates a table, attaches name and stores it in registry."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x4084fd0",
+        "endRvaExclusive": "0x40850d8",
+        "bytesSha256": "552652b79f956832aecb98763416e6fc5b4de36314aad5a0bfdcf87e72963694"
+      }
+    },
+    {
+      "rva": "0x40871a0",
+      "name": "lua_push_interned_string_or_nil",
+      "summary": "Pushes interned string or nil, adjusts top by16 and can run a GC step.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua VM-state pointer",
+          "meaning": "Selected state with top pointer at+10 and global state at+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "const char pointer or null",
+          "meaning": "Null pushes nil; nonnull returns interned string data pointer",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Pushes interned string or nil, adjusts top by16 and can run a GC step."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x40871a0",
+        "endRvaExclusive": "0x40871fe",
+        "bytesSha256": "496e5fde8bec2a050e1624ca02433bb4fd67b8a0f6314d0dfede8d22179c68f8"
+      }
+    },
+    {
+      "rva": "0x4087f90",
+      "name": "lua_error_transfer_shim",
+      "summary": "Calls409F3B0 and terminates with int3 if that call returns; selected callers prepare error before transfer.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Lua VM-state pointer",
+          "meaning": "Selected state with top pointer at+10 and global state at+18",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Calls409F3B0 and terminates with int3 if that call returns; selected callers prepare error before transfer."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x4087f90",
+        "endRvaExclusive": "0x4087f9a",
+        "bytesSha256": "2f3ee8e72481051037bb534839cc4afa4bdf40beab7f58bf8e75284dfaac3789"
+      }
+    },
+    {
+      "rva": "0x12925e0",
+      "name": "python_bind_one_int_to_int_named_callable",
+      "summary": "Builds a typed callable descriptor and publishes it onto retained owner object; reference cleanup and explicit error translation.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "Python owner wrapper pointer",
+          "meaning": "Object receiving named callable; returned on success",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "const char pointer",
+          "meaning": "Literal method name at selected registration",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "R8",
+          "nativeType": "native function pointer pointer",
+          "meaning": "Dereferenced target supplied to1322D60",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 3,
+          "location": "R9",
+          "nativeType": "policy-byte pointer",
+          "meaning": "Copied into descriptor; invoker consumes bit0",
+          "unit": null,
+          "transform": null,
+          "unknown": "Other bits/intent unproved"
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Builds a typed callable descriptor and publishes it onto retained owner object; reference cleanup and explicit error translation."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x12925e0",
+        "endRvaExclusive": "0x129285c",
+        "bytesSha256": "686685ef923363046fa46c1c8e8f277f5f10c999eff0a723415d0a57d241490d"
+      }
+    },
+    {
+      "rva": "0x1322d60",
+      "name": "python_make_one_int_to_int_callable_descriptor",
+      "summary": "Creates native-call descriptor with target, typed invoker, owner/name references and byte policy, then hands it toF1AF0.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "output wrapper pointer",
+          "meaning": "Constructed Python wrapper output",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "native function pointer",
+          "meaning": "Saved descriptor+38",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "R8",
+          "nativeType": "name pointer pointer",
+          "meaning": "Dereferenced into descriptor+0",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 3,
+          "location": "R9",
+          "nativeType": "owner pointer pointer",
+          "meaning": "Dereferenced into descriptor+68",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 4,
+          "location": "stack entry+28",
+          "nativeType": "object reference pointer",
+          "meaning": "Dereferenced into descriptor+70",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 5,
+          "location": "stack entry+30",
+          "nativeType": "policy-byte pointer",
+          "meaning": "Dereferenced into descriptor+58",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [],
+      "effects": [
+        "Creates native-call descriptor with target, typed invoker, owner/name references and byte policy, then hands it toF1AF0."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x1322d60",
+        "endRvaExclusive": "0x1322e15",
+        "bytesSha256": "fb63f085474cd2e04605389d822b8a6808790ab3b7ab129aa9b70cd9ead23a28"
+      }
+    },
+    {
+      "rva": "0x13317f0",
+      "name": "python_invoke_one_int_to_int_callable",
+      "summary": "Attempts one int32 conversion, calls stored native target with ECX, converts signed EAX to Python integer; failure emits wrapper sentinel1.",
+      "source": "../script-binding-extension.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": 0,
+          "location": "RCX",
+          "nativeType": "output wrapper pointer",
+          "meaning": "Result object or conversion-failure sentinel",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 1,
+          "location": "RDX",
+          "nativeType": "invocation context pointer",
+          "meaning": "Descriptor at+0; argument wrapper reference at+8; policy pointer at+20",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "See bounded chapter; not a certified callable ABI."
+      },
+      "branches": [
+        "Conversion helper13A5C70 receives descriptor policy bit0.",
+        "Conversion false skips native function and returns wrapper value1.",
+        "Conversion true invokes descriptor+38, sign-extends returned int32 to64 and calls original import slot4EC7388."
+      ],
+      "effects": [
+        "Attempts one int32 conversion, calls stored native target with ECX, converts signed EAX to Python integer; failure emits wrapper sentinel1."
+      ],
+      "limitations": [
+        "No live invocation, complete caller/thread/ownership ABI or safe hook certification."
+      ],
+      "verification": {
+        "semanticBasis": "Original current Vanilla owning-source audit; actual targeted Rizin/Ghidra exports and independently decoded Capstone anchors.",
+        "currentRecheck": [
+          "Receipt source/instruction/code-span pins."
+        ]
+      },
+      "codeRange": {
+        "startRva": "0x13317f0",
+        "endRvaExclusive": "0x133187e",
+        "bytesSha256": "91b90b6a3f28439cad6822d84f6ae171adcfacc9a75e267542d7ff7658745c2d"
+      }
+    },
+    {
+      "rva": "0x15f7ae0",
+      "name": "python_game_register_trigger",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Direct Python registerTrigger spelling reaches existing current-participant trigger sender",
+      "codeRange": {
+        "startRva": "0x15f7ae0",
+        "endRvaExclusive": "0x15f7afa",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "f874cab50b418fe6ff324658513dce9897ef20eea8a71f1079dc408f4a07a78b"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "ECX -> EDX",
+          "nativeType": "int32",
+          "meaning": "Trigger GUID32",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        }
+      ],
+      "returns": {
+        "representation": "Python None metadata; native result not a success contract",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "return when global interface absent or adjusted pointer zero"
+      ],
+      "effects": [
+        "tail transfer 0x98F3A0"
+      ],
+      "limitations": [
+        "Lua/TextSource alternative already reaches the same sender; not a new engine capability.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x15e8460",
+      "name": "python_utils_show_variable_options",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Low-word option selection writes manager-relative WORD118",
+      "codeRange": {
+        "startRva": "0x15e8460",
+        "endRvaExclusive": "0x15e8489",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "d6ab2307986503b560aaf3060d48c511715792d637b1ea3d66e407f5891407e7"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "ECX/CX",
+          "nativeType": "int32 with low16 use",
+          "meaning": "numeric option selector",
+          "unit": null,
+          "transform": "unsigned low16 <=6 retained; otherwise 0xFFFF",
+          "unknown": "option names/consumer unknown"
+        }
+      ],
+      "returns": {
+        "representation": "Python None metadata; native result not a success contract",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "global may be null; no skip before eventual store"
+      ],
+      "effects": [
+        "WORD118 store through adjusted global manager interface"
+      ],
+      "limitations": [
+        "Global manager lifetime required; no safe null fallback proved.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x15e8490",
+      "name": "python_utils_change_owner_of_selected",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Selection-label action0x11 path with uint16 argument then existing action dispatch",
+      "codeRange": {
+        "startRva": "0x15e8490",
+        "endRvaExclusive": "0x15e8747",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "bbe120909be49d3063537b19c6fa821eeffe585e863b445ace8eee4ea978c29c"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "ECX -> R12D -> EDX",
+          "nativeType": "int32 truncated uint16",
+          "meaning": "participant argument sent to virtual action setter",
+          "unit": null,
+          "transform": "movzx edx,r12w",
+          "unknown": "valid participant domain/action receiver unclosed"
+        }
+      ],
+      "returns": {
+        "representation": "Python None metadata; native result not a success contract",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "skip absent selected context",
+        "skip failed action construction"
+      ],
+      "effects": [
+        "selected OID label registration as needed",
+        "action label+60; virtual58 argument; 990850 selectorFFFF"
+      ],
+      "limitations": [
+        "Historical Lua condition alias is not current alias proof; transport/authoritative owner mutation unclosed.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x15fa8b0",
+      "name": "python_object_add_upgrade",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "OID lookup and component34E gated add-upgrade handoff",
+      "codeRange": {
+        "startRva": "0x15fa8b0",
+        "endRvaExclusive": "0x15fa924",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "3cc6dcf3d6333d6ff63d6d3bf519dc703e9746542f07af2300ee8f283adb9f46"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX",
+          "nativeType": "opaque pointer to OID-backed wrapper",
+          "meaning": "wrapper begins with packed OID64",
+          "unit": null,
+          "transform": null,
+          "unknown": "full receiver ownership/converter ABI unknown"
+        },
+        {
+          "position": 2,
+          "location": "EDX",
+          "nativeType": "int32",
+          "meaning": "supplied integer forwarded unchanged",
+          "unit": null,
+          "transform": null,
+          "unknown": "valid identifier domain unclosed"
+        }
+      ],
+      "returns": {
+        "representation": "Python None metadata; native result not a success contract",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "skip zero OID, missing object, missing component34E"
+      ],
+      "effects": [
+        "lookup886C20 flag1",
+        "component virtual18 selector34E flag1",
+        "DD3A30 receives unchanged integer32"
+      ],
+      "limitations": [
+        "Valid upgrade identifier/asset domain and duplicates unknown.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x15fa930",
+      "name": "python_object_remove_upgrade",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "OID lookup and component34E gated remove-upgrade handoff",
+      "codeRange": {
+        "startRva": "0x15fa930",
+        "endRvaExclusive": "0x15fa9a4",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "196e6f844ca3a6d0281282ee0dfbec2854664023cc54996c6602148d78f65811"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX",
+          "nativeType": "opaque pointer to OID-backed wrapper",
+          "meaning": "wrapper begins with packed OID64",
+          "unit": null,
+          "transform": null,
+          "unknown": "full receiver ownership/converter ABI unknown"
+        },
+        {
+          "position": 2,
+          "location": "EDX",
+          "nativeType": "int32",
+          "meaning": "supplied integer forwarded unchanged",
+          "unit": null,
+          "transform": null,
+          "unknown": "valid identifier domain unclosed"
+        }
+      ],
+      "returns": {
+        "representation": "Python None metadata; native result not a success contract",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "skip zero OID, missing object, missing component34E"
+      ],
+      "effects": [
+        "lookup886C20 flag1",
+        "component virtual18 selector34E flag1",
+        "DD3C70 receives unchanged integer32"
+      ],
+      "limitations": [
+        "Missing upgrade and valid identifier behavior unclosed.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x15fb0b0",
+      "name": "python_object_change_guid",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Resolve OID then pair/object handoff to GUID-change thunk",
+      "codeRange": {
+        "startRva": "0x15fb0b0",
+        "endRvaExclusive": "0x15fb10a",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "bf7b2d8c5522ea80c0bf2d8a39e6ef935e9a19ce838ef76e35c22608abe209da"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX",
+          "nativeType": "opaque pointer to OID-backed wrapper",
+          "meaning": "wrapper begins with packed OID64",
+          "unit": null,
+          "transform": null,
+          "unknown": "full receiver ownership/converter ABI unknown"
+        },
+        {
+          "position": 2,
+          "location": "EDX",
+          "nativeType": "int32",
+          "meaning": "supplied integer forwarded unchanged",
+          "unit": null,
+          "transform": null,
+          "unknown": "valid identifier domain unclosed"
+        }
+      ],
+      "returns": {
+        "representation": "Python None metadata; native result not a success contract",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "skip missing OID lookup result"
+      ],
+      "effects": [
+        "lookup flag1; temporary pair manager+50 and object",
+        "B77260 with EDX integer32 and R8D0"
+      ],
+      "limitations": [
+        "6A37A20 semantic mutation/replacement lifetime and asset constraints unclosed.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0xb77260",
+      "name": "change_guid_protected_tail_thunk",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Single tail jump to opaque target6A37A20",
+      "codeRange": {
+        "startRva": "0xb77260",
+        "endRvaExclusive": "0xb77265",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "f781121f5d570519d67bba5886c188b6aa5ebcc91d453ff15f994d765bc01f18"
+      },
+      "parameters": [],
+      "returns": {
+        "representation": "not certified",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [],
+      "effects": [
+        "jmp6A37A20"
+      ],
+      "limitations": [
+        "Single observed transfer only; target semantics and ABI remain unknown.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0xdd3a30",
+      "name": "add_upgrade_state_route_and_frame",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Provider gate then owner-state4 local update or add-upgrade outgoing frame",
+      "codeRange": {
+        "startRva": "0xdd3a30",
+        "endRvaExclusive": "0xdd3c6f",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "4487675fea2699619b0a3fee123dc3d399e3376a812e6f7b834c999eacd41943"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX",
+          "nativeType": "opaque component pointer",
+          "meaning": "component34E result with owner at+8",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "EDX",
+          "nativeType": "int32",
+          "meaning": "supplied integer forwarded unchanged",
+          "unit": null,
+          "transform": null,
+          "unknown": "valid identifier domain unclosed"
+        }
+      ],
+      "returns": {
+        "representation": "not certified",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "provider/1FF6C00 failures return",
+        "owner+54==4 chooses local route"
+      ],
+      "effects": [
+        "other states frameD77A5CE9/19462EE5 with OID64+integer32",
+        "state4 DD4380 then conditional refresh/effect handoffs"
+      ],
+      "limitations": [
+        "Numeric state4 meaning, mutation helpers and receiver dispatch unclosed; explicit span crosses unwind fragments.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0xdd3c70",
+      "name": "remove_upgrade_state_route_and_frame",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Owner-state4 local remove route or outgoing remove-upgrade frame",
+      "codeRange": {
+        "startRva": "0xdd3c70",
+        "endRvaExclusive": "0xdd3e7d",
+        "basis": "explicit bounded Capstone span compared with targeted Rizin/Ghidra; split-unwind caveat applies to DD3A30/DD3C70",
+        "bytesSha256": "7c42713ef5e84ab86664bcc25a200f988008c7edf2c589f20c407126c1896b6e"
+      },
+      "parameters": [
+        {
+          "position": 1,
+          "location": "RCX",
+          "nativeType": "opaque component pointer",
+          "meaning": "component34E result with owner at+8",
+          "unit": null,
+          "transform": null,
+          "unknown": null
+        },
+        {
+          "position": 2,
+          "location": "EDX",
+          "nativeType": "int32",
+          "meaning": "supplied integer forwarded unchanged",
+          "unit": null,
+          "transform": null,
+          "unknown": "valid identifier domain unclosed"
+        }
+      ],
+      "returns": {
+        "representation": "not certified",
+        "meaning": "bounded effects only; do not infer gameplay success"
+      },
+      "branches": [
+        "owner+54==4 chooses local route"
+      ],
+      "effects": [
+        "other states frameD77A5CE9/F296B7E2 with OID64+integer32",
+        "state4 DD4180 then conditional refresh/effect handoffs"
+      ],
+      "limitations": [
+        "Numeric state4 meaning, mutation helpers and receiver dispatch unclosed; explicit span crosses unwind fragments.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x15e89c0",
+      "name": "register_current_anno6_binding_surface",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label from current registration/dataflow, not recovered symbol",
+      "source": "../python-function-surface.md",
+      "summary": "Registration owner for the selected155 current Anno6 namedbinding/prototype associations",
+      "codeRange": {
+        "startRva": "0x15e89c0",
+        "endRvaExclusive": "0x15eccc1",
+        "basis": "exact PE unwind extent; selected named registration instructions independently checked; digest is integrity evidence, not full semantic closure",
+        "bytesSha256": "884266087a29d9b4b54b536eed2ebc17edfe891f0aede2c1e6f74ae4e614d329"
+      },
+      "parameters": [],
+      "returns": {
+        "representation": null,
+        "meaning": "registration-owner result/ABI not reconstructed; no script-level result contract inferred"
+      },
+      "branches": [],
+      "effects": [
+        "current Game/Session/UI/Object/Utils and other scoped name-to-binder associations retained in portable inventory"
+      ],
+      "limitations": [
+        "Only selected155 binding associations audited; not all registration branches/converters, full module surface or whole ABI.",
+        "No live invocation, complete ABI, lifetime/thread or multiplayer acceptance proof."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded current registration plus Capstone/Rizin audit",
+        "currentRecheck": [
+          "exact instruction anchors in dated receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x161c520",
+      "name": "register_python_session_loaded_context",
+      "summary": "Register SessionLoadedContext RTTI5F65EE8; no member-property chain in Anno6 registration.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python class-reference storage",
+          "meaning": "registered class reference",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "PyObject pointer",
+          "meaning": "owning Python scope/module",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Register SessionLoadedContext RTTI5F65EE8; no member-property chain in Anno6 registration."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x161c600",
+      "name": "register_python_session_entered_context",
+      "summary": "Register SessionEnteredContext RTTI5F65EB0; no member-property chain in Anno6 registration.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python class-reference storage",
+          "meaning": "registered class reference",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "PyObject pointer",
+          "meaning": "owning Python scope/module",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Register SessionEnteredContext RTTI5F65EB0; no member-property chain in Anno6 registration."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x161c6e0",
+      "name": "register_python_camera_sequence_identifier",
+      "summary": "Register CameraSequenceEventIdentifier RTTI5F65FF0 with eight-byte payload size.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python class-reference storage",
+          "meaning": "registered class reference",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "PyObject pointer",
+          "meaning": "owning Python scope/module",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Register CameraSequenceEventIdentifier RTTI5F65FF0 with eight-byte payload size."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x161c7c0",
+      "name": "bind_python_camera_sequence_id_property",
+      "summary": "Bind int getter/setter cameraSequenceID using metadata offset4.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "Python class-reference storage",
+          "meaning": "class to receive property binding",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Bind int getter/setter cameraSequenceID using metadata offset4."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x161c940",
+      "name": "bind_python_camera_island_id_property",
+      "summary": "Bind int getter/setter islandID using metadata offset0.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "Python class-reference storage",
+          "meaning": "class to receive property binding",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Bind int getter/setter islandID using metadata offset0."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x1635e20",
+      "name": "get_python_camera_sequence_id",
+      "summary": "Extract typed instance; signed DWORD at metadata member offset; return Python integer.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python reference storage",
+          "meaning": "getter result / setter None",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "generated call descriptor pointer",
+          "meaning": "typed Python instance and, for setter, integer argument; callable metadata carries member offset",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Extract typed instance; signed DWORD at metadata member offset; return Python integer."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x1635ef0",
+      "name": "set_python_camera_sequence_id",
+      "summary": "Extract typed instance and integer; store DWORD at metadata member offset.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python reference storage",
+          "meaning": "getter result / setter None",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "generated call descriptor pointer",
+          "meaning": "typed Python instance and, for setter, integer argument; callable metadata carries member offset",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Extract typed instance and integer; store DWORD at metadata member offset."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x1636010",
+      "name": "get_python_camera_island_id",
+      "summary": "Extract typed instance; MOVSX signed WORD at metadata member offset; return Python integer.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python reference storage",
+          "meaning": "getter result / setter None",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "generated call descriptor pointer",
+          "meaning": "typed Python instance and, for setter, integer argument; callable metadata carries member offset",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Extract typed instance; MOVSX signed WORD at metadata member offset; return Python integer."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x16360e0",
+      "name": "set_python_camera_island_id",
+      "summary": "Extract typed instance and integer; store WORD at metadata member offset.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python reference storage",
+          "meaning": "getter result / setter None",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "generated call descriptor pointer",
+          "meaning": "typed Python instance and, for setter, integer argument; callable metadata carries member offset",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Extract typed instance and integer; store WORD at metadata member offset."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x209f70",
+      "name": "resolve_registered_python_payload_type",
+      "summary": "Look up native RTTI; missing registration reports Unregistered type error and zero pair.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output pointer/type pair storage",
+          "meaning": "lookup output",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "native payload pointer",
+          "meaning": "typed input",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "R8",
+          "nativeType": "native RTTI pointer",
+          "meaning": "exact registered type identity",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "R9",
+          "nativeType": "optional alternate RTTI pointer",
+          "meaning": "diagnostic fallback; selected camera caller passes zero",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Look up native RTTI; missing registration reports Unregistered type error and zero pair."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x209b80",
+      "name": "construct_python_native_payload_wrapper",
+      "summary": "Generic wrapper conversion; selected mode3 calls provided copy callback and marks owned.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "output Python reference storage",
+          "meaning": "constructed wrapper",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "RDX",
+          "nativeType": "native payload pointer",
+          "meaning": "typed source",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "R8B",
+          "nativeType": "conversion mode byte",
+          "meaning": "selected mode3 uses supplied copy callback",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "R9",
+          "nativeType": "pointer/value",
+          "meaning": "zero in selected camera route; generic meaning unclosed",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "entry RSP+0x28",
+          "nativeType": "registered type entry pointer",
+          "meaning": "resolved registry entry",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "entry RSP+0x30",
+          "nativeType": "function pointer",
+          "meaning": "selected mode3 copy callback13A5790",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "entry RSP+0x38",
+          "nativeType": "function pointer",
+          "meaning": "second conversion callback; full generic meaning not closed",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        },
+        {
+          "position": null,
+          "location": "entry RSP+0x40",
+          "nativeType": "pointer/value",
+          "meaning": "zero in selected camera route",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": null,
+        "meaning": "Only documented bounded local contract; no public native callable ABI certified."
+      },
+      "branches": [],
+      "effects": [
+        "Generic wrapper conversion; selected mode3 calls provided copy callback and marks owned."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
+    },
+    {
+      "rva": "0x13a5790",
+      "name": "copy_camera_event_eight_byte_snapshot",
+      "summary": "Allocate8bytes and copy source qword; selected camera event copy callback.",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "nameOrigin": "analyst descriptive label, not recovered symbol",
+      "parameters": [
+        {
+          "position": null,
+          "location": "RCX",
+          "nativeType": "eight-byte payload pointer",
+          "meaning": "source scalar snapshot to copy",
+          "unit": null,
+          "transform": null,
+          "unknown": "Generated internal adapter contract; not a public foreign-call ABI."
+        }
+      ],
+      "returns": {
+        "representation": "RAX allocated8byte pointer",
+        "meaning": "copied qword; allocation follows native allocator43D2088"
+      },
+      "branches": [],
+      "effects": [
+        "Allocate8bytes and copy source qword; selected camera event copy callback."
+      ],
+      "limitations": [
+        "Static audit; no live acceptance or whole-engine lifetime/MP contract."
+      ],
+      "verification": {
+        "semanticBasis": "new bounded Capstone disassembly; selected accepted Rizin exports",
+        "currentRecheck": [
+          "exact instruction/data anchors in payload receipt"
+        ]
+      }
     }
   ],
   "fields": [
@@ -15417,6 +17497,123 @@
       "meaning": "Amount",
       "confidence": "confirmed",
       "source": "../modifier-effect-foundations.md"
+    },
+    {
+      "owner": "ActionExecuteScript runtime action",
+      "offset": "0x40",
+      "nativeType": "native wide string",
+      "meaning": "ScriptFileName serialized storage",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "limitations": "Partial map, no live write contract."
+    },
+    {
+      "owner": "ActionExecuteScript configuration",
+      "offset": "0x10",
+      "nativeType": "wide character pointer",
+      "meaning": "ScriptFileName property binding",
+      "source": "../script-entry-routing.md",
+      "confidence": "confirmed",
+      "limitations": "Partial map, no live write contract."
+    },
+    {
+      "owner": "Lua selected state",
+      "offset": "0x10",
+      "nativeType": "TValue pointer",
+      "meaning": "Top; selected helpers move in16-byte slots",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Lua selected state",
+      "offset": "0x18",
+      "nativeType": "pointer",
+      "meaning": "Global state; includes GC bookkeeping and registry access",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Selected Python int-to-int callable descriptor",
+      "offset": "0x30",
+      "nativeType": "native pointer",
+      "meaning": "Typed invoker13317F0",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Selected Python int-to-int callable descriptor",
+      "offset": "0x38",
+      "nativeType": "native pointer",
+      "meaning": "Bound target; selected registration170E3B0",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Selected Python int-to-int callable descriptor",
+      "offset": "0x58",
+      "nativeType": "byte",
+      "meaning": "Copied binder policy; invoker consumes bit0, remaining meanings unknown",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Selected Python int-to-int callable descriptor",
+      "offset": "0x68",
+      "nativeType": "object pointer",
+      "meaning": "Owner object copied from supplied wrapper reference",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Selected Python int-to-int callable descriptor",
+      "offset": "0x70",
+      "nativeType": "object pointer",
+      "meaning": "Additional metadata/reference copied from stack argument",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Lua backend",
+      "offset": "0x60",
+      "nativeType": "pointer",
+      "meaning": "New Lua VM state from408A300 stored by15F0560",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "Lua backend",
+      "offset": "0x68",
+      "nativeType": "pointer",
+      "meaning": "Owned0x28 reference bundle containing state and registry references",
+      "confidence": "confirmed",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "owner": "global debug-variable manager adjusted interface",
+      "offset": "0x118",
+      "meaning": "showVariableOptions low-word numeric selection, 0..6 orFFFF",
+      "nativeType": "uint16",
+      "source": "../python-function-surface.md",
+      "confidence": "confirmed",
+      "limitations": "consumer, enum meanings and manager lifetime unknown; not a global memory access contract"
+    },
+    {
+      "owner": "CameraSequenceEventIdentifier Python copied payload",
+      "offset": "0x0",
+      "meaning": "islandID; signed16 event identifier, not established GUID/OID",
+      "nativeType": "int16",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "limitations": "Public Python int getter/setter; edits copied payload, not a game-state setter; ID namespace beyond signed storage unproved."
+    },
+    {
+      "owner": "CameraSequenceEventIdentifier Python copied payload",
+      "offset": "0x4",
+      "meaning": "cameraSequenceID; camera sequence identifier",
+      "nativeType": "int32",
+      "source": "../python-event-payloads.md",
+      "confidence": "confirmed",
+      "limitations": "Public Python int getter/setter; edits copied payload, not a game-state setter; ID namespace beyond signed storage unproved."
     }
   ],
   "edges": [
@@ -17176,6 +19373,244 @@
       "kind": "equivalent-record-layout",
       "evidence": "Inline element binding matches standalone named record binder; not a direct call claim",
       "source": "../modifier-effect-foundations.md"
+    },
+    {
+      "fromRva": "0xa9c8c0",
+      "toRva": "0x75fb20",
+      "kind": "direct-call",
+      "evidence": "file dispatch atA9CD35",
+      "source": "../script-entry-routing.md"
+    },
+    {
+      "fromRva": "0x75fb20",
+      "toRva": "0xbd9e0",
+      "kind": "direct-call",
+      "evidence": "extension extraction at75FBA5",
+      "source": "../script-entry-routing.md"
+    },
+    {
+      "fromRva": "0x75fb20",
+      "toRva": "0xc0780",
+      "kind": "direct-call",
+      "evidence": "comparison at75FBCC",
+      "source": "../script-entry-routing.md"
+    },
+    {
+      "fromRva": "0x75fb20",
+      "toRva": "0x15f1dd0",
+      "kind": "direct-call",
+      "evidence": "equal branch at75FC36",
+      "source": "../script-entry-routing.md"
+    },
+    {
+      "fromRva": "0x75fb20",
+      "toRva": "0x15ef1d0",
+      "kind": "direct-call",
+      "evidence": "non-equal branch at75FC45",
+      "source": "../script-entry-routing.md"
+    },
+    {
+      "fromRva": "0x15ef1d0",
+      "toRva": "0x15eee70",
+      "kind": "direct-call",
+      "evidence": "same Python text runner at15EF37D",
+      "source": "../script-entry-routing.md"
+    },
+    {
+      "fromRva": "0x12925e0",
+      "toRva": "0x1322d60",
+      "kind": "direct-call",
+      "evidence": "1292665 constructs selected signature wrapper",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x1322d60",
+      "toRva": "0x13317f0",
+      "kind": "callback-target",
+      "evidence": "1322D95/9C store typed invoker into descriptor+30, not a direct call",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x13317f0",
+      "toRva": "0x170e3b0",
+      "kind": "indirect-bound-target",
+      "evidence": "Selected registration122492E supplies target170E3B0; typed invoker133184D calls descriptor+38",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x17081b0",
+      "toRva": "0x170e3b0",
+      "kind": "shared-backend",
+      "evidence": "Lua adapter and selected Python typed binding reach same existing TextSource query builder; no equal argument coercion assertion",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x4086790",
+      "toRva": "0x4087680",
+      "kind": "direct-call",
+      "evidence": "Caches loaded module and publishes global by named field setter",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x4084fd0",
+      "toRva": "0x4087680",
+      "kind": "direct-call",
+      "evidence": "Stores new table name and registry entry",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x15f0560",
+      "toRva": "0x4086790",
+      "kind": "direct-call",
+      "evidence": "Selected backend library initialization at15F086D",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x15f0560",
+      "toRva": "0x4087680",
+      "kind": "direct-call",
+      "evidence": "Several named-value publications including log/logInfo/logError",
+      "source": "../script-binding-extension.md"
+    },
+    {
+      "fromRva": "0x15f7ae0",
+      "toRva": "0x98f3a0",
+      "kind": "tail-transfer",
+      "evidence": "jmp at15F7AF4; integer ECX copied to EDX",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15e8490",
+      "toRva": "0x990850",
+      "kind": "direct-call",
+      "evidence": "call at15E8671 after uint16 setter/label",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15fa8b0",
+      "toRva": "0xdd3a30",
+      "kind": "direct-call",
+      "evidence": "call at15FA914 with component and unchangedinteger32",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15fa930",
+      "toRva": "0xdd3c70",
+      "kind": "direct-call",
+      "evidence": "call at15FA994 with component and unchangedinteger32",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15fb0b0",
+      "toRva": "0xb77260",
+      "kind": "direct-call",
+      "evidence": "call at15FB0FA with temporary pair,integer32,zeroR8D",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15fa8b0",
+      "toRva": "0x886c20",
+      "kind": "direct-call",
+      "evidence": "OID lookup flag1 at15FA8EB",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15fa930",
+      "toRva": "0x886c20",
+      "kind": "direct-call",
+      "evidence": "OID lookup flag1 at15FA96B",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x15fb0b0",
+      "toRva": "0x886c20",
+      "kind": "direct-call",
+      "evidence": "OID lookup flag1 at15FB0D0",
+      "source": "../python-function-surface.md"
+    },
+    {
+      "fromRva": "0x161c7c0",
+      "toRva": "0x1635e20",
+      "kind": "registered-getter",
+      "evidence": "cameraSequenceID getter metadata",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x161c7c0",
+      "toRva": "0x1635ef0",
+      "kind": "registered-setter",
+      "evidence": "cameraSequenceID setter metadata",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x161c940",
+      "toRva": "0x1636010",
+      "kind": "registered-getter",
+      "evidence": "islandID getter metadata",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x161c940",
+      "toRva": "0x16360e0",
+      "kind": "registered-setter",
+      "evidence": "islandID setter metadata",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x1608a00",
+      "toRva": "0x209f70",
+      "kind": "direct-call",
+      "evidence": "lookup exact camera RTTI5F65FF0",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x1608a00",
+      "toRva": "0x209b80",
+      "kind": "direct-call",
+      "evidence": "mode3 conversion with copier13A5790",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x1608a00",
+      "toRva": "0x13a5790",
+      "kind": "supplied-copy-callback",
+      "evidence": "conversion mode3 callback; eight-byte snapshot",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x15e89c0",
+      "toRva": "0x161c520",
+      "kind": "direct-call",
+      "evidence": "registration call15ECC64",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x15e89c0",
+      "toRva": "0x161c600",
+      "kind": "direct-call",
+      "evidence": "registration call15ECC7C",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x15e89c0",
+      "toRva": "0x161c6e0",
+      "kind": "direct-call",
+      "evidence": "registration call15ECC91",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x15e89c0",
+      "toRva": "0x161c7c0",
+      "kind": "direct-call",
+      "evidence": "property binding15ECC9A",
+      "source": "../python-event-payloads.md"
+    },
+    {
+      "fromRva": "0x15e89c0",
+      "toRva": "0x161c940",
+      "kind": "direct-call",
+      "evidence": "property binding15ECCA2",
+      "source": "../python-event-payloads.md"
     }
   ],
   "limitations": [
@@ -17245,6 +19680,22 @@
     {
       "path": "evidence/modifier-effect-foundations-20261213.json",
       "sha256": "91e9a70718c0dfa455016db16b1d3167d3665630cfa482cdc0664863de511e56"
+    },
+    {
+      "path": "evidence/script-entry-routing-20261213.json",
+      "sha256": "68a798cca9eb57a963916e9e20e5269ef0c4a4999b711503b4339d71e20c1a5c"
+    },
+    {
+      "path": "evidence/script-binding-extension-20261213.json",
+      "sha256": "0a2a9ddc5fed4b82f13990690d4c7721eb01877f144722b1b56a971efb61dc12"
+    },
+    {
+      "path": "evidence/python-function-surface-20261213.json",
+      "sha256": "a0cad31804122abbbe7b6186accca4d71d0528cfe32b36fb6e77b8f524b60ad2"
+    },
+    {
+      "path": "evidence/python-event-payloads-20261213.json",
+      "sha256": "0de791a3b118d630d091dcd91b45e026b2fb0360d6c4ff882ae22da593ae6e84"
     }
   ],
   "updated": "2026-12-13",
@@ -17321,6 +19772,25 @@
           "offset": "0x48",
           "correction": "pointer[32] -> pointer[64]; original record retained in history"
         }
+      ]
+    },
+    {
+      "id": "native-python-api-20261213",
+      "previousCatalogueSha256": "891d0504df4269fc184cebda9ee516f9fb5674bedaf9de15140324e866602a57",
+      "previousValidation": "validation-platform-20261213.json",
+      "addedFunctions": 40,
+      "addedFields": 14,
+      "addedEdges": 34,
+      "addedAccessPoints": 4,
+      "refinedAccessPoints": [
+        "python-event-onCameraSequenceEnd",
+        "python-event-onObjectBuilt"
+      ],
+      "evidenceReceipts": [
+        "evidence/script-entry-routing-20261213.json",
+        "evidence/script-binding-extension-20261213.json",
+        "evidence/python-function-surface-20261213.json",
+        "evidence/python-event-payloads-20261213.json"
       ]
     }
   ],
@@ -18604,7 +21074,7 @@
     },
     {
       "id": "python-event-onObjectBuilt",
-      "source": "../event-update-foundations.md",
+      "source": "../python-event-payloads.md",
       "path": "Anno6.GameEvents.onObjectBuilt",
       "availability": "static-wired",
       "targetRvas": [
@@ -18615,7 +21085,7 @@
         "0x1604fa0"
       ],
       "registration": "existing Python list.append(callable); attribute access may lazily subscribe",
-      "callbackArguments": "one converted native event object; field layout and retention remain unknown",
+      "callbackArguments": "Selected invoker attempts one typed event object; public members and successful type registration remain unclosed.",
       "lifetime": "reacquire property when registering; cached list alias may not re-arm after empty-list detach; global teardown open",
       "context": "native event context/thread unverified; Python GIL is handled in selected inspected adapters only",
       "errors": "handler list mutation/error containment unverified",
@@ -18630,6 +21100,44 @@
         "handler list mutation/error containment unverified",
         "not established by event name or registry access",
         "Exposure is not a complete callable ABI or live acceptance."
+      ],
+      "reason": "Getter/subscription is insufficient without successful payload RTTI registration; missing type lookup reports Unregistered type error.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "reason": "Further payload/converter audit; earlier evidence retained.",
+          "previousCatalogueSha256": "891d0504df4269fc184cebda9ee516f9fb5674bedaf9de15140324e866602a57",
+          "snapshot": {
+            "id": "python-event-onObjectBuilt",
+            "source": "../event-update-foundations.md",
+            "path": "Anno6.GameEvents.onObjectBuilt",
+            "availability": "static-wired",
+            "targetRvas": [
+              "0x15e8810",
+              "0x15f8ca0",
+              "0x1605010",
+              "0x1609200",
+              "0x1604fa0"
+            ],
+            "registration": "existing Python list.append(callable); attribute access may lazily subscribe",
+            "callbackArguments": "one converted native event object; field layout and retention remain unknown",
+            "lifetime": "reacquire property when registering; cached list alias may not re-arm after empty-list detach; global teardown open",
+            "context": "native event context/thread unverified; Python GIL is handled in selected inspected adapters only",
+            "errors": "handler list mutation/error containment unverified",
+            "multiplayer": "not established by event name or registry access",
+            "removal": "remove only owned callable from list; selected empty-list native adapter detaches on a later emission",
+            "evidence": "registered getter literal, internal selector and shared resolver",
+            "exposureEvidence": "static-wired-not-live-tested",
+            "runtimeTested": false,
+            "limitations": [
+              "one converted native event object; field layout and retention remain unknown",
+              "reacquire property when registering; cached list alias may not re-arm after empty-list detach; global teardown open",
+              "handler list mutation/error containment unverified",
+              "not established by event name or registry access",
+              "Exposure is not a complete callable ABI or live acceptance."
+            ]
+          }
+        }
       ]
     },
     {
@@ -18742,7 +21250,7 @@
     },
     {
       "id": "python-event-onCameraSequenceEnd",
-      "source": "../event-update-foundations.md",
+      "source": "../python-event-payloads.md",
       "path": "Anno6.GameEvents.onCameraSequenceEnd",
       "availability": "shipped-script-use",
       "targetRvas": [
@@ -18753,8 +21261,8 @@
         "0x1604720"
       ],
       "registration": "existing Python list.append(callable); attribute access may lazily subscribe",
-      "callbackArguments": "event-specific; full payload contract not inferred from getter",
-      "lifetime": "reacquire property when registering; cached list alias may not re-arm after empty-list detach; global teardown open",
+      "callbackArguments": "One CameraSequenceEventIdentifier object: islandID signed16 at+0; cameraSequenceID signed32 at+4; both Python int properties.",
+      "lifetime": "Selected mode3 converter copies8byte snapshot into owned Python wrapper; preserve scalar values across teardown; no live lifetime test.",
       "context": "native event context/thread unverified; Python GIL is handled in selected inspected adapters only",
       "errors": "handler list mutation/error containment unverified",
       "multiplayer": "not established by event name or registry access",
@@ -18768,6 +21276,44 @@
         "handler list mutation/error containment unverified",
         "not established by event name or registry access",
         "Exposure is not a complete callable ABI or live acceptance."
+      ],
+      "reason": "Close public payload members and selected copied snapshot ownership.",
+      "history": [
+        {
+          "date": "2026-12-13",
+          "reason": "Further payload/converter audit; earlier evidence retained.",
+          "previousCatalogueSha256": "891d0504df4269fc184cebda9ee516f9fb5674bedaf9de15140324e866602a57",
+          "snapshot": {
+            "id": "python-event-onCameraSequenceEnd",
+            "source": "../event-update-foundations.md",
+            "path": "Anno6.GameEvents.onCameraSequenceEnd",
+            "availability": "shipped-script-use",
+            "targetRvas": [
+              "0x15e8850",
+              "0x15f8ca0",
+              "0x1604790",
+              "0x1608a00",
+              "0x1604720"
+            ],
+            "registration": "existing Python list.append(callable); attribute access may lazily subscribe",
+            "callbackArguments": "event-specific; full payload contract not inferred from getter",
+            "lifetime": "reacquire property when registering; cached list alias may not re-arm after empty-list detach; global teardown open",
+            "context": "native event context/thread unverified; Python GIL is handled in selected inspected adapters only",
+            "errors": "handler list mutation/error containment unverified",
+            "multiplayer": "not established by event name or registry access",
+            "removal": "remove only owned callable from list; selected empty-list native adapter detaches on a later emission",
+            "evidence": "registered getter literal, internal selector and shared resolver",
+            "exposureEvidence": "shipped-script-use-and-static-wiring-no-live-test",
+            "runtimeTested": false,
+            "limitations": [
+              "event-specific; full payload contract not inferred from getter",
+              "reacquire property when registering; cached list alias may not re-arm after empty-list detach; global teardown open",
+              "handler list mutation/error containment unverified",
+              "not established by event name or registry access",
+              "Exposure is not a complete callable ABI or live acceptance."
+            ]
+          }
+        }
       ]
     },
     {
@@ -19045,6 +21591,74 @@
       "modValue": "template for effective-value and invalidation audits",
       "nextProof": "actual application/removal caller lifetime and supported invocation route",
       "runtimeTested": false
+    },
+    {
+      "id": "xml-python-script-file",
+      "source": "../script-entry-routing.md",
+      "path": "ActionExecuteScript/ScriptFileName -> .py filename",
+      "availability": "static-wired",
+      "targetRvas": [
+        "0xa9c8c0",
+        "0x75fb20",
+        "0x15ef1d0",
+        "0x15eee70"
+      ],
+      "parameters": {
+        "ScriptFileName": "packaged lower-case .py resource filename"
+      },
+      "runtimeTested": false,
+      "requirements": [
+        "Python backend initialized",
+        "owning action/trigger and valid native file resource",
+        "source length1..1048575bytes"
+      ],
+      "limitations": [
+        "Static fallback routing, not shipped Python action example or live acceptance.",
+        "No automatic persistence, authority or known post-read option meaning."
+      ]
+    },
+    {
+      "id": "python-game-register-trigger",
+      "availability": "static-wired",
+      "path": "game.registerTrigger(int)",
+      "targetRvas": [
+        "0x15f7ae0",
+        "0x98f3a0"
+      ],
+      "source": "../python-function-surface.md",
+      "runtimeTested": false,
+      "limitations": [
+        "Nominal Python entry; same native sender is reachable through existing Lua/TextSource entry."
+      ]
+    },
+    {
+      "id": "python-utils-owner-and-option",
+      "availability": "static-wired",
+      "path": "utils.changeOwnerOfSelected(int); utils.showVariableOptions(int)",
+      "targetRvas": [
+        "0x15e8490",
+        "0x15e8460"
+      ],
+      "source": "../python-function-surface.md",
+      "runtimeTested": false,
+      "limitations": [
+        "Input narrowing, context and action consumers remain scoped; current equivalent Lua alias not established."
+      ]
+    },
+    {
+      "id": "python-object-upgrade-and-guid",
+      "availability": "static-wired",
+      "path": "session.getObjectByID(str(oid)) -> object.addUpgrade/removeUpgrade/changeGUID(int)",
+      "targetRvas": [
+        "0x15fa8b0",
+        "0x15fa930",
+        "0x15fb0b0"
+      ],
+      "source": "../python-function-surface.md",
+      "runtimeTested": false,
+      "limitations": [
+        "Dynamic Lua members unresolved. Wrapper lifetime, integer identifier domains and authoritative effects need feature audit."
+      ]
     }
   ]
 }

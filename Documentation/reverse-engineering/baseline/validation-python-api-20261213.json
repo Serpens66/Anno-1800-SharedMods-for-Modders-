@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "extensionId": "native-python-api-20261213",
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "scope": "Current bounded Python/Lua function comparison, event payloads, native file routing and binding extension architecture; runtime acceptance excluded.",
+  "previous": {
+    "catalogueSha256": "891d0504df4269fc184cebda9ee516f9fb5674bedaf9de15140324e866602a57",
+    "sources": [
+      {
+        "path": "../modloader-startup.md",
+        "sha256": "cad7aea23be6bf43be491e54568e381a915c8fb15d7d9dd44f3385c244a616fe",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../condition-evaluate-textsource.md",
+        "sha256": "ac8e3a7748a1613a2a1fe2bf0fc2e5b91540fab57ccdf48fe0e9d55cf72e87b2",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../object-use-parent-condition-objects.md",
+        "sha256": "d10638f9f8971e680e42de1e7cf51fd2da1293b80106fc96403f02237628705a",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../attack-notification-audit.md",
+        "sha256": "314060e9df14a532ab07d072130ce854af921fd3b36a781c372b4c327f85733d",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../season-and-ecosystem-sandbox.md",
+        "sha256": "6ee16ab5c1941a98fbf8d17d484b34335f9436808175944f7c1e74b7fe3d00e6",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../lua-multiplayer-audit.md",
+        "sha256": "906b5c77aae3d5b819581fa095789fd8ea4eb207c856e47c53dee3110c4248a1",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../lua-binding-catalogue.md",
+        "sha256": "89dc44aaa2249776e3d61afe0a0a563f9645ee0d6e01312beccb200c225c7bf9",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../native-call-logging.md",
+        "sha256": "a07ae6d406b66dc7c93a22c2d5b48ce82cb3e76c54b80be270f1adceac30145d",
+        "reviewScope": "read relevant chapter; selected instruction anchors independently rechecked; original runtime qualifications retained"
+      },
+      {
+        "path": "../unlock-state.md",
+        "sha256": "b857a0cd7e39231aeea68e7968e0bb97da798975691ffc4bb5bf046bd78901b0",
+        "reviewScope": "New original scoped instruction/decompiler/schema audit; frontiers explicit"
+      },
+      {
+        "path": "../simulation-clock.md",
+        "sha256": "dbeae6da95ab7dd98e0d2c2d634d42bd1b2db83432b0a1769bb71efac2206edb",
+        "reviewScope": "New scoped CPauseManager instruction/dataflow audit; parameter and state consumers independently read."
+      },
+      {
+        "path": "../economy-storage.md",
+        "sha256": "57c12060998bd0337c632110d4acb7ea3ca304cb766e1a79e48910f9fd0c1115",
+        "reviewScope": "new bounded native instruction/control/dataflow plus XML Product audit; see chapter limits"
+      },
+      {
+        "path": "../meta-message-pipeline.md",
+        "sha256": "1da29e3648cec0cfd731645f913dc8b92168e4022e25965d5f851dcc9f2d26be",
+        "reviewScope": "new bounded static frame producer/stage/drain/dispatcher audit; network and gameplay receivers outside scope"
+      },
+      {
+        "path": "../game-clock-integration.md",
+        "sha256": "beca6dc6c8e3c796104b679caeb2250bb52ff29f84aff8042f5cf07925af8721",
+        "reviewScope": "New bounded timer/delta/interpolation/step/getter and separate direct-level audit; complete scheduler/persistence excluded."
+      },
+      {
+        "path": "../economy-storage-lifecycle.md",
+        "sha256": "0f95c115143291626c8f60a683aa47469922f95905bff46ec4b37babf98cf732",
+        "reviewScope": "original bounded configuration/initializer/serializer and capacity reset/provider/delta/clamp audit; auxiliary map reader explicit frontier"
+      },
+      {
+        "path": "../unlock-lifecycle.md",
+        "sha256": "3ffe30d8d75d871bfec0f53014bc21df0d43d8233307f2ae7c8929fc86ba0b29",
+        "reviewScope": "Complete scoped native producers/consumers; typed restoration and telemetry owner/drain closure; runtime limits retained"
+      },
+      {
+        "path": "../trigger-registration.md",
+        "sha256": "febdb35df55e5efcb41c0459216510ac170ab7a29ed4e7f354f0f510c51fd866",
+        "reviewScope": "new bounded fresh registration handoff and qualified XML restart-route audit"
+      },
+      {
+        "path": "../economy-auxiliary-consumer.md",
+        "sha256": "fcae10438f2b11dc9a3253959cbfefd142e25b94e309efb279ce5659ec74dbc1",
+        "reviewScope": "Full bounded pending-map consumer/flush and resolved callback/virtual enumeration audit; excluded lifetimes/runtime remain explicit."
+      },
+      {
+        "path": "../unlock-bootstrap-persistence.md",
+        "sha256": "e018f52a9c52eb2404353bd86d67bc3d9fd3817741bc39eb1f057927bc4279b4",
+        "reviewScope": "Bounded native/XML audit; original chain semantic boundaries preserved with explicit bootstrap and disk/reset frontiers."
+      },
+      {
+        "path": "../trigger-runtime-lifecycle.md",
+        "sha256": "160f95364df9adb9f336fc6fc3a915c60c35be535ae5ca6dff896185e0ec77fb",
+        "reviewScope": "bounded key/index/common-state/action/serialization and selector-table audit"
+      },
+      {
+        "path": "../object-component-foundations.md",
+        "sha256": "445ac2eba2633e4aa4eec5c8d339653f6df1f1fb564528da0b659cbf85046ba7",
+        "reviewScope": "broad identity/lifecycle/serializationnavigation plus new complete bounded lookup/reference/pathcompiler/parallelidentitywrapper audit; remainingglobalcontracts explicit"
+      },
+      {
+        "path": "../script-runtime-bridges.md",
+        "sha256": "9e6331c6f114b8208efd91c91b18d41d641b269770a0153ebc1ae4505e8263ae",
+        "reviewScope": "Current interpreter initialization, selected namespace publication/input flag/execution and owner release; complete live/MP/teardown excluded."
+      },
+      {
+        "path": "../event-update-foundations.md",
+        "sha256": "62a4ab61c945095150486587899875a075f8b5454147eaed2cb285c871e65522",
+        "reviewScope": "Broad event surfaces plus selected Python native lazy-list bridge, Lua adapters and phase map; live/thread/MP/teardown frontiers explicit"
+      },
+      {
+        "path": "../modifier-effect-foundations.md",
+        "sha256": "84c70749842fe46da1fc56ffb4cb964249f822942e9c62b3e9991532dcc921e6",
+        "reviewScope": "broad schema map plus selected parameter/configuration getter/binder native chain"
+      }
+    ],
+    "receipts": [
+      {
+        "path": "evidence/unlock-state-20261213.json",
+        "sha256": "0621418172a71895a564abedb9696c9b442c4e09e693717c79fa4c8c38263ff8"
+      },
+      {
+        "path": "evidence/simulation-clock-20261213.json",
+        "sha256": "6a7ded5796bb1e54eed804cc2675da3dd5d8547239c758a7d625f0307fd9a933"
+      },
+      {
+        "path": "evidence/economy-storage-20261213.json",
+        "sha256": "7e8d530fc5fa1c73b49dbbe799c69354724c5f57e7ef7b9ca74ab102f6b3a73e"
+      },
+      {
+        "path": "evidence/meta-message-pipeline-20261213.json",
+        "sha256": "6226622f892c767dcb126ae320f7e2befa2f244cd65f265e24489e7597916f7b"
+      },
+      {
+        "path": "evidence/game-clock-integration-20261213.json",
+        "sha256": "4858b82b50099ba471f28ea4c4175e5db6f9c2ada55c616501e00ba3c42637cc"
+      },
+      {
+        "path": "evidence/economy-storage-lifecycle-20261213.json",
+        "sha256": "3ac4e1cd237272ce429413c522829277ab5afe40dc84580e99731df66d7891d6"
+      },
+      {
+        "path": "evidence/unlock-lifecycle-20261213.json",
+        "sha256": "38ff1b874c1ad8c6faa1e7a832f8972ff882236f4e5d7c63850203eafdf02b10"
+      },
+      {
+        "path": "evidence/trigger-registration-20261213.json",
+        "sha256": "f9b623a6ac125968bf8fe8aa1d62bf0ea3e8bd920a0838e113608d8e266b98f3"
+      },
+      {
+        "path": "evidence/economy-auxiliary-consumer-20261213.json",
+        "sha256": "a59f5ae67b6b43e849c9d173039161e40a017088073bb5bd91a6acee174a76a8"
+      },
+      {
+        "path": "evidence/unlock-bootstrap-persistence-20261213.json",
+        "sha256": "65acd1626553a4cd8581d834545b5cbe769bc133220a5f1e9067381b4fddbe9b"
+      },
+      {
+        "path": "evidence/trigger-runtime-lifecycle-20261213.json",
+        "sha256": "2c6f849228429e7dbe5421d1a04cfb735d7e82a40a545680b06fc1d95208ff20"
+      },
+      {
+        "path": "evidence/object-component-foundations-20261213.json",
+        "sha256": "4ebc02fe3daba0a7dd8e8d3fac56fbd4e9cc8076d7b3dee880c5a3e8a77b077c"
+      },
+      {
+        "path": "evidence/script-runtime-bridges-20261213.json",
+        "sha256": "0cfd9e3ea1c3a9dd66fc1fd48991fe7925af19bdb370cf1dab66fd4da26a627d"
+      },
+      {
+        "path": "evidence/event-update-foundations-20261213.json",
+        "sha256": "2116220960956bc29932cf428e6b6f98d16e207ed2488fec1035fa4f633ff493"
+      },
+      {
+        "path": "evidence/modifier-effect-foundations-20261213.json",
+        "sha256": "91e9a70718c0dfa455016db16b1d3167d3665630cfa482cdc0664863de511e56"
+      }
+    ],
+    "validation": {
+      "validation-closure-20261213.json": "632f060198002d1023c311480bbff5fbca839ea9efe9e9b714c53ec09187bdb1",
+      "validation-extension-20261213.json": "f8d48c14f82a2c5fa14e0f17a71055a58118dc9930ea5fd8ed9d65b47a635c3a",
+      "validation-frontiers-20261213.json": "21e65f90b11d96d53a7ae3ddd44f40b4a1aa13a6a8860a664740ea782fa07696",
+      "validation-platform-20261213.json": "6ccbf233ec26085e57ca516ecb7dd662f0f37ab6862db1c3207346e1d5cdf19a",
+      "validation.json": "d4901437d4051992445febfd93d3009219f6071b98e4bec54668cac197d22ff4"
+    },
+    "currentPointer": {
+      "binary_sha256": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+      "directory": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535/generations/f055d009aaf1032f55b0",
+      "generation": "f055d009aaf1032f55b0",
+      "manifest_sha256": "e06912c4e505c9c21e54e988f3baef0fc8f4c044e9b7b78f6721e2b279a8b13d",
+      "schema_version": 1
+    }
+  },
+  "current": {
+    "catalogueSha256": "3746f5d76a7c2395621d817a0ac8dbc69e5e92be9f35f81a916cc071df52b0cc",
+    "functions": 363,
+    "fields": 225,
+    "typedRelationships": 285,
+    "accessPoints": 40,
+    "generation": "3fb1d18225b87e7cee04",
+    "manifestSha256": "f24000cfa52d0dbeb4dbc2c0fd7e0be2deb1b94eacb128523e82a4595a01cdda",
+    "recordFiles": {
+      "contracts.jsonl": {
+        "records": 4316,
+        "sha256": "033c40f09bbab0fcb9924553b74b19bbdc1061e97b4a48e193c41aedd72e4154"
+      },
+      "edges.jsonl": {
+        "records": 1630702,
+        "sha256": "fc6b224487b71333cda1518e531d070581082063e08d2d3c527cf1f86bb505d4"
+      },
+      "imports.jsonl": {
+        "records": 745,
+        "sha256": "7b75372892dab9b216fa537c0b7c1219ad5b58eeafd0138e0e512c87bd7e4413"
+      },
+      "ranges.jsonl": {
+        "records": 279487,
+        "sha256": "1861aacba2fc1580951b136454896245c88ccecc3b84093f079c75809ba7991f"
+      },
+      "references.jsonl": {
+        "records": 921222,
+        "sha256": "1d89b2337ef92274f0df2eb34d0469fa2433c39ec03cf68d9823941cefab9838"
+      }
+    },
+    "extractor": {
+      "capstone": "5.0.9",
+      "name": "native_baseline.py",
+      "pefile": "2023.2.7",
+      "python": "3.12.8",
+      "sha256": "6c8709a595860d5709ad0589b09f995118abd7f91324bb922176d4a59699189c"
+    },
+    "addedFunctions": 40,
+    "addedFields": 14,
+    "addedRelationships": 34,
+    "addedAccessPoints": 4,
+    "refinedAccessPoints": [
+      "python-event-onCameraSequenceEnd",
+      "python-event-onObjectBuilt"
+    ]
+  },
+  "curatedVerification": {
+    "passed": true,
+    "checks": 6273,
+    "byteAssertionsRecorded": 2159,
+    "instructionAssertionsRecorded": 1982,
+    "evidenceReceiptsChecked": 20,
+    "executableChecked": true,
+    "vanillaChecked": true,
+    "reviewedCodeRangesRecorded": 62
+  },
+  "newSources": [
+    {
+      "path": "../script-entry-routing.md",
+      "sha256": "359f46abe281418c31338083c2d85af1d4e95929438442e1103c000cdba95d43",
+      "reviewScope": "XML ActionExecuteScript schema/default/template/current owning asset, native extension dispatcher and selected source readers; runtime acceptance excluded."
+    },
+    {
+      "path": "../script-binding-extension.md",
+      "sha256": "0bd5459836912ab7387e33e4f473aee2f6c99ca035799302ea742f1c6bd0d1ae",
+      "reviewScope": "Original current registration/conversion/error/ownership audit; proposed host design explicitly separate from Vanilla facts."
+    },
+    {
+      "path": "../python-function-surface.md",
+      "sha256": "254c6e50d3466ebb7ba564060a10b94c3a1dd1c0c9d5e27f62e9df99ff36d366",
+      "reviewScope": "new bounded current Python registration inventory and six native bridge plus two upgrade state/frame routines and one tail-thunk audits; source/runtime limits explicit"
+    },
+    {
+      "path": "../python-event-payloads.md",
+      "sha256": "ec88761c30b6df14fcf77ef7b4a2f5f710a91948407026b16ed890021a24ccac",
+      "reviewScope": "New camera payload public properties, signed widths, copied snapshot; session class publication and converter registration prerequisite. No game execution."
+    }
+  ],
+  "newReceipts": [
+    {
+      "path": "evidence/script-entry-routing-20261213.json",
+      "sha256": "68a798cca9eb57a963916e9e20e5269ef0c4a4999b711503b4339d71e20c1a5c"
+    },
+    {
+      "path": "evidence/script-binding-extension-20261213.json",
+      "sha256": "0a2a9ddc5fed4b82f13990690d4c7721eb01877f144722b1b56a971efb61dc12"
+    },
+    {
+      "path": "evidence/python-function-surface-20261213.json",
+      "sha256": "a0cad31804122abbbe7b6186accca4d71d0528cfe32b36fb6e77b8f524b60ad2"
+    },
+    {
+      "path": "evidence/python-event-payloads-20261213.json",
+      "sha256": "0de791a3b118d630d091dcd91b45e026b2fb0360d6c4ff882ae22da593ae6e84"
+    }
+  ],
+  "structuralTests": {
+    "status": "passed",
+    "tests": 66,
+    "logSha256": "0469b4928630c2989e473cf0e2bd5cbb33414fcb7623369e96ff8a5fb6d0c3fc",
+    "documentation": {
+      "text_files_checked": 511,
+      "internal_links_checked": 3703,
+      "xml_blocks_checked": 733,
+      "findings": [],
+      "limits": "Read-only structure/text checks; no source audit, loader, Lua, game/save/MP execution."
+    }
+  },
+  "rawGeneration": {
+    "status": "verified",
+    "moduleCompared": true,
+    "semanticCatalogueMatched": true,
+    "luaLeadCount": 3953,
+    "structuralCoverage": {
+      "decoded_bytes": 78631691,
+      "instruction_count": 20092095,
+      "partially_decoded_ranges": 1631,
+      "range_bytes": 81541616,
+      "undecoded_tail_bytes": 2909925
+    }
+  },
+  "runtimeTested": false,
+  "saveTested": false,
+  "multiplayerTested": false,
+  "limitations": [
+    "Exact bytes/source identity and bounded semantic audits do not certify live scripting acceptance or complete callable ABI.",
+    "155 inventory records are named bindings with metadata, including properties; Lua absence is scoped, dynamic lookup unresolved."
+  ],
+  "queryChecks": {
+    "portableFileAccess": true,
+    "nativeIndexFunction": true
+  },
+  "historicalEvidencePreserved": {
+    "sources": 23,
+    "receipts": 15,
+    "validationReceipts": 5,
+    "allHashesMatched": true
+  },
+  "newNativeEvidence": {
+    "assertions": 552,
+    "decompilerRuns": [
+      {
+        "id": "9d1140819fe84ba18a6daecc7004d035",
+        "manifestSha256": "e28f18654b6bf23996e76ad9e9030a6c1fd85e15f133e398af974e3e070c7952"
+      },
+      {
+        "id": "c8f64a06dde54d7eba2b576cc75eae41",
+        "manifestSha256": "b90dc430664bbfa49719247e620b0ed3db059861efda60d93d8f3d88b4808472"
+      },
+      {
+        "id": "b4f15da9ff2a477cbedecfdc1576c3b4",
+        "manifestSha256": "8f13a69be6046ec9d12f680b151ade240e2b84eddd091dac1ff4c7f9c20083d3"
+      },
+      {
+        "id": "11e29426d2f94e7c90ab550f8c8c6e17",
+        "manifestSha256": "c9c1a69e6260e5ff8709411e5f67c6098d96f9db81c7d7e344555ef9d5970a1a"
+      },
+      {
+        "id": "bad4dab7eaf641a1a8d61ac337198489",
+        "manifestSha256": "97910a87642c8a69441392cb487af9d2414aeb41002e43bc5e23ede19c886a07"
+      },
+      {
+        "id": "cd3d0b915db746b28eb4ac46b21963db",
+        "manifestSha256": "08c038c22b1d380ff54cdf332c8a4e3502d223413519442672e2293b9895f7fa"
+      },
+      {
+        "id": "581b1aedb22345f0af583094709b0335",
+        "manifestSha256": "1da6099307d731bda29355ac3970663bf694d16a0160edcd4e4eafcc2091dc0b"
+      },
+      {
+        "id": "de0b03a5ab0141278131ce31a95a795f",
+        "manifestSha256": "07a19b31836212b7bfa4700e8e257fbc91c1200fa9f7f0567ffe6ebb6fd1f229"
+      },
+      {
+        "id": "8ff03ea834cc42618d127409bc9b7f92",
+        "manifestSha256": "5a8a5ff5f7ffad283a00976f10e5aa20db6ce98a1df58db37d6c628b16965b52"
+      }
+    ],
+    "acceptedTargetExports": 28,
+    "excludedOrFailedTargetExports": [
+      {
+        "run": "11e29426d2f94e7c90ab550f8c8c6e17",
+        "rva": "0x13217f0",
+        "accepted": false,
+        "timedOut": false
+      },
+      {
+        "run": "8ff03ea834cc42618d127409bc9b7f92",
+        "rva": "0x209b80",
+        "accepted": false,
+        "timedOut": false
+      }
+    ],
+    "exportAndManifestHashesMatched": true
+  }
+}

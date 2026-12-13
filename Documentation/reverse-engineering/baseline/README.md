@@ -2,9 +2,13 @@
 
 Start here when a task depends on how Anno 1800 implements a feature. Read the [game-system contracts](game-systems.md), then the original topic audit linked there. Use [the Stronghold comparison](stronghold-methodology.md) for the reasoning and preservation rules behind this baseline. It transfers an investigation method, not Stronghold's game contracts.
 
-**Current broad entry point:** [Reusable engine foundations and richer scripting access](platform-overview.md), with [coverage/depth decisions](platform-coverage.json). The maintained catalogue now has 323 functions, 211 fields, 251 typed relationships and 36 access points. Earlier counts/receipts below remain historical. Twenty of the new function dossiers are tiny event-selector thunks; event payload coverage remains separately bounded.
+**Current broad entry point:** [Reusable engine foundations and richer scripting access](platform-overview.md), with [coverage/depth decisions](platform-coverage.json). The maintained catalogue now has 363 functions, 225 fields, 285 typed relationships and 40 access points. Earlier counts/receipts below remain historical. Twenty of the new function dossiers are tiny event-selector thunks; event payload coverage remains separately bounded.
 
 This baseline has two distinct deliverables: a maintained, portable semantic catalogue in [contracts.json](contracts.json), and reproducible local machine-code indexes generated from the user's executable. A queryable index helps locate evidence. A feature audit determines whether that evidence supports a change. Neither a decompiler project nor an automatically reconstructed call graph is a complete description of the game.
+
+## Current local binary inputs
+
+[The retained reference registry](../local-references.md) links the workspace Steam EXE and steam_api64.dll and gives their hashes/configuration keys. The temporary Downloads source was deleted. Ubisoft tools continue to default to the configured installation; select another source explicitly only when the tool supports its identity. The current curated catalogue is Ubisoft-hash-specific and does not become a Steam catalogue by changing a path. This native baseline is separate from the [ordinary mod workflow](../../workflow.md).
 
 ## Reading order for a new chat
 
@@ -158,3 +162,11 @@ New owned chapters: [object/component foundations](../object-component-foundatio
 Use `python tools/native_contracts.py access ObjectBuilt` or `access python` for evidence-qualified paths, target dossiers, requirements and unknowns. The 36 access entries include existing exposed routes and native-only candidates; they are not 36 certified external-call APIs. [The metadata helper](../../tools/dump_python_bindings.py) supports later passive inventory without invoking native event getters. New decompiler recognition accepts actual PE-named sym functions as well as anonymous fcn functions; the earlier flagged PyInit observation is preserved and a fresh accepted export is pinned.
 
 The current storage chain retains its prior history while correcting 32 to 64 potential context slots. Source identity, semantic role, storage/ABI confidence, script exposure and runtime acceptance remain independent layers.
+
+## Python surface, payloads and extension seams
+
+The [Python continuation receipt](validation-python-api-20261213.json) retains all earlier source/receipt hashes and records the new semantic generation. Read [current Python versus Lua function coverage](../python-function-surface.md), [event payload contracts](../python-event-payloads.md), [file/XML entry routing](../script-entry-routing.md), then [the existing binding machinery and proposed extension architecture](../script-binding-extension.md). The machine-readable surface register is [python-lua-surface.json](python-lua-surface.json).
+
+The file dispatcher selects lower-case `.lua` versus a Python fallback independently of `SetEnablePython`. The camera event now has two signed scalar properties and an eight-byte copied snapshot; session classes remain opaque in the inspected registration and object-event conversion coverage remains open. Most named Game/Session bindings also exist in the scoped Lua capture; dynamic GameObject lookup prevents treating capture absence as proof of exclusivity.
+
+Use `python tools/native_contracts.py access python`, `function lua_internal_set_named_field` and `search CameraSequenceEventIdentifier` to find evidence-qualified endpoints. The Lua named-field helper takes a tagged-value pointer, not the public lua_setfield stack-index ABI. New host design is explicitly a proposal; no runtime activation, extension installation or multiplayer acceptance was performed.

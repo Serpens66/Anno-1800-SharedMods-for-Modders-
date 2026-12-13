@@ -14,10 +14,6 @@ The Windows setup check is read-only and accepts `-ConfigPath`. Python source to
 
 For tooltip research, run `python -B tools/find_infotips.py --guid 500460 --references` from Documentation. It joins the decoded export, main assets and localization; optional reverse lookup prints exact numeric matches in asset fields, templates and defaults. See the [infotip lookup workflow](../ui-and-resources/infotips-and-text.md#find-the-layout-for-a-specific-ui-area) for text search, alternate language and how to verify a binding.
 
-## Native machine-code baseline
-
-Use [the baseline instructions](../reverse-engineering/baseline/README.md) for native_baseline.py build/stats/search/function/callers/callees/verify/restore and targeted decompile_native.py exports. Building uses the existing pefile and Capstone environment; Rizin/Ghidra is optional for targeted decompilation. All raw output and the disposable SQLite index remain under ignored outputPath. The curated catalogue and source chapters stay readable without these tools. This is native structural and semantic-source validation, not a game/save/multiplayer test.
-
 ## Serp GUID allocation check
 
 This scanner is fixed to Serp’s reserved range. Use it for new GUID allocation only when the current user is Serp. `python -B tools/guid_inventory.py --check NUMBER` scans the configured workspace for the candidate GUID. Read the [register](../reference/serp-guid-usage.md) for scope, exit codes and limitations. `--write` explicitly refreshes the maintained Markdown/JSON register after allocation; omit it for read-only checks. Same-ModID and declared-incompatible definition pairs are classified separately from pairs needing review.
@@ -34,11 +30,19 @@ The `build_*`, `complete_*`, `finalize_*`, `integrate_*`, `link_*`, `make_*`, `r
 
 For XML/trigger/Lua reader scenarios and the one-time migration checks, see [consolidation](../reference/consolidation.md). Those checks are not game, save or multiplayer tests. Existing offline results remain in [offline validation](../reference/offline-validation.md).
 
-## Curated state-chain queries
+## Native reverse-engineering tools (separate workflow)
+
+The following tools analyze native binaries/contracts and support the [native workflow](../reverse-engineering/README.md). They are not prerequisites for ordinary XML/Lua/resource modding. Use the [retained reference registry](../reverse-engineering/local-references.md) for current Steam inputs; the temporary download tree is gone.
+
+### Native machine-code baseline
+
+Use [the baseline instructions](../reverse-engineering/baseline/README.md) for native_baseline.py build/stats/search/function/callers/callees/verify/restore and targeted decompile_native.py exports. Building uses the existing pefile and Capstone environment; Rizin/Ghidra is optional for targeted decompilation. All raw output and the disposable SQLite index remain under ignored outputPath. The curated catalogue and source chapters stay readable without these tools. This is native structural and semantic-source validation, not a game/save/multiplayer test.
+
+### Curated state-chain queries
 
 `python tools/native_contracts.py chain clock` (or `chain unlock`, `chain storage`, `chain trigger`) reads the portable curated register without native tools. `stats`, `function`, `field`, `edges`, `search` and `gaps` remain available. Chains retain their boundary, ordered function phases and unresolved consumers. A function's additive `followups` preserve later corrections next to its original source. Refined chains retain a `history` snapshot of the previous boundary, status, phases and remaining frontiers. Verification checks the historical source pin, phase dossiers and previous-catalogue fingerprint; queries return current and historical scopes together. See [the state-chain guide](../reverse-engineering/baseline/state-chains.md).
 
-## Existing-script access and passive Python discovery
+### Existing-script access and passive Python discovery
 
 `python tools/native_contracts.py access ObjectBuilt` searches the curated access register using only the standard library. Results keep exposure category, audited target dossiers, context/lifetime/error/MP unknowns and a separate runtime-tested flag. `stats`, `search` and `gaps` include the access register. An exposed name is not a complete callable ABI or permission to invoke an arbitrary native address.
 

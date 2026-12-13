@@ -1,5 +1,11 @@
 # Reverse engineering Anno 1800
 
+This is the separate workflow for native EXE/DLL analysis, RVAs, calling conventions/ABI, memory layouts, instruction patches, hooks and native host/patch DLLs. Ordinary XML/ModOps, existing Lua/script interfaces and UI/CFG/resource mods use [the mod workflow](../workflow.md) and [modding topic index](../README.md#ordinary-modding-topic-index). A research result may inform a mod without turning it into an EXE patch.
+
+For current local Steam inputs, use the [retained workspace references](local-references.md). The temporary Downloads tree has been deleted; historical audit paths identify earlier inputs and are not setup requirements.
+
+For the existing Python/Lua interface and future extensions, use the [current function comparison](python-function-surface.md), [payload contracts](python-event-payloads.md), [file routing](script-entry-routing.md) and [binding architecture](script-binding-extension.md). These separate present native wiring from proposed host behavior and untested runtime acceptance.
+
 Use this chapter to investigate a gameplay, UI or rendering defect that needs a native patch or hook because the available XML, Lua or resource interfaces cannot reach the relevant behavior. The [tool inventory](tools.md) covers local tooling. [Public projects](public-projects.md) point to reviewed Anno 1800 examples, including a historical runtime patch and a loader hook.
 
 For the reusable cross-system overview, current Python/event routes and evidence-qualified access catalogue, start with [engine foundations and scripting access](baseline/platform-overview.md). It covers object/component lifetime, events/update, serialization, modifiers/effects and command/MP context, with explicit effort/value choices.
@@ -139,4 +145,12 @@ The build discovers seven fixes, but its harness lists six and never calls DlcSl
 
 ## Supplied Steam-like build comparison (2026-12-13)
 
-[The binary comparison](build-comparison.md) records complete Bin file identity, a modified Ubisoft loader, moved native exports and the failure of most existing fixed-RVA probes on the supplied executable. Store provenance, semantic migration and runtime compatibility remain unverified; preserve a source EXE pending the next audit decision.
+[The initial binary comparison](build-comparison.md) preserves the historical modified-loader inventory and old-address probe results. Use the [replacement-file follow-up](build-comparison.md#replacement-file-follow-up-and-a-shared-patch-design-2026-12-13) for the restored loader and signature checks, and the [current local reference registry](local-references.md) for the retained workspace EXE/DLL. Semantic migration and runtime acceptance retain their recorded limits.
+
+## NativeModBase development gates
+
+The [native safety and release checklist](native-safety.md) turns the bounded archive findings above into concrete host/module requirements and verification cases. NativeModBase/AGENTS.md requires it for future work. Existing safeguards and unverified current-host gates are listed separately; this addition does not certify native execution or gameplay.
+
+## Shared Ubisoft and Steam patch architecture (2026-12-13)
+
+[The supplied-file follow-up](build-comparison.md#replacement-file-follow-up-and-a-shared-patch-design-2026-12-13) records restored/signed input identities, bounded current-host target mappings and a concrete pattern false positive. It supports developing one patch DLL with hash-selected target profiles; the current host remains unchanged and Steam live acceptance is pending.

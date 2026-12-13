@@ -1,0 +1,2361 @@
+{
+  "schemaVersion": 1,
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "date": "2026-12-13",
+  "documentation": "../python-function-surface.md",
+  "registrationRva": "0x15e89c0",
+  "scope": "155 named bindings with prototype metadata recovered from bounded current Anno6 registration patterns. Not a complete Python module inventory; properties and functions both occur.",
+  "luaCapture": {
+    "localPath": "out/lua/anno-lua-bindings-live.tsv",
+    "sha256": "f9df6f118b2471d58c97458e1db45b8777f137e8b34b83df9a340522828d1145",
+    "comparison": "Exact receiver/metatable spelling only; dynamic lookup not evaluated. Absence does not prove Lua impossibility."
+  },
+  "sourceInputs": [
+    {
+      "root": "vanillaPath",
+      "path": "data/script/predefs/anno6.pypredef",
+      "sha256": "79ab1c33819cd8eda071fd31fd2b7b83ee625b74b7c99d694e8eda6e0e575efa",
+      "role": "fully read shipped Python source/predefinition; names are not runtime acceptance proof"
+    },
+    {
+      "root": "vanillaPath",
+      "path": "data/script/system/__init__.py",
+      "sha256": "860bd12d8a434cc9157eab5bf042ad079c8274ad39aef5d3bb445ee999fe1321",
+      "role": "fully read shipped Python source/predefinition; names are not runtime acceptance proof"
+    },
+    {
+      "root": "vanillaPath",
+      "path": "data/script/system/stdoutcatcher.py",
+      "sha256": "529848a6988ad4b216667f04a758ae3081229c44a983e1813b3d26225577fe5c",
+      "role": "fully read shipped Python source/predefinition; names are not runtime acceptance proof"
+    }
+  ],
+  "prototypeNotation": "Raw emitted metadata: % is a conversion placeholder; it is not a certified type name. A property getter can yield only the getter prototype here. cppType=null remains unresolved.",
+  "bindings": [
+    {
+      "scope": "Console",
+      "name": "print",
+      "registrationRva": "0x15e8b13",
+      "binderRva": "0x160d470",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}, {str}) -> None",
+          "referenceRva": "0x160d519",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    },
+    {
+      "scope": "Console",
+      "name": "startScript",
+      "registrationRva": "0x15e8b42",
+      "binderRva": "0x160d470",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}, {str}) -> None",
+          "referenceRva": "0x160d519",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Logger",
+      "name": "addWhiteListFilter",
+      "registrationRva": "0x15e8d0d",
+      "binderRva": "0x160e4b0",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x160e559",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "Logger",
+      "name": "addBlackListFilter",
+      "registrationRva": "0x15e8d20",
+      "binderRva": "0x160e4b0",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x160e559",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "Logger",
+      "name": "removeWhiteListFilter",
+      "registrationRva": "0x15e8d33",
+      "binderRva": "0x160e4b0",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x160e559",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "Logger",
+      "name": "removeBlackListFilter",
+      "registrationRva": "0x15e8d47",
+      "binderRva": "0x160e4b0",
+      "nativeTargetRva": "0x16026b0",
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x160e559",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "Game",
+      "name": "crash",
+      "registrationRva": "0x15e9bc5",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f3300",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "fastQuit",
+      "registrationRva": "0x15e9bed",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f3580",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startBuild",
+      "registrationRva": "0x15e9c11",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f3590",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startBuildModule",
+      "registrationRva": "0x15e9c35",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f35a0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startBuildCheat",
+      "registrationRva": "0x15e9c59",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startBuildMove",
+      "registrationRva": "0x15e9c7d",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f3600",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startMouseMode",
+      "registrationRva": "0x15e9ca1",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f4280",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "changeRotation",
+      "registrationRva": "0x15e9cc5",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f42c0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "changeVariation",
+      "registrationRva": "0x15e9ce9",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f4390",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleBlueprintMode",
+      "registrationRva": "0x15e9d0d",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f4460",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "playSound",
+      "registrationRva": "0x15e9d31",
+      "binderRva": "0x160f010",
+      "nativeTargetRva": "0x15f3640",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x160f0a7",
+          "cppType": "void (__cdecl*)(unsigned long)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "playCameraSequenceSound",
+      "registrationRva": "0x15e9d55",
+      "binderRva": "0x160f010",
+      "nativeTargetRva": "0x15f3840",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x160f0a7",
+          "cppType": "void (__cdecl*)(unsigned long)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "setMusicVolume",
+      "registrationRva": "0x15e9d96",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x15f3c20",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "setSFXVolume",
+      "registrationRva": "0x15e9dba",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "setMasterVolume",
+      "registrationRva": "0x15e9dde",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x15f3f50",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleLightBoundToCamera",
+      "registrationRva": "0x15e9e02",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f44a0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleFrameCaptureMode",
+      "registrationRva": "0x15e9e26",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f44e0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "storeCameraView",
+      "registrationRva": "0x15e9e4a",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f4540",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "restoreCameraView",
+      "registrationRva": "0x15e9e6e",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f45e0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "rotateCameraAroundLookAt",
+      "registrationRva": "0x15e9e92",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x15f46b0",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "reloadData",
+      "registrationRva": "0x15e9f2a",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f52f0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "increaseTimeOfDay",
+      "registrationRva": "0x15e9f4e",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x15f5680",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleLensFlarePostEffect",
+      "registrationRva": "0x15e9f72",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f5710",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "gainAchievement",
+      "registrationRva": "0x15e9f96",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f58f0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "gainRandomAchievement",
+      "registrationRva": "0x15e9fba",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f5b40",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "openDebugInfoPage",
+      "registrationRva": "0x15ea002",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "takeScreenshot",
+      "registrationRva": "0x15ea026",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f4510",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startLoopSequence",
+      "registrationRva": "0x15ea04a",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f5e50",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleTickDayTime",
+      "registrationRva": "0x15ea06e",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f5f30",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleTelemetry",
+      "registrationRva": "0x15ea092",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f6060",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "setPostEffectEnabled",
+      "registrationRva": "0x15ea0da",
+      "binderRva": "0x129eb80",
+      "nativeTargetRva": "0x15f5750",
+      "prototypes": [
+        {
+          "prototype": "({int}, {int}) -> None",
+          "referenceRva": "0x13234b0",
+          "cppType": "void (__cdecl*)(int,int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "environmentSetSnowDensity",
+      "registrationRva": "0x15ea0fe",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x15f5790",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "environmentSetRainDensity",
+      "registrationRva": "0x15ea122",
+      "binderRva": "0x12b3a70",
+      "nativeTargetRva": "0x15f57b0",
+      "prototypes": [
+        {
+          "prototype": "({float}) -> None",
+          "referenceRva": "0x13245e0",
+          "cppType": "void (__cdecl*)(float)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "togglePortraitEditor",
+      "registrationRva": "0x15ea163",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f6220",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleVideoPortraitEditor",
+      "registrationRva": "0x15ea187",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f6250",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "toggleTextSourceResolving",
+      "registrationRva": "0x15ea1ab",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f62a0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "writeMemorySnapshot",
+      "registrationRva": "0x15ea1cf",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "setNewSampling",
+      "registrationRva": "0x15ea1f3",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "reloadAssetInfos",
+      "registrationRva": "0x15ea217",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f62d0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "simulateWindowClose",
+      "registrationRva": "0x15ea23b",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f68a0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "initRandomSeed",
+      "registrationRva": "0x15ea27c",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f6ba0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "printCallstack",
+      "registrationRva": "0x15ea2a0",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f6330",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "stopProfileStream",
+      "registrationRva": "0x15ea2e8",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "testTimeQueue",
+      "registrationRva": "0x15ea346",
+      "binderRva": "0x129eb80",
+      "nativeTargetRva": "0x15f6c80",
+      "prototypes": [
+        {
+          "prototype": "({int}, {int}) -> None",
+          "referenceRva": "0x13234b0",
+          "cppType": "void (__cdecl*)(int,int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "useDebugGameSetup",
+      "registrationRva": "0x15ea36a",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f7480",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "publishLoadedSession",
+      "registrationRva": "0x15ea3c8",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f6a40",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "unblockGameTiming",
+      "registrationRva": "0x15ea3ec",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f6a80",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "finishTransition",
+      "registrationRva": "0x15ea410",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f6b10",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "startSessionLoadBlocking",
+      "registrationRva": "0x15ea434",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f6b40",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Game",
+      "name": "registerTrigger",
+      "registrationRva": "0x15ea475",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15f7ae0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    },
+    {
+      "scope": "Game",
+      "name": "stopAllFx",
+      "registrationRva": "0x15ea4b6",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15f7cd0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "drawPathplannerLayer",
+      "registrationRva": "0x15ea813",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "increaseDangerLayer",
+      "registrationRva": "0x15ea83b",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "hideDebugLayers",
+      "registrationRva": "0x15ea85f",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "drawDebugLayer",
+      "registrationRva": "0x15ea883",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "toggleDrawDistanceToIslandLayer",
+      "registrationRva": "0x15ea8a7",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "toggleAIDebug",
+      "registrationRva": "0x15ea8cb",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "hideTestRandomArea",
+      "registrationRva": "0x15ea90c",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x4ee00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "stopSequence",
+      "registrationRva": "0x15ea9a4",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fca90",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "preloadObject",
+      "registrationRva": "0x15eaa2d",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15fcc60",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "destroySelectionNextGametick",
+      "registrationRva": "0x15eaa8b",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fd540",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "openSelectedObject",
+      "registrationRva": "0x15eaaaf",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fd580",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "openSelectedObjectInToolOne",
+      "registrationRva": "0x15eaad3",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fd6c0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "openSelectedObjectInT9",
+      "registrationRva": "0x15eaaf7",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fd830",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "openInfoTip",
+      "registrationRva": "0x15eab1b",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fd9e0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "enableAllConstructionAreas",
+      "registrationRva": "0x15eab3f",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fdb00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "spawnDebugGameObject",
+      "registrationRva": "0x15eab63",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15fdbd0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "getObjectByID",
+      "registrationRva": "0x15eabc1",
+      "binderRva": "0x1613760",
+      "nativeTargetRva": "0x15fe870",
+      "prototypes": [
+        {
+          "prototype": "({str}) -> %",
+          "referenceRva": "0x1613802",
+          "cppType": "class std::shared_ptr<class rdgs::CScriptGameObject> (__cdecl*)(char const * __ptr64)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "getObjectByLabel",
+      "registrationRva": "0x15eabe5",
+      "binderRva": "0x1613760",
+      "nativeTargetRva": "0x15ff160",
+      "prototypes": [
+        {
+          "prototype": "({str}) -> %",
+          "referenceRva": "0x1613802",
+          "cppType": "class std::shared_ptr<class rdgs::CScriptGameObject> (__cdecl*)(char const * __ptr64)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "killGameObject",
+      "registrationRva": "0x15eac60",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fdc00",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "selectNextObject",
+      "registrationRva": "0x15eac84",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x15fdcc0",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "jumpToSelection",
+      "registrationRva": "0x15eaca8",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15fdd80",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "setCameraToPreset",
+      "registrationRva": "0x15eace9",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15ffc50",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "setDefaultRotation",
+      "registrationRva": "0x15ead0d",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15ffc80",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "toggleCamSettings",
+      "registrationRva": "0x15ead4e",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15ffd50",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "showAllCollectables",
+      "registrationRva": "0x15ead72",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x15fde70",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "togglePostcardView",
+      "registrationRva": "0x15ead96",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x1600010",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "toggleResidentView",
+      "registrationRva": "0x15eadba",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x1600030",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "recordCameraSequence",
+      "registrationRva": "0x15eadfb",
+      "binderRva": "0x12b3eb0",
+      "nativeTargetRva": "0x15fca40",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1324690",
+          "cppType": "void (__cdecl*)(unsigned int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "hideStreets",
+      "registrationRva": "0x15eae59",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x15ffd90",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "showStreets",
+      "registrationRva": "0x15eae7d",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x15ffdb0",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "forceWeather",
+      "registrationRva": "0x15eaebe",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1600390",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "startNegotiationMenu",
+      "registrationRva": "0x15eaee2",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x16003c0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "unloadSession",
+      "registrationRva": "0x15eaf23",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15fc150",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "setStance",
+      "registrationRva": "0x15eaf47",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1600420",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "feedbackSetDebugMode",
+      "registrationRva": "0x15eaf6b",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15fe5e0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "feedbackSetDebugRenderMode",
+      "registrationRva": "0x15eaf8f",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15fe610",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "feedbackToggleDebugFlag",
+      "registrationRva": "0x15eafb3",
+      "binderRva": "0x12b3eb0",
+      "nativeTargetRva": "0x15fe640",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1324690",
+          "cppType": "void (__cdecl*)(unsigned int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "aiDebugRenderContext",
+      "registrationRva": "0x15eafef",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15fe7e0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "feedbackForceFieldRadiusHard",
+      "registrationRva": "0x15eb02b",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15fe680",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "feedbackForceFieldRadiusSoft",
+      "registrationRva": "0x15eb067",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15fe6b0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "feedbackForceFieldSpeed",
+      "registrationRva": "0x15eb0a3",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15fe6e0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "cameraFOV",
+      "registrationRva": "0x15eb0e1",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15fffa0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "cameraFarClip",
+      "registrationRva": "0x15eb11d",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15ffff0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "daytime",
+      "registrationRva": "0x15eb280",
+      "binderRva": "0x16156c0",
+      "nativeTargetRva": "0x15fe460",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161570f",
+          "cppType": "double (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "morale",
+      "registrationRva": "0x15eb2d2",
+      "binderRva": "0x16156c0",
+      "nativeTargetRva": "0x15fe4b0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161570f",
+          "cppType": "double (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "listenerPositionInterpolationValue",
+      "registrationRva": "0x15eb30e",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x15fe580",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "createTestStreetGridTiles",
+      "registrationRva": "0x15eb3c3",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x1602520",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Session",
+      "name": "startFleetBombardementTargetMode",
+      "registrationRva": "0x15eb3e7",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x1602550",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "GameObject",
+      "name": "getType",
+      "registrationRva": "0x15eb6ea",
+      "binderRva": "0x1617f30",
+      "nativeTargetRva": "0x15f9d90",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> str",
+          "referenceRva": "0x1617fcf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "getName",
+      "registrationRva": "0x15eb72b",
+      "binderRva": "0x1617f30",
+      "nativeTargetRva": "0x15fa6e0",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> str",
+          "referenceRva": "0x1617fcf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "destruct",
+      "registrationRva": "0x15eb74f",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fa1b0",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "setDebugInvincible",
+      "registrationRva": "0x15eb790",
+      "binderRva": "0x1618830",
+      "nativeTargetRva": "0x15fa500",
+      "prototypes": [
+        {
+          "prototype": "({%}, {bool}) -> None",
+          "referenceRva": "0x16188cf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "enterBombardementTargetMode",
+      "registrationRva": "0x15eb7d1",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fa5f0",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "kill",
+      "registrationRva": "0x15eb7f5",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fa680",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "debugStop",
+      "registrationRva": "0x15eb819",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fa580",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "addUpgrade",
+      "registrationRva": "0x15eb86f",
+      "binderRva": "0x1618e20",
+      "nativeTargetRva": "0x15fa8b0",
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x1618ebf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "removeUpgrade",
+      "registrationRva": "0x15eb893",
+      "binderRva": "0x1618e20",
+      "nativeTargetRva": "0x15fa930",
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x1618ebf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "removePropsAtBlocking",
+      "registrationRva": "0x15eb8d4",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fad10",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "showPropsAtBlocking",
+      "registrationRva": "0x15eb8f8",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fad80",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "hidePropsAtBlocking",
+      "registrationRva": "0x15eb91c",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15faeb0",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "showGroundDecal",
+      "registrationRva": "0x15eb940",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fafe0",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "hideGroundDecal",
+      "registrationRva": "0x15eb964",
+      "binderRva": "0x16183b0",
+      "nativeTargetRva": "0x15fb050",
+      "prototypes": [
+        {
+          "prototype": "({%}) -> None",
+          "referenceRva": "0x161844f",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "changeGUID",
+      "registrationRva": "0x15eb988",
+      "binderRva": "0x1618e20",
+      "nativeTargetRva": "0x15fb0b0",
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x1618ebf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "startSequence",
+      "registrationRva": "0x15eb9ac",
+      "binderRva": "0x1618e20",
+      "nativeTargetRva": "0x15fb110",
+      "prototypes": [
+        {
+          "prototype": "({%}, {int}) -> None",
+          "referenceRva": "0x1618ebf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "GameObject",
+      "name": "enableAmbientArea",
+      "registrationRva": "0x15eb9d0",
+      "binderRva": "0x1618830",
+      "nativeTargetRva": "0x15fb150",
+      "prototypes": [
+        {
+          "prototype": "({%}, {bool}) -> None",
+          "referenceRva": "0x16188cf",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "dynamic-Lua-unresolved"
+    },
+    {
+      "scope": "UI",
+      "name": "copyBuildStringToClipboard",
+      "registrationRva": "0x15ebaba",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x16037c0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "showNotification",
+      "registrationRva": "0x15ebaf7",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1603560",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "playAudioText",
+      "registrationRva": "0x15ebb17",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1603550",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "showDebugOnScreenText",
+      "registrationRva": "0x15ebb50",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1603770",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "setLanguage",
+      "registrationRva": "0x15ebb70",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x16037e0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "setAudioLanguage",
+      "registrationRva": "0x15ebb90",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1603810",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "setTextDisplayMode",
+      "registrationRva": "0x15ebbb0",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1603840",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "toggleMinimap",
+      "registrationRva": "0x15ebbd0",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x16038a0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "toggleFeedback",
+      "registrationRva": "0x15ebbf0",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x16038c0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "showSurvey",
+      "registrationRva": "0x15ebc10",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x16038e0",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "showOnlyRunningAnimations",
+      "registrationRva": "0x15ebc30",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x1603b20",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "showAnimationsFromActiveScenes",
+      "registrationRva": "0x15ebc50",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x1603ac0",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "toggleDistanceFieldManager",
+      "registrationRva": "0x15ebc70",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x1603ae0",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "changeDistanceFieldResolution",
+      "registrationRva": "0x15ebc90",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x1603b00",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "dumpFontManagerBitmap",
+      "registrationRva": "0x15ebcb0",
+      "binderRva": "0x1287310",
+      "nativeTargetRva": "0x1603b40",
+      "prototypes": [
+        {
+          "prototype": "({bool}) -> None",
+          "referenceRva": "0x1322700",
+          "cppType": "void (__cdecl*)(bool)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "showChatWindowScene",
+      "registrationRva": "0x15ebcd0",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x1603900",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "forceLazyLoading",
+      "registrationRva": "0x15ebcf0",
+      "binderRva": "0x1287930",
+      "nativeTargetRva": "0x1603b60",
+      "prototypes": [
+        {
+          "prototype": "() -> None",
+          "referenceRva": "0x13227b0",
+          "cppType": "void (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "animationspeed",
+      "registrationRva": "0x15ebd41",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x1603920",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "distancefieldthickness",
+      "registrationRva": "0x15ebd79",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x1603960",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "distancefieldgradient",
+      "registrationRva": "0x15ebdb1",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x16039a0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "distancefieldinnergradient",
+      "registrationRva": "0x15ebde9",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x1603a20",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "distancefieldinnersize",
+      "registrationRva": "0x15ebe27",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x16039e0",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "distancefieldoutergradient",
+      "registrationRva": "0x15ebe65",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x1603a80",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "UI",
+      "name": "distancefieldoutersize",
+      "registrationRva": "0x15ebe9f",
+      "binderRva": "0x1615540",
+      "nativeTargetRva": "0x1603a60",
+      "prototypes": [
+        {
+          "prototype": "() -> float",
+          "referenceRva": "0x161558f",
+          "cppType": "float (__cdecl*)(void)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Net",
+      "name": "unlockFirstPartyAchievement",
+      "registrationRva": "0x15ec100",
+      "binderRva": "0x1619db0",
+      "nativeTargetRva": "0x16026e0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1619e49",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Net",
+      "name": "forceDeSync",
+      "registrationRva": "0x15ec1ad",
+      "binderRva": "0x1619db0",
+      "nativeTargetRva": "0x1602cf0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1619e49",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Render",
+      "name": "benchmarkSequenceStarted",
+      "registrationRva": "0x15ec3c2",
+      "binderRva": "0x161ad50",
+      "nativeTargetRva": "0x16032b0",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x161ade9",
+          "cppType": "void (__cdecl*)(unsigned int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Render",
+      "name": "benchmarkSequenceStopped",
+      "registrationRva": "0x15ec3e6",
+      "binderRva": "0x161ad50",
+      "nativeTargetRva": "0x1603360",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x161ade9",
+          "cppType": "void (__cdecl*)(unsigned int)"
+        }
+      ],
+      "luaComparison": "same-name-observed"
+    },
+    {
+      "scope": "Utils",
+      "name": "getReplayScriptName",
+      "registrationRva": "0x15ec5b9",
+      "binderRva": "0x161af90",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}) -> str",
+          "referenceRva": "0x161b039",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    },
+    {
+      "scope": "Utils",
+      "name": "getReplayOutputFolder",
+      "registrationRva": "0x15ec5d0",
+      "binderRva": "0x161af90",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}) -> str",
+          "referenceRva": "0x161b039",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    },
+    {
+      "scope": "Utils",
+      "name": "getErrorOutput",
+      "registrationRva": "0x15ec5fb",
+      "binderRva": "0x161af90",
+      "nativeTargetRva": null,
+      "prototypes": [
+        {
+          "prototype": "({%}) -> str",
+          "referenceRva": "0x161b039",
+          "cppType": null
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    },
+    {
+      "scope": "Utils",
+      "name": "showVariableOptions",
+      "registrationRva": "0x15ec682",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15e8460",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    },
+    {
+      "scope": "Utils",
+      "name": "changeOwnerOfSelected",
+      "registrationRva": "0x15ec6a6",
+      "binderRva": "0x129c9d0",
+      "nativeTargetRva": "0x15e8490",
+      "prototypes": [
+        {
+          "prototype": "({int}) -> None",
+          "referenceRva": "0x1323020",
+          "cppType": "void (__cdecl*)(int)"
+        }
+      ],
+      "luaComparison": "not-observed-in-scoped-capture"
+    }
+  ]
+}

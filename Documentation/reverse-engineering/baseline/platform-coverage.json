@@ -20,11 +20,12 @@
       "overview": "platform-overview.md#the-five-domain-map",
       "evidence": [
         "../event-update-foundations.md",
-        "../game-clock-integration.md"
+        "../game-clock-integration.md",
+        "../python-event-payloads.md"
       ],
       "depth": "selected existing Python and Lua/native registration, dispatch and list lifetime",
       "remaining": [
-        "all payload fields and timers",
+        "other payload fields/converters, exact session context mapping and timer contracts",
         "live firing, teardown and authority"
       ]
     },
@@ -76,12 +77,18 @@
     "overview": "platform-overview.md#existing-python-is-a-concrete-access-route",
     "evidence": [
       "../script-runtime-bridges.md",
-      "../event-update-foundations.md"
+      "../event-update-foundations.md",
+      "../python-function-surface.md",
+      "../python-event-payloads.md",
+      "../script-entry-routing.md",
+      "../script-binding-extension.md"
     ],
     "catalogue": "contracts.json",
     "query": "python tools/native_contracts.py access GameEvents",
     "metadataTool": "../../tools/dump_python_bindings.py",
-    "interpretation": "Existing source/native-wired routes and explicit prerequisites. No new game/runtime/MP validation or installed custom host is claimed."
+    "interpretation": "Existing source/native-wired routes and explicit prerequisites. No new game/runtime/MP validation or installed custom host is claimed.",
+    "surfaceRegister": "python-lua-surface.json",
+    "extensionDesign": "../script-binding-extension.md#proposed-extension-contract-separate-from-vanilla-facts"
   },
   "prioritization": "platform-overview.md#effortvalue-decisions",
   "runtimeTested": false

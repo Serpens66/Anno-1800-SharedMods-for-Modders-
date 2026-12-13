@@ -57,3 +57,7 @@ result. Changes to observers take effect at the next start. The prototype is des
 
 [Anno startup audit](../Documentation/reverse-engineering/modloader-startup.md) ·
 [Attack notification audit](../Documentation/reverse-engineering/attack-notification-audit.md)
+
+## Development and review requirements
+
+Read [AGENTS.md](AGENTS.md) and the maintained [native safety and release gates](../Documentation/reverse-engineering/native-safety.md) before extending this host or adding native modules. They cover build identity, ABI/layout, hook failure handling, initialization, lifecycle and evidence requirements. The checklist identifies pending checks; it is not a claim that the current host has passed them.

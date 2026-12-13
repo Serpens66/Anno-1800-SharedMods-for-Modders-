@@ -212,3 +212,19 @@ Current access classifications and the [coverage/depth register](../reverse-engi
 ## Supplied Steam reference is modified (2026-12-13)
 
 [The local comparison](../reverse-engineering/build-comparison.md) confirms Steam API imports but also a self-identified UplayR2Unlocker replacing the active Ubisoft loader. Storefront alone cannot explain or authenticate this file set. The small EXE size difference does not establish interchangeable native addresses: most exports and existing probes differ at their old RVAs. Full function migration remains pending, as does the user decision to continue with this supplied build or first obtain a clean Steam reference. Historical Ubisoft baseline evidence remains valid for its original hash.
+
+## Python comparison and payload refinements (2026-12-13)
+
+- [Current function registration](../reverse-engineering/python-function-surface.md) shows substantial Game/Session parity with Lua. GameObject dynamic `__index` lookup makes passive-capture absence inconclusive; a Python name alone is not a new game capability.
+- [File dispatch](../reverse-engineering/script-entry-routing.md) is independent of `SetEnablePython`: lower-case `.lua` selects Lua and other extensions select Python. Actual packaged `.py` execution, path policy and the forwarded option's meaning remain untested/unclosed.
+- [Camera payload](../reverse-engineering/python-event-payloads.md) closes `cameraSequenceID` signed32 and `islandID` signed16 and a copied eight-byte snapshot. The adjacent producer float is not a registered Python property. Earlier raw-prefix evidence is retained.
+- Registered SessionLoadedContext/SessionEnteredContext classes have no public field-binding chain in the inspected Anno6 registration. Do not copy Lua `.sessionGUID` into Python by analogy. The object-built RTTI converter registration remains unresolved; a native getter/subscription does not establish successful event delivery.
+- [The Lua named-field helper](../reverse-engineering/script-binding-extension.md) takes a TValue pointer, not the public lua_setfield integer stack index. Python typed descriptors and original import cells are not a certified arbitrary invocation/install API. Extension architecture remains a proposal with explicit lifecycle/authority frontiers.
+
+## Steam reference follow-up resolves the active-loader concern (2026-12-13)
+
+The [follow-up](../reverse-engineering/build-comparison.md#replacement-file-follow-up-and-a-shared-patch-design-2026-12-13) replaces the earlier pending choice: the active loader now matches Ubisoft, and Windows validates both EXE signatures. The Steam EXE hash itself did not change; the original address differences remain. Residual unlocker files persist without evidence of use. A unique full normalized speed-field candidate was rejected because it references unrelated influence field names: signature uniqueness is not semantic identity. Existing NativeModBase remains Ubisoft-only; no Steam runtime support is claimed from the mapped observation boundaries.
+
+## Temporary Steam source retired after verified retention
+
+The temporary source directory is now deleted by the user. [Current workspace references](../reverse-engineering/local-references.md) replace it for new work; their hashes still match the comparison. Earlier directory/presence statements are historical. The two-file archive cannot reproduce a full directory inventory. Ordinary modding and native reverse engineering/patching now have explicitly separate navigation and workflows; an XML/resource patch is not a machine-code patch.
