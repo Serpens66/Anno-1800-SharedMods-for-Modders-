@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "binaryHash": "b02b7b98761d6138093010b0e01c327c14f904822a4391d2c32a10e27e709535",
+  "date": "2026-12-13",
+  "scope": "Selected actual Lua/Python binding registration and one typed Python invocation; shared-backend example and extension design boundary. No runtime execution.",
+  "tools": {
+    "capstoneModule": "5.0.7",
+    "pefile": "2023.2.7"
+  },
+  "checks": [
+    {
+      "rva": "0x408729f",
+      "bytes": "4963f0",
+      "mnemonic": "movsxd",
+      "operands": "rsi, r8d",
+      "passed": true
+    },
+    {
+      "rva": "0x40872ab",
+      "bytes": "7523",
+      "mnemonic": "jne",
+      "operands": "0x40872d0",
+      "passed": true
+    },
+    {
+      "rva": "0x40872b4",
+      "bytes": "c7400816000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rax + 8], 0x16",
+      "passed": true
+    },
+    {
+      "rva": "0x40872bb",
+      "bytes": "4883411010",
+      "mnemonic": "add",
+      "operands": "qword ptr [rcx + 0x10], 0x10",
+      "passed": true
+    },
+    {
+      "rva": "0x40872e8",
+      "bytes": "e893110200",
+      "mnemonic": "call",
+      "operands": "0x40a8480",
+      "passed": true
+    },
+    {
+      "rva": "0x4087315",
+      "bytes": "4088700a",
+      "mnemonic": "mov",
+      "operands": "byte ptr [rax + 0xa], sil",
+      "passed": true
+    },
+    {
+      "rva": "0x4087319",
+      "bytes": "48896818",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rax + 0x18], rbp",
+      "passed": true
+    },
+    {
+      "rva": "0x408731d",
+      "bytes": "48294b10",
+      "mnemonic": "sub",
+      "operands": "qword ptr [rbx + 0x10], rcx",
+      "passed": true
+    },
+    {
+      "rva": "0x408732d",
+      "bytes": "0f11440a20",
+      "mnemonic": "movups",
+      "operands": "xmmword ptr [rdx + rcx + 0x20], xmm0",
+      "passed": true
+    },
+    {
+      "rva": "0x408733e",
+      "bytes": "c7400866000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rax + 8], 0x66",
+      "passed": true
+    },
+    {
+      "rva": "0x4087349",
+      "bytes": "4883431010",
+      "mnemonic": "add",
+      "operands": "qword ptr [rbx + 0x10], 0x10",
+      "passed": true
+    },
+    {
+      "rva": "0x4087358",
+      "bytes": "e813db0100",
+      "mnemonic": "call",
+      "operands": "0x40a4e70",
+      "passed": true
+    },
+    {
+      "rva": "0x408768f",
+      "bytes": "57",
+      "mnemonic": "push",
+      "operands": "rdi",
+      "passed": true
+    },
+    {
+      "rva": "0x40876a6",
+      "bytes": "488be8",
+      "mnemonic": "mov",
+      "operands": "rbp, rax",
+      "passed": true
+    },
+    {
+      "rva": "0x40876b0",
+      "bytes": "488b0e",
+      "mnemonic": "mov",
+      "operands": "rcx, qword ptr [rsi]",
+      "passed": true
+    },
+    {
+      "rva": "0x408774f",
+      "bytes": "488b6c2448",
+      "mnemonic": "mov",
+      "operands": "rbp, qword ptr [rsp + 0x48]",
+      "passed": true
+    },
+    {
+      "rva": "0x40867af",
+      "bytes": "e82cffffff",
+      "mnemonic": "call",
+      "operands": "0x40866e0",
+      "passed": true
+    },
+    {
+      "rva": "0x40867c2",
+      "bytes": "e8a90b0000",
+      "mnemonic": "call",
+      "operands": "0x4087370",
+      "passed": true
+    },
+    {
+      "rva": "0x40867ef",
+      "bytes": "c7400816000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rax + 8], 0x16",
+      "passed": true
+    },
+    {
+      "rva": "0x4086859",
+      "bytes": "e812260000",
+      "mnemonic": "call",
+      "operands": "0x4088e70",
+      "passed": true
+    },
+    {
+      "rva": "0x408688b",
+      "bytes": "e8f00d0000",
+      "mnemonic": "call",
+      "operands": "0x4087680",
+      "passed": true
+    },
+    {
+      "rva": "0x408692b",
+      "bytes": "e9500d0000",
+      "mnemonic": "jmp",
+      "operands": "0x4087680",
+      "passed": true
+    },
+    {
+      "rva": "0x4084feb",
+      "bytes": "e880230000",
+      "mnemonic": "call",
+      "operands": "0x4087370",
+      "passed": true
+    },
+    {
+      "rva": "0x4085009",
+      "bytes": "e822090200",
+      "mnemonic": "call",
+      "operands": "0x40a5930",
+      "passed": true
+    },
+    {
+      "rva": "0x4085021",
+      "bytes": "c7410845000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rcx + 8], 0x45",
+      "passed": true
+    },
+    {
+      "rva": "0x40850a0",
+      "bytes": "e8db250000",
+      "mnemonic": "call",
+      "operands": "0x4087680",
+      "passed": true
+    },
+    {
+      "rva": "0x40850c3",
+      "bytes": "e8b8250000",
+      "mnemonic": "call",
+      "operands": "0x4087680",
+      "passed": true
+    },
+    {
+      "rva": "0x40850cd",
+      "bytes": "b801000000",
+      "mnemonic": "mov",
+      "operands": "eax, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x40871be",
+      "bytes": "e8dd030200",
+      "mnemonic": "call",
+      "operands": "0x40a75a0",
+      "passed": true
+    },
+    {
+      "rva": "0x40871d8",
+      "bytes": "488b4318",
+      "mnemonic": "mov",
+      "operands": "rax, qword ptr [rbx + 0x18]",
+      "passed": true
+    },
+    {
+      "rva": "0x40871eb",
+      "bytes": "e880dc0100",
+      "mnemonic": "call",
+      "operands": "0x40a4e70",
+      "passed": true
+    },
+    {
+      "rva": "0x4087f94",
+      "bytes": "e817740100",
+      "mnemonic": "call",
+      "operands": "0x409f3b0",
+      "passed": true
+    },
+    {
+      "rva": "0x1322d89",
+      "bytes": "e802eddcfe",
+      "mnemonic": "call",
+      "operands": "0xf1a90",
+      "passed": true
+    },
+    {
+      "rva": "0x1322d91",
+      "bytes": "48895838",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rax + 0x38], rbx",
+      "passed": true
+    },
+    {
+      "rva": "0x1322d9c",
+      "bytes": "49894630",
+      "mnemonic": "mov",
+      "operands": "qword ptr [r14 + 0x30], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x1322da9",
+      "bytes": "49894e68",
+      "mnemonic": "mov",
+      "operands": "qword ptr [r14 + 0x68], rcx",
+      "passed": true
+    },
+    {
+      "rva": "0x1322db5",
+      "bytes": "49895670",
+      "mnemonic": "mov",
+      "operands": "qword ptr [r14 + 0x70], rdx",
+      "passed": true
+    },
+    {
+      "rva": "0x1322dc1",
+      "bytes": "41885658",
+      "mnemonic": "mov",
+      "operands": "byte ptr [r14 + 0x58], dl",
+      "passed": true
+    },
+    {
+      "rva": "0x1322de9",
+      "bytes": "e802eddcfe",
+      "mnemonic": "call",
+      "operands": "0xf1af0",
+      "passed": true
+    },
+    {
+      "rva": "0x129265e",
+      "bytes": "498b16",
+      "mnemonic": "mov",
+      "operands": "rdx, qword ptr [r14]",
+      "passed": true
+    },
+    {
+      "rva": "0x1292665",
+      "bytes": "e8f6060900",
+      "mnemonic": "call",
+      "operands": "0x1322d60",
+      "passed": true
+    },
+    {
+      "rva": "0x1292674",
+      "bytes": "48832901",
+      "mnemonic": "sub",
+      "operands": "qword ptr [rcx], 1",
+      "passed": true
+    },
+    {
+      "rva": "0x129267e",
+      "bytes": "488b5030",
+      "mnemonic": "mov",
+      "operands": "rdx, qword ptr [rax + 0x30]",
+      "passed": true
+    },
+    {
+      "rva": "0x1292795",
+      "bytes": "ff15f54cc303",
+      "mnemonic": "call",
+      "operands": "qword ptr [rip + 0x3c34cf5]",
+      "passed": true
+    },
+    {
+      "rva": "0x129279d",
+      "bytes": "0f8585000000",
+      "mnemonic": "jne",
+      "operands": "0x1292828",
+      "passed": true
+    },
+    {
+      "rva": "0x129282c",
+      "bytes": "e8dfa9e5fe",
+      "mnemonic": "call",
+      "operands": "0xed210",
+      "passed": true
+    },
+    {
+      "rva": "0x133181a",
+      "bytes": "4180e001",
+      "mnemonic": "and",
+      "operands": "r8b, 1",
+      "passed": true
+    },
+    {
+      "rva": "0x133181e",
+      "bytes": "e84d440700",
+      "mnemonic": "call",
+      "operands": "0x13a5c70",
+      "passed": true
+    },
+    {
+      "rva": "0x1331833",
+      "bytes": "7434",
+      "mnemonic": "je",
+      "operands": "0x1331869",
+      "passed": true
+    },
+    {
+      "rva": "0x1331849",
+      "bytes": "488b5038",
+      "mnemonic": "mov",
+      "operands": "rdx, qword ptr [rax + 0x38]",
+      "passed": true
+    },
+    {
+      "rva": "0x133184d",
+      "bytes": "ffd2",
+      "mnemonic": "call",
+      "operands": "rdx",
+      "passed": true
+    },
+    {
+      "rva": "0x133184f",
+      "bytes": "4863c8",
+      "mnemonic": "movsxd",
+      "operands": "rcx, eax",
+      "passed": true
+    },
+    {
+      "rva": "0x1331852",
+      "bytes": "ff15305bb903",
+      "mnemonic": "call",
+      "operands": "qword ptr [rip + 0x3b95b30]",
+      "passed": true
+    },
+    {
+      "rva": "0x1331869",
+      "bytes": "48c70301000000",
+      "mnemonic": "mov",
+      "operands": "qword ptr [rbx], 1",
+      "passed": true
+    },
+    {
+      "rva": "0x1704bb1",
+      "bytes": "488d0df8350000",
+      "mnemonic": "lea",
+      "operands": "rcx, [rip + 0x35f8]",
+      "passed": true
+    },
+    {
+      "rva": "0x1704bc5",
+      "bytes": "c7400816000000",
+      "mnemonic": "mov",
+      "operands": "dword ptr [rax + 8], 0x16",
+      "passed": true
+    },
+    {
+      "rva": "0x1704bd5",
+      "bytes": "4883c2e0",
+      "mnemonic": "add",
+      "operands": "rdx, -0x20",
+      "passed": true
+    },
+    {
+      "rva": "0x1704bd9",
+      "bytes": "e8a22a9802",
+      "mnemonic": "call",
+      "operands": "0x4087680",
+      "passed": true
+    },
+    {
+      "rva": "0x122492e",
+      "bytes": "488d057b9a4e00",
+      "mnemonic": "lea",
+      "operands": "rax, [rip + 0x4e9a7b]",
+      "passed": true
+    },
+    {
+      "rva": "0x1224945",
+      "bytes": "4c8d8424386c0000",
+      "mnemonic": "lea",
+      "operands": "r8, [rsp + 0x6c38]",
+      "passed": true
+    },
+    {
+      "rva": "0x122495c",
+      "bytes": "e87fdc0600",
+      "mnemonic": "call",
+      "operands": "0x12925e0",
+      "passed": true
+    },
+    {
+      "rva": "0x15f061b",
+      "bytes": "49894760",
+      "mnemonic": "mov",
+      "operands": "qword ptr [r15 + 0x60], rax",
+      "passed": true
+    },
+    {
+      "rva": "0x15f067e",
+      "bytes": "4c8b5710",
+      "mnemonic": "mov",
+      "operands": "r10, qword ptr [rdi + 0x10]",
+      "passed": true
+    },
+    {
+      "rva": "0x15f086d",
+      "bytes": "e81e5fa902",
+      "mnemonic": "call",
+      "operands": "0x4086790",
+      "passed": true
+    },
+    {
+      "rva": "0x15f0875",
+      "bytes": "48834010f0",
+      "mnemonic": "add",
+      "operands": "qword ptr [rax + 0x10], -0x10",
+      "passed": true
+    },
+    {
+      "rva": "0x15f08fd",
+      "bytes": "4c8d05b0dfb803",
+      "mnemonic": "lea",
+      "operands": "r8, [rip + 0x3b8dfb0]",
+      "passed": true
+    },
+    {
+      "rva": "0x15f09b7",
+      "bytes": "4c8d05eaddb803",
+      "mnemonic": "lea",
+      "operands": "r8, [rip + 0x3b8ddea]",
+      "passed": true
+    },
+    {
+      "rva": "0x15f0a67",
+      "bytes": "4c8d0542ddb803",
+      "mnemonic": "lea",
+      "operands": "r8, [rip + 0x3b8dd42]",
+      "passed": true
+    },
+    {
+      "rva": "0x15f0b3d",
+      "bytes": "e8fe170000",
+      "mnemonic": "call",
+      "operands": "0x15f2340",
+      "passed": true
+    },
+    {
+      "rva": "0x4ec7490",
+      "bytes": "0ec2e40500000000",
+      "mnemonic": "data-original-import-cell",
+      "evidenceKind": "data",
+      "meaning": "File cell points to hint/name RVA 0x5e4c20e",
+      "passed": true
+    },
+    {
+      "rva": "0x5e4c210",
+      "bytes": "50794f626a6563745f5365744174747200",
+      "mnemonic": "data-import-name",
+      "evidenceKind": "data",
+      "meaning": "PyObject_SetAttr",
+      "passed": true
+    },
+    {
+      "rva": "0x4ec7388",
+      "bytes": "7ee2e40500000000",
+      "mnemonic": "data-original-import-cell",
+      "evidenceKind": "data",
+      "meaning": "File cell points to hint/name RVA 0x5e4e27e",
+      "passed": true
+    },
+    {
+      "rva": "0x5e4e280",
+      "bytes": "50794c6f6e675f46726f6d5373697a655f7400",
+      "mnemonic": "data-import-name",
+      "evidenceKind": "data",
+      "meaning": "PyLong_FromSsize_t",
+      "passed": true
+    },
+    {
+      "rva": "0x51591e8",
+      "bytes": "4765744164646974696f6e616c4f7574707574416d6f756e7400",
+      "mnemonic": "data-binding-name",
+      "evidenceKind": "data",
+      "meaning": "GetAdditionalOutputAmount",
+      "passed": true
+    },
+    {
+      "rva": "0x517e8b4",
+      "bytes": "6c6f6700",
+      "mnemonic": "data-binding-name",
+      "evidenceKind": "data",
+      "meaning": "log",
+      "passed": true
+    },
+    {
+      "rva": "0x517e7a8",
+      "bytes": "6c6f67496e666f00",
+      "mnemonic": "data-binding-name",
+      "evidenceKind": "data",
+      "meaning": "logInfo",
+      "passed": true
+    },
+    {
+      "rva": "0x517e7b0",
+      "bytes": "6c6f674572726f7200",
+      "mnemonic": "data-binding-name",
+      "evidenceKind": "data",
+      "meaning": "logError",
+      "passed": true
+    },
+    {
+      "rva": "0x517df60",
+      "bytes": "6a736f6e2e6c756100",
+      "mnemonic": "data-binding-name",
+      "evidenceKind": "data",
+      "meaning": "json.lua",
+      "passed": true
+    }
+  ],
+  "assertionCount": 78,
+  "passed": true,
+  "sourceHashes": {
+    "vanillaPath/data/script/system/__init__.py": "860bd12d8a434cc9157eab5bf042ad079c8274ad39aef5d3bb445ee999fe1321",
+    "vanillaPath/data/script/benchmark/bench.py": "347152d54db5cd47c080db195af75da1c6ad15cd87049eb681b78e0a2632abf1",
+    "vanillaPath/data/script/benchmark/bench.lua": "aaf6aed230ddaa83678e714e87decd41c50c5747a9f32c1e31faf470a5b57930",
+    "vanillaPath/data/config/export/main/asset/assets.xml": "08b6cc7023aa1d834f2e6c2042848a3b3e2f13fcc44735a6248f6b6622d42c6a",
+    "vanillaPath/data/config/export/main/asset/templates.xml": "099e887c72f97e3a443944e90d45ea544a3d83dd3dd440bf1e420ed709a187f8",
+    "vanillaPath/data/config/export/main/asset/properties.xml": "a9d10e0c450908ab8f7fb15d29852996a912eea536ccda7855f175cfd972c200",
+    "vanillaPath/data/config/export/main/asset/properties-toolone.xml": "bf8b81d19a54ab1e7086bc7d47e0239857335422cec6e299b527ef77d462593b",
+    "vanillaPath/data/config/export/main/asset/datasets.xml": "814e866f3bd38b271e0aa4fa91a1080e9e64121d54431d98c74d916739c30a48"
+  },
+  "decompilations": [
+    {
+      "localRun": "b4f15da9ff2a477cbedecfdc1576c3b4",
+      "manifestSha256": "8f13a69be6046ec9d12f680b151ade240e2b84eddd091dac1ff4c7f9c20083d3",
+      "tool": "rizin 0.8.1 @ windows-x86-64\r\ncommit: c009cb739ca4fd289e634c2bea432d1e7bcd3676",
+      "rizinSha256": "a7f47e11f905a9a2dcdc200051be187bf5412b2d2300512fefcbd4946175c36d",
+      "sleighX64Sha256": "f0f25234a1e5fa5d307e7959934a3d324a059702e65381eac3ad2a77fb42e361",
+      "targets": [
+        {
+          "rva": "0x12925e0",
+          "va": "0x1412925e0",
+          "commands": [
+            "iI",
+            "s 0x1412925e0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.614,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "012925e0.txt",
+          "stdoutSha256": "ee698567462a18101d637fc2aa7a042ce0107a461e134a25bae1243a1fa9f4c4",
+          "stderr": "012925e0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x1322d60",
+          "va": "0x141322d60",
+          "commands": [
+            "iI",
+            "s 0x141322d60",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.84,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "01322d60.txt",
+          "stdoutSha256": "d596bd87a537ec51f15aa83a84cb99ef31a3469f398c81f864146e779d897e50",
+          "stderr": "01322d60.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x15f0560",
+          "va": "0x1415f0560",
+          "commands": [
+            "iI",
+            "s 0x1415f0560",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.846,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "015f0560.txt",
+          "stdoutSha256": "7ee72475e63a2e5a327a4085d5baa52c45e80aba980db6343c4e559a9ccfdc7b",
+          "stderr": "015f0560.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x4087290",
+          "va": "0x144087290",
+          "commands": [
+            "iI",
+            "s 0x144087290",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.255,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "04087290.txt",
+          "stdoutSha256": "00d8fa0567c60d3c2cc56fe6cbef73599a286cbcb3a82536f26cdc5dcb999157",
+          "stderr": "04087290.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x4087680",
+          "va": "0x144087680",
+          "commands": [
+            "iI",
+            "s 0x144087680",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.298,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "04087680.txt",
+          "stdoutSha256": "9339134ea4e0f30297c44d703f5828f39270da2361e74d6fb0cca5f263469c0b",
+          "stderr": "04087680.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        }
+      ]
+    },
+    {
+      "localRun": "11e29426d2f94e7c90ab550f8c8c6e17",
+      "manifestSha256": "c9c1a69e6260e5ff8709411e5f67c6098d96f9db81c7d7e344555ef9d5970a1a",
+      "tool": "rizin 0.8.1 @ windows-x86-64\r\ncommit: c009cb739ca4fd289e634c2bea432d1e7bcd3676",
+      "rizinSha256": "a7f47e11f905a9a2dcdc200051be187bf5412b2d2300512fefcbd4946175c36d",
+      "sleighX64Sha256": "f0f25234a1e5fa5d307e7959934a3d324a059702e65381eac3ad2a77fb42e361",
+      "targets": [
+        {
+          "rva": "0x13217f0",
+          "va": "0x1413217f0",
+          "commands": [
+            "iI",
+            "s 0x1413217f0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 8.499,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": false,
+          "stdout": "013217f0.txt",
+          "stdoutSha256": "388d64cea0b047b6f50bcd5e2e96e273c238d97771d6b9be3a7ab99ca20adafe",
+          "stderr": "013217f0.stderr.txt",
+          "stderrSha256": "95dd6679bee1695c3d1f3d18915c4922ab7b5639c0a3c1f115290c595d32748e",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x4084fd0",
+          "va": "0x144084fd0",
+          "commands": [
+            "iI",
+            "s 0x144084fd0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 9.548,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "04084fd0.txt",
+          "stdoutSha256": "b111aeea4dc3985b37ba354bf36ba13c912cac7f7fbc8c7fcf9f4842c74e9cca",
+          "stderr": "04084fd0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        },
+        {
+          "rva": "0x4086790",
+          "va": "0x144086790",
+          "commands": [
+            "iI",
+            "s 0x144086790",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 10.823,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "04086790.txt",
+          "stdoutSha256": "d7938cde1a9c49aa23f9c323089ec45658e095b33fe4aff7e759188bd4919c53",
+          "stderr": "04086790.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        }
+      ]
+    },
+    {
+      "localRun": "bad4dab7eaf641a1a8d61ac337198489",
+      "manifestSha256": "97910a87642c8a69441392cb487af9d2414aeb41002e43bc5e23ede19c886a07",
+      "tool": "rizin 0.8.1 @ windows-x86-64\r\ncommit: c009cb739ca4fd289e634c2bea432d1e7bcd3676",
+      "rizinSha256": "a7f47e11f905a9a2dcdc200051be187bf5412b2d2300512fefcbd4946175c36d",
+      "sleighX64Sha256": "f0f25234a1e5fa5d307e7959934a3d324a059702e65381eac3ad2a77fb42e361",
+      "targets": [
+        {
+          "rva": "0x13317f0",
+          "va": "0x1413317f0",
+          "commands": [
+            "iI",
+            "s 0x1413317f0",
+            "af",
+            "pdr",
+            "pdg"
+          ],
+          "elapsedSeconds": 10.241,
+          "exitCode": 0,
+          "timedOut": false,
+          "exportObserved": true,
+          "stdout": "013317f0.txt",
+          "stdoutSha256": "99d57dbf22348d3081bdd56cb77b23dc79bd782f9ac6ec9e3e198f0a6104366c",
+          "stderr": "013317f0.stderr.txt",
+          "stderrSha256": "4ec4059caa3b23058534dd4c59f1aa12df00fbc921fc3e79cfac6c48586394cf",
+          "stderrNonempty": true
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Code labels are analyst labels, not exported public ABI. File import cells are pinned with original hint/name links; rebuilt runtime import patch behavior is not established.",
+    "Exploratory Rizin target13217F0 in second run is not the descriptor invoker and is excluded from semantic conclusions; correct target13317F0 is separately exported.",
+    "4087290 full reviewed span crosses PE unwind fragments; first fragment alone omits upvalue copying.",
+    "No game, native call, callback, interpreter switch, save or multiplayer test executed. Extracted/native build correspondence remains separately unproved."
+  ]
+}

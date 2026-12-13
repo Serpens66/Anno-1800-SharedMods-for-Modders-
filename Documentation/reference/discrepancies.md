@@ -208,3 +208,7 @@ Earlier receipts are unchanged; current-chain history and function follow-ups pr
 - AdditionalOutput config getters use a zero-based index and can return fallback zero. They read configured item/buff values, not effective live-factory production or universal effect stacking.
 
 Current access classifications and the [coverage/depth register](../reverse-engineering/baseline/platform-coverage.json) preserve what was actually traced versus deferred. No new runtime or multiplayer acceptance is inferred from a green integrity check.
+
+## Supplied Steam reference is modified (2026-12-13)
+
+[The local comparison](../reverse-engineering/build-comparison.md) confirms Steam API imports but also a self-identified UplayR2Unlocker replacing the active Ubisoft loader. Storefront alone cannot explain or authenticate this file set. The small EXE size difference does not establish interchangeable native addresses: most exports and existing probes differ at their old RVAs. Full function migration remains pending, as does the user decision to continue with this supplied build or first obtain a clean Steam reference. Historical Ubisoft baseline evidence remains valid for its original hash.
