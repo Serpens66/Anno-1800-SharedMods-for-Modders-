@@ -45,7 +45,7 @@ Copy [local.example.json](local.example.json) to ignored `local.json` in this fo
 
 Use `sources` for independently located checkouts. The historical shared-repository identity `Anno-1800-SharedMods (for Modders)` is recognized as `SharedMods`. Source resolution never downloads anything. Configure only material you actually have; notes and historical reports are not required for ordinary mod work. `ANNO_DOCUMENTATION_CONFIG` can select an alternative configuration file for Python tools.
 
-Keep work/output separate from each other, installation, extracted data, installed mods and configured source directories. Keep them outside the maintained Documentation files except for its ignored work/out folders. For custom generated locations inside another repository, add ignore rules before writing.
+Keep work/output separate from each other, installation, extracted data, installed mods and configured source directories. Keep them outside the maintained Documentation files except for its ignored work/out folders. For custom generated locations inside another repository, add ignore rules before writing. When the configured workspace has a dedicated `ModDrafts/` directory, work and output can use separate subdirectories there.
 
 From this folder, run the read-only Windows setup check:
 

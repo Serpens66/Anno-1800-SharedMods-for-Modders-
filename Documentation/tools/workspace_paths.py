@@ -65,7 +65,9 @@ def output_path(relative=''):
     base = configured_path('outputPath', required=False) or DOC / 'out'
     protected = [(DOC, True)]
     protected += [(configured_path(k, required=False), False) for k in ('gamePath', 'vanillaPath', 'modsPath', 'researchPath', 'workPath')]
-    protected += [(configured_path('workspacePath', required=False), True)]
+    workspace = configured_path('workspacePath', required=False)
+    if workspace is not None and not base.is_relative_to(workspace / 'ModDrafts'):
+        protected.append((workspace, True))
     protected += [(local_path(v), True) for v in CONFIG.get('sources', {}).values() if v]
     for root, allow_documentation_output in protected:
         if root is None:

@@ -56,12 +56,13 @@ try {
     if ($script:Issues -gt 0) { exit 1 }
     # Optional research roots are not prerequisites for ordinary mod work.
     $sourcePaths = @()
+    $workspaceRoot = ''
     foreach ($key in @('workspacePath','researchPath')) {
         if ($config.PSObject.Properties.Name -contains $key) {
             if (-not (Has-String $config $key)) { Report 'ERROR' "$key must be a JSON string."; continue }
             $sourceRoot = Resolve-LocalPath $config.$key $base
             if ($sourceRoot) {
-                $sourcePaths += $sourceRoot
+                if ($key -eq 'workspacePath') { $workspaceRoot = $sourceRoot } else { $sourcePaths += $sourceRoot }
                 if (-not (Test-Path -LiteralPath $sourceRoot -PathType Container)) { Report 'WARN' "$key is unavailable; related research scans cannot run." }
             }
         }
@@ -82,7 +83,11 @@ try {
         $folderName = if ($key -eq 'workPath') { 'work' } else { 'out' }
         $allowedDefault = Join-Path $documentationRoot $folderName
         if ($paths[$key].Equals($allowedDefault, [StringComparison]::OrdinalIgnoreCase)) { continue }
-        foreach ($sourceRoot in @($documentationRoot) + $sourcePaths) {
+        $protectedRoots = @($documentationRoot) + $sourcePaths
+        if ($workspaceRoot -and -not (Is-Inside $paths[$key] (Join-Path $workspaceRoot 'ModDrafts'))) {
+            $protectedRoots += $workspaceRoot
+        }
+        foreach ($sourceRoot in $protectedRoots) {
             if ((Is-Inside $paths[$key] $sourceRoot) -or (Is-Inside $sourceRoot $paths[$key])) {
                 Report 'ERROR' "$key overlaps a maintained/source directory; choose separate work/output locations."
             }

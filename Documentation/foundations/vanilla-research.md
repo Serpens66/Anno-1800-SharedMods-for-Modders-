@@ -122,6 +122,12 @@ This does not make ModOp merge equivalent to inheritance. Repeated list nodes ar
 
 Sources: [inheritance guide](https://github.com/anno-mods/modding-guide/blob/main/guides/Inheritance.md), [loader discussion of pre-inheritance patching](https://github.com/xforce/anno1800-mod-loader/issues/192), inspected 1800 operation implementation.
 
+## Residence needs and consumption fields
+
+In the inspected local Vanilla `assets.xml` (SHA-256 `08b6cc7023aa1d834f2e6c2042848a3b3e2f13fcc44735a6248f6b6622d42c6a`), `Residence7/PopulationLevel7` links residences to their population definition. `PopulationLevel7/PopulationInputs/Item/Product` references the need for either a consumed good or a service. In the export, service examples such as the market, pub and church have no positive `Amount`. Goods include positive amounts in scientific notation, such as `5E-05`. The scan found 231 positive inputs referring to 92 distinct goods.
+
+The shipped schema defines `ResidenceUpgrade/GoodConsumptionUpgrade` as a vector. Each row specifies `ProvidedNeed` (asset reference) and `AmountInPercent` (float). The default vector is empty. The exported infotip at approximately line 133835 of the inspected `export.xml` accesses the configured need and amount by index. These are Vanilla data and UI findings.
+
 ## Research artifacts and their limits
 
 [Vanilla contracts](../reference/vanilla-contracts.json) contains selected exact excerpts and hashes. [Runtime contracts](../reference/runtime-contracts.json) adds Lua-entry, vector and native-script evidence. [GUID index](../reference/vanilla-asset-index.json) locates 96,102 GUID-bearing records.
