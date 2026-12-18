@@ -40,6 +40,7 @@ For a progressive, human-readable introduction with collapsible code examples an
 | Copy nodes or construct lists | [Dynamic content](xml/content-and-lists.md) |
 | Create and connect reward pools; understand weights and allowed targets | [Reward Pool Guide](Guide_RewardPools.md), [Vanilla-data audit and limits](reference/reward-pools-audit.json) |
 | Build gameplay triggers, combine subtriggers and handle saved state | [Trigger design](gameplay/triggers.md), [condition selection](gameplay/trigger-conditions.md), [complete fields](gameplay/trigger-condition-reference.md), [datasets](gameplay/trigger-datasets.md) [recipes](gameplay/trigger-recipes.md) and [real mod walkthroughs](reference/trigger-mod-walkthroughs.md) |
+| Inspect built-in incident configuration and incident-related XML actions | [City incidents](gameplay/incidents.md) |
 | Unpack saves, inspect stored triggers/quests and distinguish code revisions | [Reading savegames](gameplay/savegames.md), [historical Campaign evidence (historical local evidence; summary available)](reference/local-evidence.md#savegame-audit) and [open Campaign review (historical local evidence; summary available)](reference/local-evidence.md#open-review) |
 | Understand Lua entry points and lifetime | [Lua execution](lua/execution-and-lifecycle.md) |
 | Avoid synchronous-read and object-access mistakes | [Lua API and timing](lua/api-and-timing.md) |

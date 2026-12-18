@@ -23,6 +23,10 @@ This is a working knowledge base, **not yet the fully completed documentation re
 - Missing README destinations have been supplied: foundations, Lua lifecycle/API, multiplayer, infotips/text, CFG/FC and basic recipes. Shared helper implementation chapters and personal-test register are also present.
 - AGENTS.md received only the authorized short entry-point hint, appended without re-encoding existing bytes.
 
+## City incident source review (2026-12-17)
+
+The [incident source review](../gameplay/incidents.md) records the five configuration mappings, building eligibility and explosion settings, communication references, and original actions for explicit incident starts, building HP and goods removal. Spontaneous incident-to-trigger area propagation remains unverified.
+
 ## In-game automation groundwork (2026-12-12)
 
 - [The automation workflow](../workflow.md#local-in-game-automation-groundwork) records Ubisoft Connect and game log milestones plus an inactive-desktop control test. A subsequent live launch with Ubisoft Connect already running reached game startup on the input desktop. A direct `Anno1800.exe` launch with an already-running Connect session reached the main menu on the inactive desktop. A named single-player fixture was loaded on that desktop using window-targeted messages and screenshot checks. The game rewrote the profile's session backup. An unattended runner and simulation assertions remain unverified.
