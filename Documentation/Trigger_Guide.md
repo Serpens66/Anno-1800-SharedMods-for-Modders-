@@ -742,6 +742,8 @@ The answer also does not settle what SessionParticipants returns when clients ar
 
 ### Local events can still desynchronize a trigger
 
+For a single-player feature, put a negated `ConditionIsMultiplayer` first and listen for `SessionLeave` in its subtrigger. In the opposite order, a local leave can register the child on one machine before the child blocks the actions. This can matter even with separate companies. If arriving at a particular destination is what matters, prefer `SessionEnter` there. The inspected game delivers entry through a multiplayer command. Check for repeat effects on save load.
+
 A local movie, notification or GUI event may mark a saved trigger as complete at a different time on each peer, even without an obvious gameplay action. “It only displays something” or “the money test worked” is insufficient evidence for a different GUID/action combination.
 
 Reviewed Campaign/Story Coop flows replace selected local event paths with synchronized relock signals and specific registration points. They do not justify auto-registering all UI listeners at game start or replacing every event with an unlocked-state check.

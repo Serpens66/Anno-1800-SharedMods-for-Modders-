@@ -4,6 +4,8 @@ Current entry point: [README](../README.md); [setup](../setup.md) uses each user
 
 ## Current state
 
+[Multiplayer trigger choices](../multiplayer/trigger-conditions.md) covers all 27 explicitly NonNetwork event values in the inspected build, alternatives for shared progress and an XML gate for single-player features. This is static guidance with [open delivery questions](discrepancies.md#multiplayer-event-delivery).
+
 This is a working knowledge base, **not yet the fully completed documentation requested by Serp**. Counts describe inventory/extraction, not complete semantic understanding.
 
 - Inventory pass regenerated with additional authoring sources, BUILD files and disabled `.json_` tests: 11,136 sources; 583 metadata files; 3,104 URL occurrences. These are inventory counts, not review counts. The explicit review ledger currently contains 994 source-specific records (including narrowly scoped trigger-topic records); partial-review statuses are retained.

@@ -45,6 +45,7 @@ For a progressive, human-readable introduction with collapsible code examples an
 | Understand Lua entry points and lifetime | [Lua execution](lua/execution-and-lifecycle.md) |
 | Avoid synchronous-read and object-access mistakes | [Lua API and timing](lua/api-and-timing.md) |
 | Understand peer execution and synchronization | [Multiplayer and Coop](multiplayer/synchronization.md) |
+| Choose trigger conditions for multiplayer | [Event risks, alternatives and a single-player XML example](multiplayer/trigger-conditions.md) |
 | Use or assess the actual shared Lua interfaces | [LuaLight](lua/shared-light.md), [Medium and Ultra](lua/shared-medium-and-ultra.md) |
 | Search objects or count executing Coop peers | [ObjectFinder and CoopCount](lua/objectfinder-and-coopcount.md) |
 | Find a tooltip by UI area, text or GUID; trace its asset binding and patch the layout | [Infotips and text](ui-and-resources/infotips-and-text.md) |

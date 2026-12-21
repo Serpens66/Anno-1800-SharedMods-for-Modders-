@@ -1,5 +1,7 @@
 # Multiplayer and Coop execution
 
+Writing an XML trigger? Start with [which conditions to use or avoid in multiplayer](trigger-conditions.md).
+
 ## Separate participant, client and command
 
 A participant is a game company. A peer is a running client. Coop peers share a participant but have local cameras, sessions, selections and Lua variables. Restricting work to Human0 does not restrict it to one client of Human0.

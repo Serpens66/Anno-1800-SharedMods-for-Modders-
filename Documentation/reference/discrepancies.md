@@ -154,3 +154,7 @@ The earlier [local save observations](../gameplay/savegames.md) record that zlib
 ## Annomod 3.3.0 offline output and coverage (2026-12-09)
 
 An Anno 1800 infotip patch writes decoded XML even to an output named `.bin`. With `--no-guidranges`, `check --json` can report `summary.complete: false` while `summary.checked` confirms patch execution. See the [CLI workflow and probe scope](../modding-tools/annomod.md#verification-scope).
+
+## Multiplayer event delivery
+
+The [condition guide](../multiplayer/trigger-conditions.md) separates the NonNetwork flag from event delivery. Delivery of `IniFileChanged` and `OnlineStateChanged` to the exact listeners remains open. For client-side paths, additional indirect callers remain possible. Compare listener activation and registration order on two machines before claiming that a specific trigger is safe or caused a desync.
