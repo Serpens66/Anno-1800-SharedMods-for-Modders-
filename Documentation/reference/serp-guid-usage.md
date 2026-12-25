@@ -1,10 +1,10 @@
 # Serp workspace GUID register
 
-Snapshot: 2026-11-12. Reserved interval: **1500000000-1500010000, inclusive** (10,001 IDs).
+Snapshot: 2026-12-25. Reserved interval: **1500000000-1500010000, inclusive** (10,001 IDs).
 
 Source: Serp's explicit allocation instruction and a structural scan of the local workspace. Evidence: source inventory only; no game, loader or Vanilla semantic audit. Allocate from this reservation only when the current user is Serp. Other users should follow the [allocation rules](../foundations/identifiers-and-tools.md#asset-guids-and-independent-namespaces) for their own registered range.
 
-Scanned 7882 text files; **3247 distinct IDs conservatively blocked**. Asset-definition owner pairs: 23261 same ModID, 167 declared incompatible, 159 require review.
+Scanned 15515 text files; **3262 distinct IDs conservatively blocked**. Asset-definition owner pairs: 23552 same ModID, 167 declared incompatible, 168 require review.
 
 ## Allocation workflow
 
@@ -37,6 +37,7 @@ Grouped by ModID here; exact folder pairs remain in the JSON. These are review c
 | Honor_Serp / InfluenceBuffsByResearch_Serp | 1500000129, 1500000200, 1500000202-1500000203 |
 | PirateDemand_Serp / Sabotage_Serp | 1500001736-1500001739, 1500001741-1500001753 |
 | Sabotage_Serp / shared_Targets_Serp | 1500001479 |
+| Serp_LuaBridgeTest / Serp_LuaExtTest | 1500009990 |
 | shared_EventOnGameLoaded_Serp / shared_LuaTools_Medium_Serp | 1500004531, 1500004636 |
 | shared_LuaCoopCounterRes_Serp / shared_LuaTools_Medium_Serp | 1500004521 |
 
@@ -180,6 +181,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500000165 | 3 / 0 | AttainmentsHonor_Serp, AttainmentsResearch_Serp |
 | 1500000166 | 0 / 0 | AttainmentsHonor_Serp, AttainmentsResearch_Serp, InfluenceBuffsByHonor_Serp, InfluenceBuffsByResearch_Serp |
 | 1500000167 | 0 / 0 | AttainmentsHonor_Serp, AttainmentsResearch_Serp, InfluenceBuffsByHonor_Serp, InfluenceBuffsByResearch_Serp |
+| 1500000199 | 0 / 0 | unassigned |
 | 1500000200 | 3 / 6 | Honor_Serp, InfluenceBuffsByResearch_Serp |
 | 1500000201 | 1 / 6 | Honor_Serp, InfluenceBuffsByResearch_Serp |
 | 1500000202 | 3 / 0 | Honor_Serp, InfluenceBuffsByResearch_Serp |
@@ -207,9 +209,9 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500000239 | 1 / 0 | Honor_Serp |
 | 1500000240 | 1 / 6 | Honor_Serp, InfluenceBuffsByResearch_Serp |
 | 1500000241 | 1 / 6 | Honor_Serp, InfluenceBuffsByResearch_Serp |
-| 1500000242 | 9 / 99 | TooltipBugFixes_Serp |
-| 1500000243 | 9 / 99 | TooltipBugFixes_Serp |
-| 1500000244 | 9 / 99 | TooltipBugFixes_Serp |
+| 1500000242 | 11 / 121 | TooltipBugFixes_Serp |
+| 1500000243 | 11 / 121 | TooltipBugFixes_Serp |
+| 1500000244 | 11 / 121 | TooltipBugFixes_Serp |
 | 1500000245 | 1 / 11 | RemoveHumanAILighthouse_Serp |
 | 1500000300 | 2 / 22 | Small_Powerplant_Serp |
 | 1500000301 | 2 / 0 | Small_Powerplant_Serp |
@@ -1310,6 +1312,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500002326 | 1 / 0 | Sabotage_Serp |
 | 1500002327 | 1 / 0 | Sabotage_Serp |
 | 1500002328 | 1 / 0 | Sabotage_Serp |
+| 1500002379 | 0 / 0 | unassigned |
 | 1500002499 | 0 / 0 | Sabotage_Serp |
 | 1500002500 | 1 / 0 | Sabotage_Serp |
 | 1500002501 | 1 / 0 | Sabotage_Serp |
@@ -1828,9 +1831,9 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500003813 | 0 / 0 | StoryQuestsInCoop_Serp |
 | 1500003814 | 2 / 22 | StoryQuestsInCoop_Serp |
 | 1500003815 | 0 / 0 | MoreInfoTooltipsNew_Serp |
-| 1500003816 | 4 / 0 | MoreInfoTooltipsNew_Serp |
-| 1500003817 | 4 / 0 | MoreInfoTooltipsNew_Serp |
-| 1500003818 | 4 / 0 | MoreInfoTooltipsNew_Serp |
+| 1500003816 | 6 / 0 | MoreInfoTooltipsNew_Serp |
+| 1500003817 | 6 / 0 | MoreInfoTooltipsNew_Serp |
+| 1500003818 | 6 / 0 | MoreInfoTooltipsNew_Serp |
 | 1500003819 | 2 / 0 | CopyPoolsAPConstructionCategoryBuildings_Serp |
 | 1500003820 | 4 / 11 | PirateDemand_Serp, shared_PirateExtraSpawn |
 | 1500003821 | 4 / 11 | PirateDemand_Serp, shared_PirateExtraSpawn |
@@ -2144,8 +2147,8 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500004412 | 2 / 22 | FixDLC11StoryQuestLine_Serp |
 | 1500004413 | 2 / 0 | FixDLC11StoryQuestLine_Serp |
 | 1500004499 | 0 / 0 | CampaignInCoop_Serp |
-| 1500004502 | 9 / 99 | TooltipBugFixes_Serp |
-| 1500004503 | 8 / 88 | TooltipBugFixes_Serp |
+| 1500004502 | 11 / 121 | TooltipBugFixes_Serp |
+| 1500004503 | 10 / 110 | TooltipBugFixes_Serp |
 | 1500004504 | 0 / 0 | TooltipBugFixes_Serp |
 | 1500004505 | 1 / 41 | Disasters_Serp, Item_Hijack_Ships_Serp, Permanent_Piratemode_Item_Serp, Specialised_Islands_Serp |
 | 1500004521 | 4 / 0 | shared_LuaCoopCounterRes_Serp, shared_LuaTools_Medium_Serp |
@@ -2156,7 +2159,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500004528 | 28 / 0 | shared_NatureParticipant_Serp |
 | 1500004529 | 28 / 0 | shared_NatureParticipant_Serp |
 | 1500004530 | 9 / 0 | shared_OncePerSessionPerSaveLoad_Serp |
-| 1500004531 | 18 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
+| 1500004531 | 20 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
 | 1500004532 | 9 / 0 | PirateDefeatHelpers_Serp |
 | 1500004533 | 9 / 0 | PirateDefeatHelpers_Serp |
 | 1500004535 | 1 / 11 | PirateDemand_Serp |
@@ -2247,7 +2250,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500004633 | 1 / 0 | shared_LuaTools_Ultra_Serp |
 | 1500004634 | 1 / 0 | shared_LuaTools_Ultra_Serp |
 | 1500004635 | 1 / 0 | shared_LuaTools_Ultra_Serp |
-| 1500004636 | 18 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
+| 1500004636 | 20 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
 | 1500004637 | 1 / 1 | Disasters_Serp |
 | 1500004638 | 1 / 0 | Disasters_Serp |
 | 1500004639 | 1 / 0 | Disasters_Serp |
@@ -2693,8 +2696,8 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500005488 | 1 / 0 | DiploActions_Serp |
 | 1500005489 | 1 / 0 | DiploActions_Serp |
 | 1500005499 | 0 / 0 | DiploActions_Serp |
-| 1500005500 | 3 / 44 | shared_IncompatibleModsPopUp |
-| 1500005501 | 1 / 44 | shared_IncompatibleModsPopUp |
+| 1500005500 | 5 / 66 | shared_IncompatibleModsPopUp |
+| 1500005501 | 1 / 66 | shared_IncompatibleModsPopUp |
 | 1500005502 | 0 / 11 | shared_IncompatibleModsPopUp |
 | 1500005504 | 0 / 0 | shared_IncompatibleModsPopUp |
 | 1500005505 | 1 / 11 | shared_PopUp_Serp |
@@ -2707,7 +2710,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500005512 | 1 / 11 | shared_MP_Lua_Popup |
 | 1500005513 | 1 / 0 | shared_MP_Lua_Popup |
 | 1500005525 | 0 / 0 | shared_MP_Lua_Popup |
-| 1500005526 | 2 / 0 | Community_Patch |
+| 1500005526 | 4 / 0 | Community_Patch |
 | 1500005527 | 2 / 0 | shared_LuaTools_Medium_Serp |
 | 1500005528 | 1 / 0 | shared_MP_Lua_Popup |
 | 1500005529 | 1 / 11 | shared_MP_Lua_Popup |
@@ -2784,7 +2787,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500005600 | 7 / 0 | shared_LuaTools_Light_Serp |
 | 1500005601 | 1 / 0 | shared_LuaTools_Ultra_Serp |
 | 1500005602 | 2 / 0 | shared_LuaTools_Medium_Serp |
-| 1500005603 | 0 / 22 | 1_TextBugfixes |
+| 1500005603 | 0 / 44 | 1_TextBugfixes |
 | 1500005606 | 26 / 0 | ObjectDummies_Serp |
 | 1500005607 | 2 / 0 | shared_LuaTools_Medium_Serp |
 | 1500005608 | 2 / 0 | shared_Sellable_Serp |
@@ -3233,8 +3236,8 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006071 | 1 / 11 | DiplomacyExpansionSabotage_Serp |
 | 1500006072 | 27 / 0 | shared_NatureParticipant_Serp |
 | 1500006073 | 1 / 0 | UnhideAllShipsandBuildings_Serp |
-| 1500006074 | 4 / 0 | MoreInfoTooltipsNew_Serp |
-| 1500006075 | 4 / 0 | MoreInfoTooltipsNew_Serp |
+| 1500006074 | 6 / 0 | MoreInfoTooltipsNew_Serp |
+| 1500006075 | 6 / 0 | MoreInfoTooltipsNew_Serp |
 | 1500006076 | 1 / 11 | DiplomacyExpansionSabotage_Serp, Sabotage_Serp |
 | 1500006077 | 1 / 11 | DiplomacyExpansionSabotage_Serp, Sabotage_Serp |
 | 1500006078 | 1 / 11 | DiplomacyExpansionSabotage_Serp, Sabotage_Serp |
@@ -3254,17 +3257,17 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006092 | 1 / 0 | DiplomacyExpansionSabotage_Serp |
 | 1500006093 | 0 / 0 | DiplomacyExpansionSabotage_Serp |
 | 1500006094 | 1 / 0 | DiplomacyExpansionSabotage_Serp |
-| 1500006095 | 9 / 0 | TooltipBugFixes_Serp, unassigned |
-| 1500006096 | 9 / 0 | TooltipBugFixes_Serp, unassigned |
-| 1500006097 | 8 / 0 | TooltipBugFixes_Serp |
-| 1500006098 | 8 / 0 | TooltipBugFixes_Serp |
+| 1500006095 | 11 / 0 | TooltipBugFixes_Serp, unassigned |
+| 1500006096 | 11 / 0 | TooltipBugFixes_Serp, unassigned |
+| 1500006097 | 10 / 0 | TooltipBugFixes_Serp |
+| 1500006098 | 10 / 0 | TooltipBugFixes_Serp |
 | 1500006099 | 25 / 0 | ObjectDummies_Serp |
 | 1500006100 | 25 / 0 | ObjectDummies_Serp |
-| 1500006101 | 3 / 33 | shared_ItemsetTooltip_Serp |
-| 1500006102 | 0 / 33 | shared_ItemsetTooltip_Serp |
-| 1500006103 | 0 / 33 | shared_ItemsetTooltip_Serp |
-| 1500006104 | 0 / 33 | shared_ItemsetTooltip_Serp |
-| 1500006105 | 0 / 33 | shared_ItemsetTooltip_Serp |
+| 1500006101 | 5 / 55 | shared_ItemsetTooltip_Serp |
+| 1500006102 | 0 / 55 | shared_ItemsetTooltip_Serp |
+| 1500006103 | 0 / 55 | shared_ItemsetTooltip_Serp |
+| 1500006104 | 0 / 55 | shared_ItemsetTooltip_Serp |
+| 1500006105 | 0 / 55 | shared_ItemsetTooltip_Serp |
 | 1500006106 | 2 / 22 | ShowIndirectItemEffects_Serp |
 | 1500006107 | 0 / 0 | Sabotage_Serp, ShowIndirectItemEffects_Serp |
 | 1500006111 | 4 / 0 | shared_PirateWarFirstCeaseFre |
@@ -3292,4 +3295,17 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006146 | 1 / 0 | CheatKeybinds_Serp |
 | 1500006147 | 0 / 0 | CheatKeybinds_Serp |
 | 1500006149 | 0 / 0 | CheatKeybinds_Serp |
+| 1500009980 | 0 / 11 | Serp_LuaExtension |
+| 1500009981 | 0 / 11 | Serp_LuaExtension |
+| 1500009982 | 0 / 11 | Serp_LuaExtension |
+| 1500009983 | 0 / 11 | Serp_LuaExtension |
+| 1500009984 | 0 / 11 | Serp_LuaExtension |
+| 1500009990 | 2 / 0 | Serp_LuaBridgeTest, Serp_LuaExtTest |
+| 1500009991 | 1 / 0 | Serp_LuaExtTest |
+| 1500009992 | 1 / 0 | Serp_LuaExtTest |
+| 1500009993 | 1 / 0 | Serp_LuaExtTest |
+| 1500009994 | 1 / 0 | Serp_LuaExtTest |
+| 1500009995 | 1 / 0 | Serp_LuaExtTest |
+| 1500009996 | 1 / 0 | Serp_LuaExtTest |
+| 1500009997 | 1 / 0 | Serp_LuaExtTest |
 | 1500010000 | 0 / 0 | unassigned |
