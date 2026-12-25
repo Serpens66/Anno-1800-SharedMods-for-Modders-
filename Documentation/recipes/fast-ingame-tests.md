@@ -1,0 +1,67 @@
+# Fast in-game tests
+
+Reach the state you want to test with commands instead of playing towards it. Check this page before planning any wait longer than about a minute.
+
+## Choose the shortest way
+
+1. **A save that already contains it.** Work on a copy in a separate test profile, never on the user's own save.
+2. **Creative mode** for buildings, research and unlocks. Costs and many conditions are off. It is no substitute where costs, unlock conditions, opponents or normal timing are part of the test.
+3. **A Lua or XML command** from the table below.
+4. **A change in the test mod**: a shorter time, a lower cost or a trigger that builds the state at the start.
+5. Waiting on the highest game speed only if nothing else works. Look at the screen after the first minute to see that it progresses.
+
+If a command has no visible effect after two tries, change the method. Do not repeat it in a loop.
+
+## Commands
+
+The source for most of them is the [Cheat Keybinds mod](https://github.com/Serpens66/Anno-1800-Mods/tree/master/Recommended-Mods/Cheat%20Keybinds%20%28Serp%29), script `data/scripts_serp/cheatkeybinds_serp.lua`. "Yes" means also observed on 2026-12-25, Ubisoft, single player.
+
+| Goal | Command | Observed |
+| --- | --- | --- |
+| Finish the current stage of a monument | select it, then `ts.Selection.Object.SetUpgrade(false,false,false,false,false)`, once per stage | yes, see below |
+| Advance a monument in small steps | select it, `ts.Selection.Object.Monument.SetCheatUpgradeMicro()` | no effect in the case below |
+| Finish the running research | `ts.Research.SetSkipCraftingTimeCheat()` | yes |
+| Know all recipes of a category | `ts.Research.SetCheatAllRecipes(123212)` | yes |
+| Start or queue an item in the institute | `ts.Research.SetCraftOrAddToQueue(guid)` | yes |
+| Research points, money | `ts.Economy.MetaStorage.AddAmount(119392, 10000)`, `(1010017, 100000)` | |
+| 1000 of every unlocked good on the island | `ts.Area.Current.Economy.AddAmount(1000)` | |
+| Unlock something | `ts.Unlock.SetUnlockNet(guid)` | yes |
+| No building costs | `ts.Cheat.GlobalCheats.ToggleIgnoreBuildingCosts()` | |
+| Allow every upgrade | `ts.Cheat.GlobalCheats.ToggleUpgradeCheck()` | |
+| Free electricity | `ts.Cheat.GlobalCheats.ToggleElectricity()` | |
+| Fill all houses of the island | `ts.AreaManager.AreaPopulation.SetFillAllResidencesOnIsland()` | |
+| Finish the ship in the selected shipyard | `ts.Selection.Object.Shipyard.SetCheatSkipRemainingTime()` | |
+| Fast ships | `ts.Cheat.GlobalCheats.ToggleSuperShipSpeed()` | |
+| End expeditions | `ts.Expedition.SetCheatEndExpeditions()` | |
+| Put an item into a socket | `ts.GetGameObject(oid).ItemContainer.SetCheatItemInSocket(guid, socket)` | yes |
+| Change reputation or owner of the selection | `ts.Participants.SetChangeParticipantReputationTo(...)`, `ts.Selection.ChangeParticipantOfSelected()` | desyncs multiplayer according to the mod |
+
+Commands starting with `Toggle` switch back when called again.
+
+## Research institute in seconds
+
+Creative mode: place the foundation from the scholars' build menu, select it, then run this. The institute went from 118938 over 118939 to 118940 in about two seconds.
+
+    system.start(function()
+        local wait = function(ms) system.waitForGameTimeDelta(ms) end
+        for i = 1, 2 do
+            ts.Selection.Object.SetUpgrade(false, false, false, false, false)
+            wait(2000)
+        end
+        ts.Research.SetCraftOrAddToQueue(190615)
+        wait(1000)
+        ts.Research.SetSkipCraftingTimeCheat()
+    end, "test_institute")
+
+`ToggleIgnoreBuildingCosts` had been switched on once and `ToggleUpgradeCheck` twice before. Whether creative mode needs either is not isolated.
+
+Waiting did not work here. Without goods and roads the foundation showed a full progress ring but did not change its stage for half an hour.
+
+## Traps
+
+- Fetch a `ts` object again after every wait. A stored one returned unrelated numbers.
+- Commands on `ts.Selection` need the object to be selected, also on screen.
+- `SetUpgrade` without its five arguments fails with "no matching overload found".
+- Text commands through the text source manager had no effect on item containers and research. The direct `ts` call worked.
+- A cheat can bypass the code under test. State in the result which part was reached by a cheat.
+- In multiplayer, assume that a cheat desyncs until shown otherwise.

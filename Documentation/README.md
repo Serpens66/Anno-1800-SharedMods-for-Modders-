@@ -59,6 +59,7 @@ For a progressive, human-readable introduction with collapsible code examples an
 | Check external tutorial defects and integration gaps | [External authoring review](reference/external-authoring-review.md) |
 | Follow complete production/ship tutorial findings and pending game-system consumers | [Production tutorial review](reference/production-tutorial-review.md), [ship tutorial review](reference/ship-tutorial-review.md) |
 | Trace existing notebook tests and corrections | [Personal test evidence](reference/personal-test-evidence.md) |
+| Reach a game state quickly for an in-game test | [Fast in-game tests](recipes/fast-ingame-tests.md) |
 | Test Anno 1800 ModOps offline and inspect their effect | [Annomod CLI](modding-tools/annomod.md) |
 | See earlier offline evaluator checks | [Offline validation](reference/offline-validation.md) |
 | Separate external loader remnants and reviewed feature history | [Loader history and tests](reference/loader-history-and-tests.md) |
