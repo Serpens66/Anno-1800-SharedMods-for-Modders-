@@ -31,7 +31,11 @@ The source for most of them is the [Cheat Keybinds mod](https://github.com/Serpe
 | Free electricity | `ts.Cheat.GlobalCheats.ToggleElectricity()` | |
 | Fill all houses of the island | `ts.AreaManager.AreaPopulation.SetFillAllResidencesOnIsland()` | |
 | Finish the ship in the selected shipyard | `ts.Selection.Object.Shipyard.SetCheatSkipRemainingTime()` | |
-| Fast ships | `ts.Cheat.GlobalCheats.ToggleSuperShipSpeed()` | |
+| Fast ships | `ts.Cheat.GlobalCheats.ToggleSuperShipSpeed()` | yes |
+| Move a ship | `ts.GetGameObject(oid).Walking.SetDebugGoto(x, z)`, whole numbers, target in water | yes |
+| Move the camera | `ts.SessionCamera.ToWorldPos(x, z)`, whole numbers | yes |
+| Damage an object | `ts.GetGameObject(oid).Attackable.SetAddDamagePercent(60, participant)`. Without the second argument nothing happened, and no error was shown | yes |
+| Declare war | `ts.Participants.SetDeclareWar(0, enemy)`. Repeat it after first contact, meeting the opponent reset an earlier declaration | yes |
 | End expeditions | `ts.Expedition.SetCheatEndExpeditions()` | |
 | Put an item into a socket | `ts.GetGameObject(oid).ItemContainer.SetCheatItemInSocket(guid, socket)` | yes |
 | Change reputation or owner of the selection | `ts.Participants.SetChangeParticipantReputationTo(...)`, `ts.Selection.ChangeParticipantOfSelected()` | desyncs multiplayer according to the mod |
@@ -53,9 +57,21 @@ Creative mode: place the foundation from the scholars' build menu, select it, th
         ts.Research.SetSkipCraftingTimeCheat()
     end, "test_institute")
 
-`ToggleIgnoreBuildingCosts` had been switched on once and `ToggleUpgradeCheck` twice before. Whether creative mode needs either is not isolated.
+The loading screen hint of creative mode says the same: the upgrade tool finishes monuments at once, without goods or workforce. Outside creative mode, switch on `ToggleIgnoreBuildingCosts` and `ToggleUpgradeCheck` first. That combination has not been tested for monuments.
 
 Waiting did not work here. Without goods and roads the foundation showed a full progress ring but did not change its stage for half an hour.
+
+## Conquer an island in three minutes
+
+Start a new sandbox game with AI opponents. A small test mod gives the flagship 101121 the mortar 192168 through `ItemContainer/InitSocketItems` and raises these values:
+
+- item 192168: `ActionDistance` 7000, `ActionCooldown` 1
+- its projectile 102494: `InnerDamage` and `MinimumDamage` 2000
+
+1. Use the commands above for fast ships, approach the opponent's harbour, declare war after the first contact and move the camera to the kontor.
+2. Keep the firing ship far away. The harbour and nearby ships sank a flagship within seconds, and the range covers the whole map.
+3. Select the ship, click the mortar, click the kontor. One shot at the starting island was enough.
+4. Choose in the dialog within one minute.
 
 ## Traps
 
