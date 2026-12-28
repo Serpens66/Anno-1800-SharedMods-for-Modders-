@@ -31,6 +31,8 @@ The source for most of them is the [Cheat Keybinds mod](https://github.com/Serpe
 | Free electricity | `ts.Cheat.GlobalCheats.ToggleElectricity()` | |
 | Fill all houses of the island | `ts.AreaManager.AreaPopulation.SetFillAllResidencesOnIsland()` | |
 | Finish the ship in the selected shipyard | `ts.Selection.Object.Shipyard.SetCheatSkipRemainingTime()` | |
+| Trigger the regional festival draw | `ts.AreaManager.AreaFestival.SetTriggerFestival()` | yes, see below |
+| Stop the current festival | `ts.AreaManager.AreaFestival.SetStopFestival()` | yes, see below |
 | Fast ships | `ts.Cheat.GlobalCheats.ToggleSuperShipSpeed()` | yes |
 | Move a ship | `ts.GetGameObject(oid).Walking.SetDebugGoto(x, z)`, whole numbers, target in water | yes |
 | Move the camera | `ts.SessionCamera.ToWorldPos(x, z)`, whole numbers | yes |
@@ -72,6 +74,14 @@ Start a new sandbox game with AI opponents. A small test mod gives the flagship 
 2. Keep the firing ship far away. The harbour and nearby ships sank a flagship within seconds, and the range covers the whole map.
 3. Select the ship, click the mortar, click the kontor. One shot at the starting island was enough.
 4. Choose in the dialog within one minute.
+
+## Island festivals
+
+On Ubisoft 34203 in single player (2026-12-28), run the command on an owned island after loading. The local test used a lowercase Lua filename and a delayed action seven seconds after the load trigger. Check the session and island first. The command uses the current area. The static alias `ts.FestivalManager(areaID)` was nil in this Lua environment.
+
+In a private native extension test, restricting the regional draw to one entry per region produced two different active types and attractiveness bonuses (31 and 337, 25 and 313). The first retained its start time through a reload with the trigger disabled. After the stop command the next save had a zero start time and no active type. These commands bypass the natural happiness threshold. The test did not exercise a quest action or multiplayer.
+
+The island tooltip can identify a festival by its **first effect**. In the local `export.xml` entry 501213, lines 76169–76182, effect 141896 selects icon and headline 20105. Both tests used this effect and displayed the beer festival tooltip despite different regional bonuses. Check the saved type and bonus separately.
 
 ## Traps
 
