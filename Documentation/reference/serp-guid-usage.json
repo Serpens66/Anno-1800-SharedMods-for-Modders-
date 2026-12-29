@@ -1910,7 +1910,8 @@
     "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json": "1e92585257c76fcd1a21c875cbed577e962632ba5f4f1f1cd3db347e91f3eec1",
     "ModDrafts/EnumLab/out/participant/object_save.log": "c11df2fd04367241533ad906760eda8261c2d66f0646aa2911c9940276cc359f",
     "Native/Documentation/reverse-engineering/enum-profile-comparison.md": "e598f0288e1a3872829051f1a34f8a71c0e97ff009e0f2c541ed81e12bce667e",
-    "Native/NativeEnumExtensions/README.md": "3c3808f81b6ffff118a66e27fd148e2df3f0d4fec48f4a6dad7f6cf0211952a2"
+    "Native/NativeEnumExtensions/README.md": "3c3808f81b6ffff118a66e27fd148e2df3f0d4fec48f4a6dad7f6cf0211952a2",
+    "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/data/config/export/main/asset/assets.xml": "dc4fae12a1e28c504c72ec952b5d8ce30e881cfc0445c445c04212f3eede86aa"
   },
   "mods": {
     "Anno-1800-Mods/Recommended-Mods/AI Buffed AI Ships (Serp)/modinfo.json": {
@@ -5593,6 +5594,11 @@
     "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json": {
       "path": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json",
       "mod_id": "Serp_EnumC1Stop",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/modinfo.json",
+      "mod_id": "Serp_EnumC1Quest",
       "incompatible_ids": []
     }
   },
@@ -199175,6 +199181,50 @@
         ]
       }
     },
+    "1500009890": {
+      "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/modinfo.json",
+        "asset-definition": [
+          7
+        ],
+        "reference-or-comment": [
+          8
+        ]
+      }
+    },
+    "1500009891": {
+      "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/modinfo.json",
+        "reference-or-comment": [
+          31
+        ],
+        "asset-definition": [
+          170
+        ]
+      }
+    },
+    "1500009892": {
+      "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/modinfo.json",
+        "asset-definition": [
+          50
+        ],
+        "reference-or-comment": [
+          51
+        ]
+      }
+    },
+    "1500009893": {
+      "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/accept-c1/quest/Serp_EnumC1Quest/modinfo.json",
+        "asset-definition": [
+          109
+        ],
+        "reference-or-comment": [
+          110
+        ]
+      }
+    },
     "1500009980": {
       "ModDrafts/LuaExtension/README.md": {
         "mod": null,
@@ -238734,7 +238784,11 @@
       "1500009862",
       "1500009863",
       "1500009880",
-      "1500009881"
+      "1500009881",
+      "1500009890",
+      "1500009891",
+      "1500009892",
+      "1500009893"
     ],
     "scope": "Only new EnumLab IDs and their source references. Other entries and file count retain the original snapshot."
   }
