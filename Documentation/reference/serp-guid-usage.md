@@ -4,7 +4,7 @@ Snapshot: 2026-12-25. Reserved interval: **1500000000-1500010000, inclusive** (1
 
 Source: Serp's explicit allocation instruction and a structural scan of the local workspace. Evidence: source inventory only; no game, loader or Vanilla semantic audit. Allocate from this reservation only when the current user is Serp. Other users should follow the [allocation rules](../foundations/identifiers-and-tools.md#asset-guids-and-independent-namespaces) for their own registered range.
 
-Scanned 15515 text files; **3262 distinct IDs conservatively blocked**. Asset-definition owner pairs: 23552 same ModID, 167 declared incompatible, 168 require review.
+The original scan covered 15515 text files. The 2026-12-29 update adds only the five new EnumLab IDs and their sources. The combined register has **3267 distinct IDs conservatively blocked**. Asset-definition owner pairs: 23555 same ModID, 173 declared incompatible, 168 require review.
 
 ## Allocation workflow
 
@@ -3295,6 +3295,11 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006146 | 1 / 0 | CheatKeybinds_Serp |
 | 1500006147 | 0 / 0 | CheatKeybinds_Serp |
 | 1500006149 | 0 / 0 | CheatKeybinds_Serp |
+| 1500009861 | 3 / 6 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500009862 | 3 / 0 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500009863 | 3 / 6 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500009880 | 1 / 0 | Serp_EnumB4Profiles |
+| 1500009881 | 1 / 0 | Serp_EnumB4Profiles |
 | 1500009980 | 0 / 11 | Serp_LuaExtension |
 | 1500009981 | 0 / 11 | Serp_LuaExtension |
 | 1500009982 | 0 / 11 | Serp_LuaExtension |

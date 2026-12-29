@@ -1848,7 +1848,69 @@
     "SharedMods/shared_WhichPlayer_Condition/shared_IsAIPlayer_Condition/data/config/export/main/asset/assets.xml": "36517937f2c50bc4a775cb16305596202183de8f599f4cdfba111c6bfad4c89c",
     "SharedMods/shared_WhichPlayer_Condition/shared_IsAIPlayer_Condition/data/config/export/main/asset/templates.xml": "dcd91ba88a4e3a0bdc7ee03f6129c5477e5175b1f51c25e4ec77518b8e61c30b",
     "SharedMods/shared_WorkCondFix/data/config/export/main/asset/assets.xml": "a7ccbf3df3c04706d64f3ac2b46d9d0865aeb164c5b87e71b2698b86aa5bb23f",
-    "SharedMods/shared_WorkCondFix/sub_popbylevel/data/config/export/main/asset/assets.xml": "898dfc55c76908d2310a9209adbcbc8e38c50679c2c544e9195754c832de666c"
+    "SharedMods/shared_WorkCondFix/sub_popbylevel/data/config/export/main/asset/assets.xml": "898dfc55c76908d2310a9209adbcbc8e38c50679c2c544e9195754c832de666c",
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/README.md": "15226c3c57205b228912a8937ded45e815e6bb9d43cd603147d41626a1a55aef",
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": "03762c49ce0cc3f799946f4401529a7ffc6671967521779ac0bc34051bb2980f",
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/gui/texts_english.xml": "09fbf8969c099369ca43ad9801d1b8f182c5d6281325453ebb4a3377efaa6f2e",
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/gui/texts_german.xml": "e552754782917ce2604fd0d72b21f97f07c44fdacf553bbf2c1f11bf75d816df",
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Travel/data/config/export/main/asset/assets.xml": "c13a6cccf204cd4501bb413e72dbff98f9db8c6de7577c66a6ae8c650c0de8c7",
+    "ModDrafts/EnumLab/out/fixed-b2-happiness/README.md": "4201a2fb7cd7218c81d5308339abbd28239d676fb12dee6730ad3a71bbc669e8",
+    "ModDrafts/EnumLab/out/fixed-b2-happiness/happiness_check.py": "b58f5d622b11847bb72989bb219ed7326a84638ce02a2439990b6da3b4a39a93",
+    "ModDrafts/EnumLab/out/fixed-b2-high/README.md": "0e335e5651897eb11d4698a513adbf8bf37ce9ade92c29ef1e12581bda3f469e",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/export/main/asset/assets.xml": "e4d02b67190468f01e3c3a9e3f7761e6170c9016a750ef28e8cadd6db4624bed",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/gui/texts_english.xml": "2032f7fc344e6e15df05db2ed91a0fbfd0cd88e6fe37e233218ca626c823312c",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/gui/texts_german.xml": "7f8da2f346a41652809804fe3a2434b624c4f94931622382dd6d0a4691835cbf",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Found/data/config/export/main/asset/assets.xml": "e492a9ec9532e25a19dd8877422bb5abdba6c5907d015aa5b015df4587a453a1",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Sessions/data/config/export/main/asset/assets.xml": "1b535d4485ca968b6953e5c75661cc37939ab3337515f5ae7ef493559ae69cfc",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Travel/data/config/export/main/asset/assets.xml": "c13a6cccf204cd4501bb413e72dbff98f9db8c6de7577c66a6ae8c650c0de8c7",
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27UI/data/config/export/main/asset/assets.xml": "822e0258b9c3848c06763c4279ece7c02dfbc123bdc15ac9c57dd434b94e6a9d",
+    "ModDrafts/EnumLab/out/fixed-b2-high/verify.py": "4f7316d6f79d25947246a3b3a22b529e62c1e0a173b9d9fc2bfc4674bb4352bc",
+    "ModDrafts/EnumLab/out/fixed-b2-live/README.md": "26f8e78dfefe87b49e6e986222da0374fbd18df6ae48d77a007ed82ab3b601d6",
+    "ModDrafts/EnumLab/out/fixed-b2-live/f7-sessions.log": "b7d423e95d0f91842ede00db9c92694b21e213199f2d17be95d5cf76ecfab349",
+    "ModDrafts/EnumLab/out/fixed-b2-live/hi6-sessions.log": "f68ac6709a5b45e7461db24ed5275db17bf582f8284361b933c401150a009d4b",
+    "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": "03762c49ce0cc3f799946f4401529a7ffc6671967521779ac0bc34051bb2980f",
+    "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/gui/texts_english.xml": "09fbf8969c099369ca43ad9801d1b8f182c5d6281325453ebb4a3377efaa6f2e",
+    "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/gui/texts_german.xml": "e552754782917ce2604fd0d72b21f97f07c44fdacf553bbf2c1f11bf75d816df",
+    "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Travel/data/config/export/main/asset/assets.xml": "c13a6cccf204cd4501bb413e72dbff98f9db8c6de7577c66a6ae8c650c0de8c7",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/area.log": "57bd55c302310510db66ebede6a469673d3a053058eca177ebaa90893f6fe3ef",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/assoc27.log": "407caafd0350c24ac8542f0deccda318042bf140ec1277e8035d881c71df4d54",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/filter-read.log": "d4fb5d6c3957d86442db62b4675fc260a36bd0256fac7326e7e0fa42225ade79",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/first.log": "a6cf9af4f2b9b7042a8fbbc7140cef09d0d289d833f3d9d9e0cfc805259e30f2",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/happy1.log": "e0a75e3224ac29c9a82bbc9edc457e519041d3bc77c350fb0f88b31602e58eba",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/happy3.log": "83fa9f9d118e094d20c8650c39aaafa3fcf34fc37dea896988e50c3c45ce2da8",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/islands.log": "8a8aecd1c7ec37fe85cda0faa94d00a3014fb3b9b66f80e0bf8d8a154e19b465",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/match9.log": "bf519a7b41511587cb0e275aefda12f6259d345a0f6a6328bfc51ddeffca923e",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/menu-diag.log": "57b587a70cfd3f0dcf2c19cf4efe60f04fade9d3000e95def52fb0d1b1f027f6",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/port-reload.log": "d1ca9501fadd4bcf1da9f7d6fb8d86608f1bbfc8a7460e7bfc82a05ad9c8e82f",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/port27.log": "88f1729be0f6f9f0b4a6287f1bbd6973ed8d78146c72694f1b8a813ccca29aae",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/port4.log": "0922e7cced52c15600477eef187141be4a382648dafecea83fa9d66b3d8e0b4f",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/published.log": "cda7120a8b470240d403d059974a8fc50c6f564485d00f7a70e7841e65df864b",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/saved4.log": "8674dfb39303b34a3d851a87ec8f0d8c10915553cd643fe17fde520de6905a01",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/ship27.log": "3df3294f90676cf37b0a253f889ec187b45c559ac2417959719fb06ff7207add",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/solo-menu.log": "8d15ba029c8905628e1eac34b0928392f0bc743adaff0da8d65feb58749cf696",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/stack.log": "41ec19bdafa35ff4f98443bd7e266bb6810fe765722405b41816823b8f347324",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/visit27.log": "76455ab7f59de9aef3d966f1c6abcae6ddcbd90181c6e52e8175ceec783e1f37",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/visit4.log": "06304d8cf6ca550c6f10a3e32ecf678131d0f243ab23edc64ddd106f84fc8b16",
+    "ModDrafts/EnumLab/out/fixed-b2-live/private/wheel-read.log": "98844434b2ac8801fae4c2156029ddaf0a8ccc6528e35a641dd75b0d2202f99e",
+    "ModDrafts/EnumLab/out/fixed-b2-live/rad-sessions.log": "bceba66cb141c582b63a9118854a251d214beea080d3036a98edadf6121572fa",
+    "ModDrafts/EnumLab/out/fixed-b2-live/region_check.py": "b96ece822183024aca8268d3b9d0e67e6bcccee407c0ff2177731fdff6c82fe1",
+    "ModDrafts/EnumLab/out/fixed-b2-live/region_objects.py": "5dcb8924f3739c7f83eb2c92fb2cf78fbd6adf9b5f80f4093d1ad3cc301ac9eb",
+    "ModDrafts/EnumLab/out/fixed-b2-ui/README.md": "da403591912d4f2c1aee064784dfc1b5ab2ee50be26e9b427ada83da566e074b",
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Enter/data/config/export/main/asset/assets.xml": "caf036b4ffb8d7628abee6237464fdd1bc53a7fba1d50fe7e05f3512af2c2cec",
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Found/data/config/export/main/asset/assets.xml": "e492a9ec9532e25a19dd8877422bb5abdba6c5907d015aa5b015df4587a453a1",
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Reveal/data/scripts_serp/b2_reveal.lua": "48ab4a4e8ed1b4568c09da377295ac449600ad3752b48f06f5a637e3f11007f0",
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Sessions/data/config/export/main/asset/assets.xml": "d486579ac31953e92ef00bf02ccfdee5e783c49f89b43f81dc1189b9c7db3d9d",
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2UI/data/config/export/main/asset/assets.xml": "59fb4c1ac2f05d19157e27201fa1bf94d41460029a195726321a18f330b98eaa",
+    "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/data/config/export/main/asset/assets.xml": "b9d7008f5b94b83000762fbc561cc0ffe8078efa608039c79167746ec5180ead",
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/README.md": "0e9f7699e6de0a61f773fc2408929e66e0f46a38492cd0d1ca16636166da160b",
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Rows/modinfo.json": "fd1abc882dee4620ce59e3bf8c2d59aacc587f1f536f4614860cc0378c70a054",
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/data/scripts_serp/serp_enumc1start.lua": "e8e118ee15d81ef82674313a940a19a839d3b3f696bb4d6f41fb6236dd498fe4",
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/modinfo.json": "5e4f485edd594e4d41b2ac13ece3ffc8b8864c74f3c47bae768c43d2484ad891",
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/data/scripts_serp/serp_enumc1stop.lua": "ad42aceaa4e1c01ccb5492b418a506591c9faacc20c55d908d5a8ae97e6d7d46",
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json": "1e92585257c76fcd1a21c875cbed577e962632ba5f4f1f1cd3db347e91f3eec1",
+    "ModDrafts/EnumLab/out/participant/object_save.log": "c11df2fd04367241533ad906760eda8261c2d66f0646aa2911c9940276cc359f",
+    "Native/Documentation/reverse-engineering/enum-profile-comparison.md": "e598f0288e1a3872829051f1a34f8a71c0e97ff009e0f2c541ed81e12bce667e",
+    "Native/NativeEnumExtensions/README.md": "3c3808f81b6ffff118a66e27fd148e2df3f0d4fec48f4a6dad7f6cf0211952a2"
   },
   "mods": {
     "Anno-1800-Mods/Recommended-Mods/AI Buffed AI Ships (Serp)/modinfo.json": {
@@ -5417,6 +5479,120 @@
     "shared-resources/[UI] Merge Tabs/modinfo.json": {
       "path": "shared-resources/[UI] Merge Tabs/modinfo.json",
       "mod_id": "merge-tabs-jakob",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod4",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Travel/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Travel/modinfo.json",
+      "mod_id": "Serp_EnumB2Travel",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod27",
+      "incompatible_ids": [
+        "Serp_EnumB2Mod4",
+        "Serp_EnumB2Generator",
+        "Serp_EnumB2UI",
+        "Serp_EnumB2Replacements",
+        "Serp_EnumB2Filters",
+        "Serp_EnumB2Sessions",
+        "Serp_EnumB2Travel",
+        "Serp_EnumB2Found",
+        "Serp_EnumB2Costs",
+        "Serp_EnumB2Enter",
+        "Serp_EnumB2Reveal"
+      ]
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Found/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Found/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod27Found",
+      "incompatible_ids": [
+        "Serp_EnumB2Mod4",
+        "Serp_EnumB2Found"
+      ]
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Sessions/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Sessions/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod27Sessions",
+      "incompatible_ids": [
+        "Serp_EnumB2Mod4",
+        "Serp_EnumB2Sessions"
+      ]
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Travel/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Travel/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod27Travel",
+      "incompatible_ids": [
+        "Serp_EnumB2Mod4",
+        "Serp_EnumB2Travel"
+      ]
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27UI/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27UI/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod27UI",
+      "incompatible_ids": [
+        "Serp_EnumB2Mod4",
+        "Serp_EnumB2UI"
+      ]
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+      "mod_id": "Serp_EnumB2Mod4",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Travel/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Travel/modinfo.json",
+      "mod_id": "Serp_EnumB2Travel",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Enter/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Enter/modinfo.json",
+      "mod_id": "Serp_EnumB2Enter",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Found/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Found/modinfo.json",
+      "mod_id": "Serp_EnumB2Found",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Reveal/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Reveal/modinfo.json",
+      "mod_id": "Serp_EnumB2Reveal",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Sessions/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Sessions/modinfo.json",
+      "mod_id": "Serp_EnumB2Sessions",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2UI/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2UI/modinfo.json",
+      "mod_id": "Serp_EnumB2UI",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/modinfo.json",
+      "mod_id": "Serp_EnumB4Profiles",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Rows/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Rows/modinfo.json",
+      "mod_id": "Serp_EnumC1Rows",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/modinfo.json",
+      "mod_id": "Serp_EnumC1Start",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json",
+      "mod_id": "Serp_EnumC1Stop",
       "incompatible_ids": []
     }
   },
@@ -198371,6 +198547,634 @@
         ]
       }
     },
+    "1500009861": {
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          38
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "asset-definition": [
+          8
+        ],
+        "reference-or-comment": [
+          47
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          5
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/verify.py": {
+        "mod": null,
+        "reference-or-comment": [
+          55,
+          57,
+          97
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "asset-definition": [
+          8
+        ],
+        "reference-or-comment": [
+          47
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "text-definition": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "text-definition": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27UI/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27UI/modinfo.json",
+        "reference-or-comment": [
+          2
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "asset-definition": [
+          8
+        ],
+        "reference-or-comment": [
+          47
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2UI/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2UI/modinfo.json",
+        "reference-or-comment": [
+          2
+        ]
+      }
+    },
+    "1500009862": {
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          39
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "asset-definition": [
+          25
+        ],
+        "reference-or-comment": [
+          48
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/verify.py": {
+        "mod": null,
+        "reference-or-comment": [
+          55,
+          57
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "asset-definition": [
+          25
+        ],
+        "reference-or-comment": [
+          48
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "asset-definition": [
+          25
+        ],
+        "reference-or-comment": [
+          48
+        ]
+      }
+    },
+    "1500009863": {
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          10,
+          40
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "asset-definition": [
+          42
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Travel/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Travel/modinfo.json",
+        "reference-or-comment": [
+          12,
+          23,
+          31
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-happiness/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          14
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-happiness/happiness_check.py": {
+        "mod": null,
+        "reference-or-comment": [
+          77
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          5,
+          13
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/verify.py": {
+        "mod": null,
+        "reference-or-comment": [
+          55,
+          83,
+          87,
+          88,
+          92,
+          97
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "asset-definition": [
+          42
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Found/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Found/modinfo.json",
+        "reference-or-comment": [
+          60
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Sessions/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Sessions/modinfo.json",
+        "reference-or-comment": [
+          6,
+          7
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Travel/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27Travel/modinfo.json",
+        "reference-or-comment": [
+          12,
+          23,
+          31
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          9,
+          16,
+          20,
+          22,
+          35,
+          41,
+          45,
+          59
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/f7-sessions.log": {
+        "mod": null,
+        "reference-or-comment": [
+          3
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/hi6-sessions.log": {
+        "mod": null,
+        "reference-or-comment": [
+          3,
+          6,
+          9
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/rad-sessions.log": {
+        "mod": null,
+        "reference-or-comment": [
+          3,
+          8
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/region_check.py": {
+        "mod": null,
+        "reference-or-comment": [
+          129
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/region_objects.py": {
+        "mod": null,
+        "reference-or-comment": [
+          21
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "asset-definition": [
+          42
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Travel/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Travel/modinfo.json",
+        "reference-or-comment": [
+          12,
+          23,
+          31
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/area.log": {
+        "mod": null,
+        "reference-or-comment": [
+          178,
+          179,
+          184,
+          369
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/assoc27.log": {
+        "mod": null,
+        "reference-or-comment": [
+          178,
+          179,
+          184,
+          369,
+          379,
+          388,
+          389,
+          390,
+          395,
+          396,
+          510,
+          691
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/filter-read.log": {
+        "mod": null,
+        "reference-or-comment": [
+          61,
+          62,
+          182,
+          367
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/first.log": {
+        "mod": null,
+        "reference-or-comment": [
+          193,
+          194
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/happy1.log": {
+        "mod": null,
+        "reference-or-comment": [
+          61,
+          62,
+          182,
+          367
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/happy3.log": {
+        "mod": null,
+        "reference-or-comment": [
+          61,
+          62,
+          182,
+          367
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/islands.log": {
+        "mod": null,
+        "reference-or-comment": [
+          179,
+          180
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/match9.log": {
+        "mod": null,
+        "reference-or-comment": [
+          178,
+          179,
+          184,
+          369
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/menu-diag.log": {
+        "mod": null,
+        "reference-or-comment": [
+          62,
+          63,
+          183,
+          368
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/port-reload.log": {
+        "mod": null,
+        "reference-or-comment": [
+          62,
+          63,
+          183,
+          368,
+          378,
+          387,
+          388,
+          389,
+          394,
+          395,
+          509,
+          690
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/port27.log": {
+        "mod": null,
+        "reference-or-comment": [
+          61,
+          62,
+          182,
+          367,
+          378,
+          387,
+          388,
+          389,
+          394,
+          395,
+          509,
+          690
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/port4.log": {
+        "mod": null,
+        "reference-or-comment": [
+          62,
+          63,
+          183,
+          368
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/published.log": {
+        "mod": null,
+        "reference-or-comment": [
+          179,
+          180,
+          185,
+          370
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/saved4.log": {
+        "mod": null,
+        "reference-or-comment": [
+          178,
+          179,
+          184,
+          369
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/ship27.log": {
+        "mod": null,
+        "reference-or-comment": [
+          62,
+          63,
+          183,
+          368
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/solo-menu.log": {
+        "mod": null,
+        "reference-or-comment": [
+          61,
+          62,
+          182,
+          367,
+          377,
+          386,
+          387,
+          388,
+          393,
+          394,
+          508,
+          689
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/stack.log": {
+        "mod": null,
+        "reference-or-comment": [
+          178,
+          179
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/visit27.log": {
+        "mod": null,
+        "reference-or-comment": [
+          179,
+          180,
+          185,
+          370
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/visit4.log": {
+        "mod": null,
+        "reference-or-comment": [
+          62,
+          63,
+          183,
+          368
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-live/private/wheel-read.log": {
+        "mod": null,
+        "reference-or-comment": [
+          61,
+          62,
+          182,
+          367
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-ui/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          7,
+          36,
+          39,
+          49,
+          51
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Enter/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Enter/modinfo.json",
+        "reference-or-comment": [
+          21
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Found/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Found/modinfo.json",
+        "reference-or-comment": [
+          60
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Reveal/data/scripts_serp/b2_reveal.lua": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Reveal/modinfo.json",
+        "reference-or-comment": [
+          2
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Sessions/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b2-ui/Serp_EnumB2Sessions/modinfo.json",
+        "reference-or-comment": [
+          6,
+          7
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-c1-fixture/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          8
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Rows/modinfo.json": {
+        "mod": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Rows/modinfo.json",
+        "reference-or-comment": [
+          15
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/modinfo.json": {
+        "mod": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/modinfo.json",
+        "reference-or-comment": [
+          15
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/data/scripts_serp/serp_enumc1start.lua": {
+        "mod": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Start/modinfo.json",
+        "reference-or-comment": [
+          2
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json": {
+        "mod": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json",
+        "reference-or-comment": [
+          15
+        ]
+      },
+      "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/data/scripts_serp/serp_enumc1stop.lua": {
+        "mod": "ModDrafts/EnumLab/out/fixed-c1-fixture/Serp_EnumC1Stop/modinfo.json",
+        "reference-or-comment": [
+          2
+        ]
+      },
+      "ModDrafts/EnumLab/out/participant/object_save.log": {
+        "mod": null,
+        "reference-or-comment": [
+          2,
+          4
+        ]
+      },
+      "Native/Documentation/reverse-engineering/enum-profile-comparison.md": {
+        "mod": null,
+        "reference-or-comment": [
+          694,
+          3906
+        ]
+      },
+      "Native/NativeEnumExtensions/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          60
+        ]
+      }
+    },
+    "1500009880": {
+      "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/modinfo.json",
+        "asset-definition": [
+          9
+        ]
+      }
+    },
+    "1500009881": {
+      "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/EnumLab/out/fixed-b4-fixture/Serp_EnumB4Profiles/modinfo.json",
+        "asset-definition": [
+          42
+        ]
+      }
+    },
     "1500009980": {
       "ModDrafts/LuaExtension/README.md": {
         "mod": null,
@@ -229728,6 +230532,36 @@
       ]
     },
     {
+      "left": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+      "right": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+      "status": "declared-incompatible",
+      "guids": [
+        1500009861,
+        1500009862,
+        1500009863
+      ]
+    },
+    {
+      "left": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
+      "right": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+      "status": "same-ModID",
+      "guids": [
+        1500009861,
+        1500009862,
+        1500009863
+      ]
+    },
+    {
+      "left": "ModDrafts/EnumLab/out/fixed-b2-high/Serp_EnumB2Mod27/modinfo.json",
+      "right": "ModDrafts/EnumLab/out/fixed-b2-live/prepared/Serp_EnumB2Mod4/modinfo.json",
+      "status": "declared-incompatible",
+      "guids": [
+        1500009861,
+        1500009862,
+        1500009863
+      ]
+    },
+    {
       "left": "ModDrafts/LuaBridge/Serp_LuaBridgeTest/modinfo.json",
       "right": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
       "status": "review-required",
@@ -237892,5 +238726,16 @@
         1500001601
       ]
     }
-  ]
+  ],
+  "enumlab_update": {
+    "date": "2026-12-29",
+    "added_guids": [
+      "1500009861",
+      "1500009862",
+      "1500009863",
+      "1500009880",
+      "1500009881"
+    ],
+    "scope": "Only new EnumLab IDs and their source references. Other entries and file count retain the original snapshot."
+  }
 }
