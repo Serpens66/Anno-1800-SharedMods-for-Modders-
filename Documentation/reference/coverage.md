@@ -170,3 +170,7 @@ For runtime behavior, preserve the original test's limits. Offline XML/Lua check
 ## Annomod CLI (2026-12-09)
 
 - Added the [Anno 1800 Annomod workflow](../modding-tools/annomod.md) for asset inspection, patch tests, dependency ordering, mod diagnostics, extraction and packaging. Tested Windows x64 3.3.0 against the local Vanilla asset database and infotip archive. Verified an include and prepatch-dependent diff, checked versus skipped patch execution, warning exit status, and 556 appended RefGuid values in decoded output. Game and multiplayer behavior remain unverified.
+
+## Difficulty options and popups (2026-12-29)
+
+The [XML review](../gameplay/difficulty-and-popups.md) covers all five bindings each for DifficultyCategory and GenericPopup, starting-capital presets, four popup caller fields and a single offline amount change. Native handling of additional categories, saved selections and popup delivery remain open.

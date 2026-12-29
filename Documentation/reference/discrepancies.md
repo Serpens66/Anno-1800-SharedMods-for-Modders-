@@ -158,3 +158,7 @@ An Anno 1800 infotip patch writes decoded XML even to an output named `.bin`. Wi
 ## Multiplayer event delivery
 
 The [condition guide](../multiplayer/trigger-conditions.md) separates the NonNetwork flag from event delivery. Delivery of `IniFileChanged` and `OnlineStateChanged` to the exact listeners remains open. For client-side paths, additional indirect callers remain possible. Compare listener activation and registration order on two machines before claiming that a specific trigger is safe or caused a desync.
+
+## Difficulty choices and popup input (2026-12-29)
+
+The [configuration examples](../gameplay/difficulty-and-popups.md) separate a category's UI entry from its available values and a popup's button definition from its receiver. Confirm the selected effect and saved choice independently. For popup input, compare repeated callers, cancellation and silent dismissal before attributing missing responses to enum capacity.
