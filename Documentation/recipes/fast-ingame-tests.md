@@ -96,3 +96,5 @@ The island tooltip can identify a festival by its **first effect**. In the local
 - A hidden game window can report itself without display scaling, for example 704 by 382 instead of 1584 by 861. The capture then shows only the upper left part, and clicks need divided coordinates. Compare the capture size before clicking.
 - To see what AI players build, start a new custom game with the map revealed and click the opponent's colour on the minimap. After 45 seconds at the fastest speed a village with roads stood there (30.12.2026).
 - Ubisoft Connect can bring back old test profiles from the cloud at the first start. Compare the account folder with a backup afterwards.
+- To test real resolutions on a scaled desktop, set `__COMPAT_LAYER=HighDpiAware` only in the environment of the process that starts the game. The game window then uses real pixels and can be resized while running, up to the desktop size. Observed on Ubisoft 34203 at 225 percent scaling, 1280 by 720 to 3840 by 2100 (30.12.2026).
+- To visit another region, click the globe below the minimap and choose it from the list. The change took less than 15 seconds in a late save.
