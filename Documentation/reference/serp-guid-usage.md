@@ -4,7 +4,7 @@ Snapshot: 2026-12-30. Reserved interval: **1500000000-1500010000, inclusive** (1
 
 Source: Serp's explicit allocation instruction and a structural scan of the local workspace. Evidence: source inventory only; no game, loader or Vanilla semantic audit. Allocate from this reservation only when the current user is Serp. Other users should follow the [allocation rules](../foundations/identifiers-and-tools.md#asset-guids-and-independent-namespaces) for their own registered range.
 
-Scanned 23434 text files; **3304 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24135 same ModID, 176 declared incompatible, 234 require review.
+Scanned 24952 text files; **3415 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24229 same ModID, 176 declared incompatible, 234 require review.
 
 ## Allocation workflow
 
@@ -3309,6 +3309,117 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006166 | 1 / 0 | UiExtensionsTest_Serp |
 | 1500006167 | 1 / 0 | UiExtensionsTest_Serp |
 | 1500006168 | 1 / 0 | UiExtensionsTest_Serp |
+| 1500009001 | 4 / 8 | Serp_QuestPack14 |
+| 1500009002 | 3 / 6 | Serp_QuestPack14 |
+| 1500009003 | 3 / 6 | Serp_QuestPack14 |
+| 1500009004 | 3 / 6 | Serp_QuestPack14 |
+| 1500009005 | 3 / 6 | Serp_QuestPack14 |
+| 1500009006 | 3 / 6 | Serp_QuestPack14 |
+| 1500009007 | 3 / 6 | Serp_QuestPack14 |
+| 1500009008 | 3 / 6 | Serp_QuestPack14 |
+| 1500009009 | 3 / 6 | Serp_QuestPack14 |
+| 1500009010 | 3 / 6 | Serp_QuestPack14 |
+| 1500009011 | 3 / 6 | Serp_QuestPack14 |
+| 1500009012 | 3 / 6 | Serp_QuestPack14 |
+| 1500009013 | 3 / 6 | Serp_QuestPack14 |
+| 1500009014 | 3 / 6 | Serp_QuestPack14 |
+| 1500009015 | 3 / 6 | Serp_QuestPack14 |
+| 1500009016 | 3 / 6 | Serp_QuestPack14 |
+| 1500009017 | 3 / 6 | Serp_QuestPack14 |
+| 1500009018 | 3 / 6 | Serp_QuestPack14 |
+| 1500009019 | 3 / 6 | Serp_QuestPack14 |
+| 1500009020 | 3 / 6 | Serp_QuestPack14 |
+| 1500009021 | 2 / 4 | Serp_QuestPack14 |
+| 1500009022 | 2 / 4 | Serp_QuestPack14 |
+| 1500009023 | 2 / 4 | Serp_QuestPack14 |
+| 1500009024 | 2 / 4 | Serp_QuestPack14 |
+| 1500009025 | 2 / 4 | Serp_QuestPack14 |
+| 1500009026 | 2 / 4 | Serp_QuestPack14 |
+| 1500009027 | 2 / 4 | Serp_QuestPack14 |
+| 1500009028 | 2 / 4 | Serp_QuestPack14 |
+| 1500009029 | 2 / 4 | Serp_QuestPack14 |
+| 1500009030 | 2 / 4 | Serp_QuestPack14 |
+| 1500009031 | 2 / 4 | Serp_QuestPack14 |
+| 1500009032 | 2 / 4 | Serp_QuestPack14 |
+| 1500009033 | 2 / 4 | Serp_QuestPack14 |
+| 1500009034 | 2 / 4 | Serp_QuestPack14 |
+| 1500009035 | 2 / 4 | Serp_QuestPack14 |
+| 1500009036 | 2 / 4 | Serp_QuestPack14 |
+| 1500009037 | 2 / 4 | Serp_QuestPack14 |
+| 1500009038 | 2 / 4 | Serp_QuestPack14 |
+| 1500009039 | 2 / 4 | Serp_QuestPack14 |
+| 1500009040 | 2 / 4 | Serp_QuestPack14 |
+| 1500009041 | 2 / 4 | Serp_QuestPack14 |
+| 1500009042 | 2 / 4 | Serp_QuestPack14 |
+| 1500009043 | 2 / 4 | Serp_QuestPack14 |
+| 1500009044 | 2 / 4 | Serp_QuestPack14 |
+| 1500009045 | 2 / 4 | Serp_QuestPack14 |
+| 1500009046 | 2 / 4 | Serp_QuestPack14 |
+| 1500009047 | 2 / 4 | Serp_QuestPack14 |
+| 1500009048 | 2 / 4 | Serp_QuestPack14 |
+| 1500009049 | 2 / 4 | Serp_QuestPack14 |
+| 1500009050 | 2 / 4 | Serp_QuestPack14 |
+| 1500009051 | 1 / 2 | Serp_QuestPack14 |
+| 1500009052 | 1 / 2 | Serp_QuestPack14 |
+| 1500009053 | 1 / 2 | Serp_QuestPack14 |
+| 1500009054 | 1 / 2 | Serp_QuestPack14 |
+| 1500009055 | 1 / 2 | Serp_QuestPack14 |
+| 1500009056 | 1 / 2 | Serp_QuestPack14 |
+| 1500009057 | 1 / 2 | Serp_QuestPack14 |
+| 1500009058 | 1 / 2 | Serp_QuestPack14 |
+| 1500009059 | 1 / 2 | Serp_QuestPack14 |
+| 1500009060 | 1 / 2 | Serp_QuestPack14 |
+| 1500009061 | 1 / 2 | Serp_QuestPack14 |
+| 1500009062 | 1 / 2 | Serp_QuestPack14 |
+| 1500009063 | 1 / 2 | Serp_QuestPack14 |
+| 1500009064 | 1 / 2 | Serp_QuestPack14 |
+| 1500009065 | 1 / 2 | Serp_QuestPack14 |
+| 1500009066 | 1 / 2 | Serp_QuestPack14 |
+| 1500009067 | 1 / 2 | Serp_QuestPack14 |
+| 1500009068 | 1 / 2 | Serp_QuestPack14 |
+| 1500009069 | 1 / 2 | Serp_QuestPack14 |
+| 1500009070 | 1 / 2 | Serp_QuestPack14 |
+| 1500009071 | 1 / 2 | Serp_QuestPack14 |
+| 1500009072 | 1 / 2 | Serp_QuestPack14 |
+| 1500009073 | 1 / 2 | Serp_QuestPack14 |
+| 1500009074 | 1 / 2 | Serp_QuestPack14 |
+| 1500009075 | 1 / 2 | Serp_QuestPack14 |
+| 1500009076 | 1 / 2 | Serp_QuestPack14 |
+| 1500009077 | 1 / 2 | Serp_QuestPack14 |
+| 1500009078 | 1 / 2 | Serp_QuestPack14 |
+| 1500009079 | 1 / 2 | Serp_QuestPack14 |
+| 1500009080 | 1 / 2 | Serp_QuestPack14 |
+| 1500009081 | 1 / 2 | Serp_QuestPack14 |
+| 1500009082 | 1 / 2 | Serp_QuestPack14 |
+| 1500009083 | 1 / 2 | Serp_QuestPack14 |
+| 1500009084 | 1 / 2 | Serp_QuestPack14 |
+| 1500009085 | 1 / 2 | Serp_QuestPack14 |
+| 1500009086 | 1 / 2 | Serp_QuestPack14 |
+| 1500009087 | 1 / 2 | Serp_QuestPack14 |
+| 1500009088 | 1 / 2 | Serp_QuestPack14 |
+| 1500009089 | 1 / 2 | Serp_QuestPack14 |
+| 1500009090 | 1 / 2 | Serp_QuestPack14 |
+| 1500009091 | 1 / 2 | Serp_QuestPack14 |
+| 1500009092 | 1 / 2 | Serp_QuestPack14 |
+| 1500009093 | 1 / 2 | Serp_QuestPack14 |
+| 1500009094 | 1 / 2 | Serp_QuestPack14 |
+| 1500009095 | 1 / 2 | Serp_QuestPack14 |
+| 1500009096 | 1 / 2 | Serp_QuestPack14 |
+| 1500009097 | 1 / 2 | Serp_QuestPack14 |
+| 1500009098 | 1 / 2 | Serp_QuestPack14 |
+| 1500009099 | 1 / 2 | Serp_QuestPack14 |
+| 1500009100 | 1 / 2 | Serp_QuestPack14 |
+| 1500009101 | 1 / 2 | Serp_QuestPack14 |
+| 1500009102 | 1 / 2 | Serp_QuestPack14 |
+| 1500009103 | 1 / 2 | Serp_QuestPack14 |
+| 1500009104 | 1 / 2 | Serp_QuestPack14 |
+| 1500009105 | 1 / 2 | Serp_QuestPack14 |
+| 1500009106 | 1 / 2 | Serp_QuestPack14 |
+| 1500009107 | 1 / 2 | Serp_QuestPack14 |
+| 1500009108 | 1 / 2 | Serp_QuestPack14 |
+| 1500009109 | 1 / 2 | Serp_QuestPack14 |
+| 1500009110 | 1 / 2 | Serp_QuestPack14 |
+| 1500009111 | 2 / 4 | Serp_QuestPack14 |
 | 1500009861 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009862 | 4 / 0 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009863 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
