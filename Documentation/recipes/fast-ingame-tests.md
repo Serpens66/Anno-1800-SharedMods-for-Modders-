@@ -83,6 +83,15 @@ In a private native extension test, restricting the regional draw to one entry p
 
 The island tooltip can identify a festival by its **first effect**. In the local `export.xml` entry 501213, lines 76169–76182, effect 141896 selects icon and headline 20105. Both tests used this effect and displayed the beer festival tooltip despite different regional bonuses. Check the saved type and bonus separately.
 
+## Compare two computers in multiplayer
+
+1. Compare the installed mod files by hash before the start. If a mod creates files at startup, compare those as well.
+2. Watch the lobby for a message about differing mods.
+3. Let both sides do something in the game, for example build a house, then wait at least a few seconds.
+4. In the newest `log/Anno1800_LOGFILE_*.log` of both computers compare the three `Final checksum` values and search for `desync` and `FATAL`. Check the `desync` folder for new entries.
+
+Used on Ubisoft on 30.12.2026 with identical mods. Equal checksums say nothing about long games, and whether a mod's file is part of the checksum is a separate question, see [multiplayer mod match](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reverse-engineering/multiplayer-mod-match-20261225.md).
+
 ## Traps
 
 - Fetch a `ts` object again after every wait. A stored one returned unrelated numbers.
@@ -96,5 +105,9 @@ The island tooltip can identify a festival by its **first effect**. In the local
 - A hidden game window can report itself without display scaling, for example 704 by 382 instead of 1584 by 861. The capture then shows only the upper left part, and clicks need divided coordinates. Compare the capture size before clicking.
 - To see what AI players build, start a new custom game with the map revealed and click the opponent's colour on the minimap. After 45 seconds at the fastest speed a village with roads stood there (30.12.2026).
 - Ubisoft Connect can bring back old test profiles from the cloud at the first start. Compare the account folder with a backup afterwards.
+  - Dividing also reaches the part the picture does not show. On a second computer with a 1052 by 562 capture of a 1578 by 844 window, a button at 787, 797 was clicked by sending 525, 531. Check the effect elsewhere, for example on the host (30.12.2026).
+  - To see interface parts outside such a picture, a test mod can move them. A copy of `constructionbarscene` with a shifted `ConstrBarWrapper` brought the construction menu into view (30.12.2026).
+- The terms of the mod browser can appear by themselves in the main menu. Escape closes them without accepting (30.12.2026).
+- A new game hides construction menu tabs without available buildings. To test many tabs there, let the test mod repeat categories that are filled from the start (30.12.2026).
 - To test real resolutions on a scaled desktop, set `__COMPAT_LAYER=HighDpiAware` only in the environment of the process that starts the game. The game window then uses real pixels and can be resized while running, up to the desktop size. Observed on Ubisoft 34203 at 225 percent scaling, 1280 by 720 to 3840 by 2100 (30.12.2026).
 - To visit another region, click the globe below the minimap and choose it from the list. The change took less than 15 seconds in a late save.
