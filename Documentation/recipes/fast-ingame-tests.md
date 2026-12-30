@@ -71,9 +71,10 @@ Start a new sandbox game with AI opponents. A small test mod gives the flagship 
 - its projectile 102494: `InnerDamage` and `MinimumDamage` 2000
 
 1. Use the commands above for fast ships, approach the opponent's harbour, declare war after the first contact and move the camera to the kontor.
-2. Keep the firing ship far away. The harbour and nearby ships sank a flagship within seconds, and the range covers the whole map.
-3. Select the ship, click the mortar, click the kontor. One shot at the starting island was enough.
-4. Choose in the dialog within one minute.
+2. The two steps before the shot can be shortened: `Object.SetMove` puts the flagship on free water about 90 units from the kontor, which also gives the first contact. Shoot at once, the harbour fires back (2026-12-30, two computers).
+3. Otherwise keep the firing ship far away. The harbour and nearby ships sank a flagship within seconds, and the range covers the whole map.
+4. Select the ship, click the mortar, click the kontor. One shot at the starting island was enough.
+5. Choose in the dialog within one minute.
 
 ## Island festivals
 
@@ -89,6 +90,8 @@ The island tooltip can identify a festival by its **first effect**. In the local
 2. Watch the lobby for a message about differing mods.
 3. Let both sides do something in the game, for example build a house, then wait at least a few seconds.
 4. In the newest `log/Anno1800_LOGFILE_*.log` of both computers compare the three `Final checksum` values and search for `desync` and `FATAL`. Check the `desync` folder for new entries.
+5. For a direct comparison let a read-only Lua script write a sorted list of objects on both computers (OID, GUID, owner, position) and compare the lines. Take both lists at the same game time: wait for the next full five seconds of `ts.GameClock.CorporationTime`. Sort before comparing, the order of a Lua table differs between computers.
+6. Save, load the match together and compare again.
 
 Used on Ubisoft on 30.12.2026 with identical mods. Equal checksums say nothing about long games, and whether a mod's file is part of the checksum is a separate question, see [multiplayer mod match](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reverse-engineering/multiplayer-mod-match-20261225.md).
 
