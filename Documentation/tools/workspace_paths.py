@@ -66,7 +66,7 @@ def output_path(relative=''):
     protected = [(DOC, True)]
     protected += [(configured_path(k, required=False), False) for k in ('gamePath', 'vanillaPath', 'modsPath', 'researchPath', 'workPath')]
     workspace = configured_path('workspacePath', required=False)
-    if workspace is not None and not base.is_relative_to(workspace / 'ModDrafts'):
+    if workspace is not None and not base.is_relative_to(workspace / 'Native/ModDrafts'):
         protected.append((workspace, True))
     protected += [(local_path(v), True) for v in CONFIG.get('sources', {}).values() if v]
     for root, allow_documentation_output in protected:
@@ -117,6 +117,9 @@ def source_path(value):
             else:
                 raise ConfigurationError(f'Unavailable historical source {value}; configure sources/pathAliases or provide the file (setup.md).')
     raw = raw.replace(LEGACY_SHARED + '/', 'SharedMods/', 1)
+    # Drafts moved into the Native repository; older receipts name the former workspace folder.
+    if raw == 'ModDrafts' or raw.startswith('ModDrafts/'):
+        raw = 'Native/' + raw
     if raw in {'Trigger_Guide.md', 'Guide_RewardPools.md'}:
         return DOC / raw
     if raw.startswith('Documentation/'):

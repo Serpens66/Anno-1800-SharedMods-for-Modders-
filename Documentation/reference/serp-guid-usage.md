@@ -4,7 +4,7 @@ Snapshot: 2026-12-30. Reserved interval: **1500000000-1500010000, inclusive** (1
 
 Source: Serp's explicit allocation instruction and a structural scan of the local workspace. Evidence: source inventory only; no game, loader or Vanilla semantic audit. Allocate from this reservation only when the current user is Serp. Other users should follow the [allocation rules](../foundations/identifiers-and-tools.md#asset-guids-and-independent-namespaces) for their own registered range.
 
-Scanned 23427 text files; **3300 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24135 same ModID, 176 declared incompatible, 234 require review.
+Scanned 23434 text files; **3304 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24135 same ModID, 176 declared incompatible, 234 require review.
 
 ## Allocation workflow
 
@@ -3343,6 +3343,8 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500009985 | 2 / 22 | Serp_LuaExtensionExample |
 | 1500009986 | 2 / 22 | Serp_LuaExtensionExample |
 | 1500009987 | 2 / 0 | Serp_LuaExtensionExample |
+| 1500009988 | 1 / 0 | Serp_LuaExtTest |
+| 1500009989 | 1 / 0 | Serp_LuaExtTest |
 | 1500009990 | 8 / 0 | Serp_DontTouchTest, Serp_LuaBridgeTest, Serp_LuaExtTest, Serp_TakeoverReplayTest, unassigned |
 | 1500009991 | 7 / 0 | Serp_DontTouchTest, Serp_LuaExtTest, Serp_TakeoverReplayTest, unassigned |
 | 1500009992 | 1 / 0 | Serp_LuaExtTest |
@@ -3351,4 +3353,6 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500009995 | 1 / 0 | Serp_LuaExtTest |
 | 1500009996 | 1 / 0 | Serp_LuaExtTest |
 | 1500009997 | 1 / 0 | Serp_LuaExtTest |
+| 1500009998 | 1 / 0 | Serp_LuaExtTest |
+| 1500009999 | 1 / 0 | Serp_LuaExtTest |
 | 1500010000 | 0 / 0 | unassigned |

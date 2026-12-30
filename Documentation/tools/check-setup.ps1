@@ -84,7 +84,7 @@ try {
         $allowedDefault = Join-Path $documentationRoot $folderName
         if ($paths[$key].Equals($allowedDefault, [StringComparison]::OrdinalIgnoreCase)) { continue }
         $protectedRoots = @($documentationRoot) + $sourcePaths
-        if ($workspaceRoot -and -not (Is-Inside $paths[$key] (Join-Path $workspaceRoot 'ModDrafts'))) {
+        if ($workspaceRoot -and -not (Is-Inside $paths[$key] (Join-Path $workspaceRoot 'Native/ModDrafts'))) {
             $protectedRoots += $workspaceRoot
         }
         foreach ($sourceRoot in $protectedRoots) {

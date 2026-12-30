@@ -18,7 +18,7 @@
 - Do not install, overwrite an existing mod, publish, commit, push or send messages unless authorized. A mod-creation request authorizes the local result and appropriate checks, not deployment.
 - Documentation validation must be read-only. Preserve dated source hashes, IDs, original test certainty and historical receipts. New corrections link earlier evidence instead of silently rewriting its history.
 
-- In the managed workspace, create task-specific mod drafts and test artifacts under `ModDrafts`. Keep verified Vanilla findings in this documentation and use the owning mod folder for mod-specific documentation.
+- In the managed workspace, create task-specific mod drafts and test artifacts under `Native/ModDrafts`. Keep verified Vanilla findings in this documentation and use the owning mod folder for mod-specific documentation.
 
 ## Optional local shared tools and guidance
 
