@@ -75,7 +75,7 @@ Start a new sandbox game with AI opponents. A small test mod gives the flagship 
 2. The two steps before the shot can be shortened: `Object.SetMove` puts the flagship on free water about 90 units from the kontor, which also gives the first contact. Shoot at once, the harbour fires back (2026-12-30, two computers).
 3. Otherwise keep the firing ship far away. The harbour and nearby ships sank a flagship within seconds, and the range covers the whole map.
 4. Select the ship, click the mortar, click the kontor. One shot at the starting island was enough.
-5. Choose in the dialog within one minute.
+5. Choose in the dialog within one minute. "Claim shares" keeps the owner and all buildings. "Conquer" removes the buildings of the former owner, buildings of other participants on the island stay (2026-12-30, one run each in single player and with two computers).
 
 Script damage does not replace the shot. `addDamagePercent(100, participant)` on the kontor destroyed it, but no takeover started. After `addHealPercent(100)`, which took effect with a delay, one mortar hit started it (2026-12-30, multiplayer, both islands).
 
@@ -98,6 +98,19 @@ The island tooltip can identify a festival by its **first effect**. In the local
 Observed on Ubisoft in single player on 2026-12-30, with the Lua Extension draft for creating the buildings. Museum items sit in the modules, not in the museum. Set 193408 needs only three items: build a museum 1010471 with three empty modules 100454, then put 112825, 113472 and 113473 into socket 0 of one module each with `SetCheatItemInSocket`. The empty modules change into 1010481 and the set acts at once, also without a road.
 
 To open the delete dialog in a hidden test window, click a ship so that its panel is open, then send the Delete key.
+
+## Test profiles
+
+Give test profiles a recognizable name and delete them when the test is finished. Delete them in the game, main menu, Load, then the bin on the profile card. This also removed the cloud copy. A folder deleted in Explorer can come back from the cloud.
+
+- The profile list reopens on the page that was open last. Check the page and the name on the card in a fresh screenshot before every deletion.
+- A click on the card itself loads the profile. The bin is in the upper right corner of the card.
+- Do not delete a profile in the same run in which it was loaded. On exit the game wrote a new `Session Backup.a7s` for it, also to the cloud folder. Deleting it after a restart worked (30.12.2026).
+- The bin only appears on the card under the pointer. The remaining cards move up after a deletion.
+- After each deletion check that exactly the expected folder is gone, and stop otherwise.
+- Keep a copy of the account folder until the end. The list ignores folders that are added while the game is running.
+- Every new multiplayer game creates its own `MP-...` profile on each computer, also after a restart for a second attempt. Delete them on all computers. Right after a return to the title screen this worked in the same run, and the folders were still gone after the exit (30.12.2026).
+- If a click hits a card by mistake and a list of differing mods appears, Escape cancels the loading. The game then shows the main menu.
 
 ## Compare two computers in multiplayer
 
@@ -123,11 +136,13 @@ Used on Ubisoft on 30.12.2026 with identical mods. Equal checksums say nothing a
 - Short texts at the cursor vanish within two seconds. Take the screenshot right after the click.
 - The main menu can ignore the first click on "Load". Check the screen before the next click. A click meant for the profile list can open the mod browser, which shrinks the game window until the next start.
 - A hidden game window can report itself without display scaling, for example 704 by 382 instead of 1584 by 861. The capture then shows only the upper left part, and clicks need divided coordinates. Compare the capture size before clicking.
-- To see what AI players build, start a new custom game with the map revealed and click the opponent's colour on the minimap. After 45 seconds at the fastest speed a village with roads stood there (30.12.2026).
-- Ubisoft Connect can bring back old test profiles from the cloud at the first start. Compare the account folder with a backup afterwards.
   - Dividing also reaches the part the picture does not show. On a second computer with a 1052 by 562 capture of a 1578 by 844 window, a button at 787, 797 was clicked by sending 525, 531. Check the effect elsewhere, for example on the host (30.12.2026).
   - To see interface parts outside such a picture, a test mod can move them. A copy of `constructionbarscene` with a shifted `ConstrBarWrapper` brought the construction menu into view (30.12.2026).
 - The terms of the mod browser can appear by themselves in the main menu. Escape closes them without accepting (30.12.2026).
+- To test building upgrades quickly, use the harbour: `ts.GetGameObject(oid).SetUpgrade(false, false, false, false, false)` worked at once with enough goods, from both players in multiplayer. Residences also need a road to the harbour, a connected market and filled needs. Without them the command does nothing and reports no error. `SetDowngrade(false)` worked on a residence without a road or fulfilled needs (30.12.2026).
+- Clicking the open construction menu tab closes the menu. When the menu is outside the picture, bring it to a known state first, for example by choosing a tool whose preview is visible (30.12.2026).
 - A new game hides construction menu tabs without available buildings. To test many tabs there, let the test mod repeat categories that are filled from the start (30.12.2026).
 - To test real resolutions on a scaled desktop, set `__COMPAT_LAYER=HighDpiAware` only in the environment of the process that starts the game. The game window then uses real pixels and can be resized while running, up to the desktop size. Observed on Ubisoft 34203 at 225 percent scaling, 1280 by 720 to 3840 by 2100 (30.12.2026).
 - To visit another region, click the globe below the minimap and choose it from the list. The change took less than 15 seconds in a late save.
+- To see what AI players build, start a new custom game with the map revealed and click the opponent's colour on the minimap. After 45 seconds at the fastest speed a village with roads stood there (30.12.2026).
+- Ubisoft Connect can bring back old test profiles from the cloud at the first start. Compare the account folder with a backup afterwards.
