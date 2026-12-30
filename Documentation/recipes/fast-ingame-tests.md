@@ -35,6 +35,7 @@ The source for most of them is the [Cheat Keybinds mod](https://github.com/Serpe
 | Stop the current festival | `ts.AreaManager.AreaFestival.SetStopFestival()` | yes, see below |
 | Fast ships | `ts.Cheat.GlobalCheats.ToggleSuperShipSpeed()` | yes |
 | Move a ship | `ts.GetGameObject(oid).Walking.SetDebugGoto(x, z)`, whole numbers, target in water | yes |
+| Move the camera to an object | `ts.MetaObjects.CheatLookAtObject(oid)`. Called every tick, the camera follows a moving ship | yes |
 | Move the camera | `ts.SessionCamera.ToWorldPos(x, z)`, whole numbers | yes |
 | Damage an object | `ts.GetGameObject(oid).Attackable.SetAddDamagePercent(60, participant)`. Without the second argument nothing happened, and no error was shown | yes |
 | Declare war | `ts.Participants.SetDeclareWar(0, enemy)`. Repeat it after first contact, meeting the opponent reset an earlier declaration | yes |
@@ -76,6 +77,14 @@ Start a new sandbox game with AI opponents. A small test mod gives the flagship 
 4. Select the ship, click the mortar, click the kontor. One shot at the starting island was enough.
 5. Choose in the dialog within one minute.
 
+Script damage does not replace the shot. `addDamagePercent(100, participant)` on the kontor destroyed it, but no takeover started. After `addHealPercent(100)`, which took effect with a delay, one mortar hit started it (2026-12-30, multiplayer, both islands).
+
+## Transport oil and mail on a fresh island
+
+An island has no storage for these goods until it has the right building, and `AddAmount` then does nothing. For oil (1010566) place an oil harbour 100783. For mail (535) place an airship platform 962 with a mail module 966, and a post office 3741. Check with `StorageCapacity(guid)` first. Mail for an island of the same region arrives as 536. To skip most of a voyage, move the loaded ship near the target harbour with `Object.SetMove` (2026-12-30, Ubisoft, two computers).
+
+In text expressions `Area Current` is the island shown on that computer. To compare stocks between computers, read `Area Area(id) Economy StorageAmount(guid)` in the context of the owner.
+
 ## Island festivals
 
 On Ubisoft 34203 in single player (2026-12-28), run the command on an owned island after loading. The local test used a lowercase Lua filename and a delayed action seven seconds after the load trigger. Check the session and island first. The command uses the current area. The static alias `ts.FestivalManager(areaID)` was nil in this Lua environment.
@@ -83,6 +92,12 @@ On Ubisoft 34203 in single player (2026-12-28), run the command on an owned isla
 In a private native extension test, restricting the regional draw to one entry per region produced two different active types and attractiveness bonuses (31 and 337, 25 and 313). The first retained its start time through a reload with the trigger disabled. After the stop command the next save had a zero start time and no active type. These commands bypass the natural happiness threshold. The test did not exercise a quest action or multiplayer.
 
 The island tooltip can identify a festival by its **first effect**. In the local `export.xml` entry 501213, lines 76169–76182, effect 141896 selects icon and headline 20105. Both tests used this effect and displayed the beer festival tooltip despite different regional bonuses. Check the saved type and bonus separately.
+
+## Complete an item set without the menu
+
+Observed on Ubisoft in single player on 2026-12-30, with the Lua Extension draft for creating the buildings. Museum items sit in the modules, not in the museum. Set 193408 needs only three items: build a museum 1010471 with three empty modules 100454, then put 112825, 113472 and 113473 into socket 0 of one module each with `SetCheatItemInSocket`. The empty modules change into 1010481 and the set acts at once, also without a road.
+
+To open the delete dialog in a hidden test window, click a ship so that its panel is open, then send the Delete key.
 
 ## Compare two computers in multiplayer
 

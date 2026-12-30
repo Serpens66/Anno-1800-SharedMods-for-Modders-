@@ -4,7 +4,7 @@
     1500000000,
     1500010000
   ],
-  "scanned_text_files": 23026,
+  "scanned_text_files": 23427,
   "source_sha256": {
     "Anno-1800-Mods/Recommended-Mods/AI Buffed AI Ships (Serp)/data/config/export/main/asset/assets.xml": "326a43792d3d58c86bc1fd967841d2d7d55760e8606b4706f5b9cf3a9b311f3e",
     "Anno-1800-Mods/Recommended-Mods/AI Buffed AI Ships (Serp)/shared_IsAIPlayer_Condition/data/config/export/main/asset/assets.xml": "36517937f2c50bc4a775cb16305596202183de8f599f4cdfba111c6bfad4c89c",
@@ -1134,6 +1134,9 @@
     "CodeReview/Campaign-in-Coop-Serp/evidence/dlc-gates-validation.json": "d4a48b182f6b300216f2d01ed6a0233dc94f057eadf2ad161adbbb4f1706b767",
     "CodeReview/Campaign-in-Coop-Serp/evidence/movie-speed-callers.json": "c04c879d26ef0fcb5c36da8897f7b5bcb137da8b0ff474825d8c6ae1d8a2346a",
     "CodeReview/Campaign-in-Coop-Serp/evidence/savegame-audit.json": "2c4ae2f3f00334e80999d14c3b727337494896340811211210e33a0e879fb557",
+    "ModDrafts/DontTouch/README.md": "98586e24d3cb6d9bb9769d2556942a3225bc274a658644f5ec1b94369df4c628",
+    "ModDrafts/DontTouch/mod/Serp_DontTouchTest/serp_luaext.lua": "ea98baf09924896d90181b0e95f8c1d00ad58149c48a881a82c675a5714b2ae9",
+    "ModDrafts/DontTouch/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": "60aab817416f77d9b37e7686bac58fd545ac719fbd0b912838edd8013d90be97",
     "ModDrafts/EnumLab/C23/README.md": "4dc3457b13ba8f967b84590025a6c261e510b2d7db647bcd1e685fea0c2653b9",
     "ModDrafts/EnumLab/C23/Serp_EnumC3Dialogs/data/config/export/main/asset/assets.xml": "577d4eda436b3e9ce3f1ed3a1fc56b531848cd350b43a6df6e24e6d5e38f8a85",
     "ModDrafts/EnumLab/C23/offline/C3-Mod1-Mod2.xml": "c91464e90bada7ca4cb01f95fbbf8d9b9c5f601f4b6da272ef514dab222c363a",
@@ -1386,52 +1389,107 @@
     "ModDrafts/EnumLab/out/participant/object_save.log": "c11df2fd04367241533ad906760eda8261c2d66f0646aa2911c9940276cc359f",
     "ModDrafts/LuaBridge/README.md": "efc1e54e3cf75ea60aba76bdc04d8448776c81c7b6b77821384d6f339659a45d",
     "ModDrafts/LuaBridge/Serp_LuaBridgeTest/data/config/export/main/asset/assets.xml": "8d84c3749e7da568b91fa54a369be0a180fa7b1c54dd9ef270823c10d649f70f",
-    "ModDrafts/LuaExtension/README.md": "b41e2482681b2734da27483599f4ca01cde73886fb2bc981eba295fe52999505",
-    "ModDrafts/LuaExtension/lua/serp_luaext.lua": "ea98baf09924896d90181b0e95f8c1d00ad58149c48a881a82c675a5714b2ae9",
-    "ModDrafts/LuaExtension/mod/data/config/export/main/asset/assets.xml": "9e3a3debb22d8e61c6db59e7c4c776aa7d1d2f902c4bc10ddcb2974f06f3564b",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
-    "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": "0501421e53c4faeab0520aad9b581cd55568ae668a1970d513ecedeaed3c550a",
+    "ModDrafts/LuaExtension/README.md": "0cc26d2054ab7c2b551f90bbc94041a92a8d1c021084512661b5000b4d5a015f",
+    "ModDrafts/LuaExtension/example/data/config/export/main/asset/assets.xml": "8c6c05887a86976e4ca0f7e059b4e481dfdb9c6f058d79f09a1e146a983bf499",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": "8f49a12faa15b317b0adbfe1ffbb68b5754a79da656104f6d8c0cc8de924cb76",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": "1dc8189de1cee78cf6ff979a906b860820964b3dad94fc19d3c1cb04910018b3",
+    "ModDrafts/LuaExtension/lua/serp_luaext.lua": "187fb4d9cbc33275769def69c8c6ea218649979ece77489fbf7ea5a118c77308",
+    "ModDrafts/LuaExtension/mod/data/config/export/main/asset/assets.xml": "5fcb630565380574b2530a324c953c951db55e784af9f66114c74b4d6a7123e0",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/cmd/z1.lua": "92663a43aa8836cdf0b0a45285aa8f7b056c2a3a3e57e7be707fc86e21286566",
+    "ModDrafts/LuaExtension/out/cmd/z2.lua": "b9758a0df01d263388d079eea62ca7970356e1d932205120ccc36e65e8bda684",
     "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/serp_luaext.lua": "ea98baf09924896d90181b0e95f8c1d00ad58149c48a881a82c675a5714b2ae9",
     "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/data/config/export/main/asset/assets.xml": "aed0d9d9e752c2226f162f3b6e78dd031ce37f8c65e0dfbd416b025700914c62",
-    "ModDrafts/LuaExtension/test/test.lua": "c548844e2d11830ac3bbf014a87f8bd24c78b34784cac9795817369311ae077b",
-    "ModDrafts/UiExtensions/out/build/Testing/Temporary/LastTest.log": "3de27c8558fc3986b20e5eeb01d306fd9d12edf58127e07b1192dd4c438ac0d4",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_chinese.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_english.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_french.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_german.xml": "048d90ae9576e0d347ef1acdd41b37b833df14acaa75cfee805e1dc10aa7f288",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_italian.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_japanese.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_korean.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_polish.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_russian.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_spanish.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_taiwanese.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/config/export/main/asset/assets.xml": "2c04c415c90620cb3cc654fe21e12a475cad006216146ab1030542788cba4550",
-    "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/infotips/export.bin.xml": "d8cf814bef3b50a1090a6343e74e5ca5571d19d900606b56815f42ca1a54331d",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": "5fcb630565380574b2530a324c953c951db55e784af9f66114c74b4d6a7123e0",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": "543ed97fee5917acd31d428fdf20c3e124ce34b3dcb485628236df8aecb10021",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/scripts_serp/luaext.lua": "187fb4d9cbc33275769def69c8c6ea218649979ece77489fbf7ea5a118c77308",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/export/main/asset/assets.xml": "8c6c05887a86976e4ca0f7e059b4e481dfdb9c6f058d79f09a1e146a983bf499",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": "8f49a12faa15b317b0adbfe1ffbb68b5754a79da656104f6d8c0cc8de924cb76",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": "cd67e9107c66bd2f4769a6857e6defc0bb24ab9024459e8aaf6d846df1988dbe",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": "1dc8189de1cee78cf6ff979a906b860820964b3dad94fc19d3c1cb04910018b3",
+    "ModDrafts/LuaExtension/test/example.lua": "643cc9d60411115e830e4d808a59a5261b339a2b9eec4548af82a291e5f2f3e6",
+    "ModDrafts/LuaExtension/test/test.lua": "11d01d43a70d46ad0455b5857289c160e68549005f6b5dfe6bc75aa93eafc2d9",
+    "ModDrafts/LuaToolsNative/out/results-ingame.txt": "052c8d3ab554ecc876e2f0f957092f6c97f1ad630b13713eed82846961daa343",
+    "ModDrafts/RuinState/README.md": "40c535484e24003b4b9291524a59a9ae1bd7f16e510d74c88fdf7fd2f4d862ec",
+    "ModDrafts/RuinState/mod/Serp_DontTouchTest/serp_luaext.lua": "ea98baf09924896d90181b0e95f8c1d00ad58149c48a881a82c675a5714b2ae9",
+    "ModDrafts/RuinState/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": "cbf7dd96d194c96ef70bff5fcea0dda31294d024357612ebde244d341f535160",
+    "ModDrafts/SessionBuildMenu/out/combo/assets-keep.xml": "4a66ab62ce29db8a6c8503c1c5ba7444bfeb6df270d6d001cbc2f9198ca646f5",
+    "ModDrafts/SessionBuildMenu/out/combo/assets-ruin.xml": "cbf7dd96d194c96ef70bff5fcea0dda31294d024357612ebde244d341f535160",
+    "ModDrafts/TakeoverMultiplayer/README.md": "2089d09af309607d6eff9be64e7e346b59721924f2206f106257cb6fc9db66a7",
+    "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/serp_luaext.lua": "f59aeebe66697d1ac734e3394a2eb7ae3f94e26835c482875e6172a17f1d6b15",
+    "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": "bf6c618290cd406eb15192671793d328be03a96ed154cc0019f4e3cc0fc8032a",
+    "ModDrafts/TakeoverReplay/README.md": "dfd5dcd6d72e6c33d93a0bd5f947c141a78fa71b94b61f40419fb9d2c0e0adb6",
+    "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/serp_luaext.lua": "ea98baf09924896d90181b0e95f8c1d00ad58149c48a881a82c675a5714b2ae9",
+    "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/data/config/export/main/asset/assets.xml": "2fc26d11c836678ba33b8fccf31f59bab26ff029f29086bedf5c9a59a4b39a3b",
+    "ModDrafts/TakeoverReplay/out/serp_luaext.lua": "ea98baf09924896d90181b0e95f8c1d00ad58149c48a881a82c675a5714b2ae9",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_chinese.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_english.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_french.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_german.xml": "45ebac6bc739b1775ee89576541f4bf9cc8a8a82146ddcea2ddb75da4d5138a9",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_italian.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_japanese.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_korean.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_polish.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_russian.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_spanish.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/data/config/gui/texts_taiwanese.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/config/export/main/asset/assets.xml": "f2bde09f968f335409fc1846b80743f611720cba7c9446db014d4d7fda849e0c",
+    "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/infotips/export.bin.xml": "8a55fb0ea000b035efbb898a5f2cbbbe318723e374b4d8bd6bec7ee14b8a5e27",
     "Native/Documentation/reverse-engineering/enum-profile-comparison.md": "d742e8fbac4b4824125503ecffde749785a7bd66cddc88d96b56844d738a98e4",
-    "Native/NativeEnumExtensions/README.md": "153964ae889c647a7ad7954f4c9f0a7da73ad224a9606e61d5d1c25fa862fc1e",
-    "Native/NativeEnumExtensions/modding.md": "c5ba304da1e1092d84b6dcb0dfff7278068aff1237f5ae0f5ec09723d808448f",
+    "Native/Documentation/reverse-engineering/ui-extensions-20261230.md": "7a43faa67da3015e9424d8988926693813db8da555b96561a286c97cdf831717",
+    "Native/NativeEnumExtensions/README.md": "47e6a6fa13b944476a894a715986f7e8e6176adce85a2ba415d4569da141f6a6",
+    "Native/NativeEnumExtensions/modding.md": "ef4eed15a7eb0b13ba871fc2ab39e904a0ecdd59340c2d641b435d20ca5f218e",
     "Native/NativeEnumExtensions/region-forest-checks.md": "99c3b1e166613f514b0de182b9ab408737a6926edbf8af6881c19c3fb9e8b678",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_chinese.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_english.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_french.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_german.xml": "048d90ae9576e0d347ef1acdd41b37b833df14acaa75cfee805e1dc10aa7f288",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_italian.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_japanese.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_korean.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_polish.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_russian.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_spanish.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
-    "Native/NativeUiExtensions/mod/data/config/gui/texts_taiwanese.xml": "fb75a716453a5909f2dbc41339f5805b2c44528605ca240af2b094c9bcc58ff7",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_chinese.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_english.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_french.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_german.xml": "45ebac6bc739b1775ee89576541f4bf9cc8a8a82146ddcea2ddb75da4d5138a9",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_italian.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_japanese.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_korean.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_polish.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_russian.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_spanish.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
+    "Native/NativeUiExtensions/mod/data/config/gui/texts_taiwanese.xml": "9d87fa33a6b10e04e43ebc27a0e90aa86bd41dde09fe019102da49b8ac857276",
     "Native/Others/Bug Fixes Mods- vadim/release/1.2.0/[Fix] Community Bugfixes/data/config/export/main/asset/Quests.include.xml": "26284353e127fbd7b872ed163d089b05a60b8adb9e5b3f21fc8325b13d1c4674",
     "Native/Others/Bug Fixes Mods- vadim/release/1.2.0/[Fix] Community Bugfixes/shared/1_TextBugFixes/data/config/gui/texts_chinese.xml": "63e2b2219579df61d504d67ea173b8a7d5b9ce309a668b230a815e006a3e8eb5",
     "Native/Others/Bug Fixes Mods- vadim/release/1.2.0/[Fix] Community Bugfixes/shared/1_TextBugFixes/data/config/gui/texts_english.xml": "134839c8cc0af4beb75cbe21144546e27f209b1c7f1caa1aed6847e55217baa0",
@@ -3193,6 +3251,13 @@
       "mod_id": "LimitedPreferredProfits_Serp_sub",
       "incompatible_ids": []
     },
+    "Anno-1800-Mods/WorkInProgress-Mods/Scrollable Construction Tabs (Serp)/modinfo.json": {
+      "path": "Anno-1800-Mods/WorkInProgress-Mods/Scrollable Construction Tabs (Serp)/modinfo.json",
+      "mod_id": "Scrollable_Construction_Tabs_Serp",
+      "incompatible_ids": [
+        "spice_more_construction_tabs"
+      ]
+    },
     "Anno-1800-Mods/WorkInProgress-Mods/Specialised Islands (Serp)/modinfo.json": {
       "path": "Anno-1800-Mods/WorkInProgress-Mods/Specialised Islands (Serp)/modinfo.json",
       "mod_id": "Specialised_Islands_Serp",
@@ -3236,6 +3301,11 @@
     "Anno-1800-Mods/WorkInProgress-Mods/Tradeable Oil/modinfo.json": {
       "path": "Anno-1800-Mods/WorkInProgress-Mods/Tradeable Oil/modinfo.json",
       "mod_id": "TradeableOil_Serp",
+      "incompatible_ids": []
+    },
+    "Anno-1800-Mods/WorkInProgress-Mods/UI Merge (Serp)/modinfo.json": {
+      "path": "Anno-1800-Mods/WorkInProgress-Mods/UI Merge (Serp)/modinfo.json",
+      "mod_id": "zz_UI_Merge_Serp",
       "incompatible_ids": []
     },
     "Anno-1800-Mods/WorkInProgress-Mods/shared_DifficultySettings/modinfo.json": {
@@ -3758,6 +3828,11 @@
       "mod_id": "shared_ItemsetTooltip_Serp",
       "incompatible_ids": []
     },
+    "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json": {
+      "path": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+      "mod_id": "Serp_DontTouchTest",
+      "incompatible_ids": []
+    },
     "ModDrafts/EnumLab/C23/Serp_EnumC2Capital/modinfo.json": {
       "path": "ModDrafts/EnumLab/C23/Serp_EnumC2Capital/modinfo.json",
       "mod_id": "Serp_EnumC2Capital",
@@ -4255,6 +4330,21 @@
     },
     "ModDrafts/EnumLab/out/D123/third/stock-reload/Serp_D123/modinfo.json": {
       "path": "ModDrafts/EnumLab/out/D123/third/stock-reload/Serp_D123/modinfo.json",
+      "mod_id": "Serp_D123",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/Review14/stress116/Serp_D123/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/Review14/stress116/Serp_D123/modinfo.json",
+      "mod_id": "Serp_D123",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/Review14/stress20/Serp_D123/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/Review14/stress20/Serp_D123/modinfo.json",
+      "mod_id": "Serp_D123",
+      "incompatible_ids": []
+    },
+    "ModDrafts/EnumLab/out/Review14/stress50/Serp_D123/modinfo.json": {
+      "path": "ModDrafts/EnumLab/out/Review14/stress50/Serp_D123/modinfo.json",
       "mod_id": "Serp_D123",
       "incompatible_ids": []
     },
@@ -5178,6 +5268,11 @@
       "mod_id": "Serp_LuaBridgeTest",
       "incompatible_ids": []
     },
+    "ModDrafts/LuaExtension/example/modinfo.json": {
+      "path": "ModDrafts/LuaExtension/example/modinfo.json",
+      "mod_id": "Serp_LuaExtensionExample",
+      "incompatible_ids": []
+    },
     "ModDrafts/LuaExtension/mod/modinfo.json": {
       "path": "ModDrafts/LuaExtension/mod/modinfo.json",
       "mod_id": "Serp_LuaExtension",
@@ -5188,21 +5283,71 @@
       "mod_id": "Serp_LuaExtTest",
       "incompatible_ids": []
     },
-    "ModDrafts/ScrollableBuildTabs/mod/modinfo.json": {
-      "path": "ModDrafts/ScrollableBuildTabs/mod/modinfo.json",
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json": {
+      "path": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+      "mod_id": "Serp_LuaExtension",
+      "incompatible_ids": []
+    },
+    "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json": {
+      "path": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+      "mod_id": "Serp_LuaExtensionExample",
+      "incompatible_ids": []
+    },
+    "ModDrafts/LuaToolsNative/shared_LuaLight_Native/modinfo.json": {
+      "path": "ModDrafts/LuaToolsNative/shared_LuaLight_Native/modinfo.json",
+      "mod_id": "shared_LuaTools_Light_Native_Serp",
+      "incompatible_ids": []
+    },
+    "ModDrafts/LuaToolsNative/shared_LuaMedium_Native/modinfo.json": {
+      "path": "ModDrafts/LuaToolsNative/shared_LuaMedium_Native/modinfo.json",
+      "mod_id": "shared_LuaTools_Medium_Native_Serp",
+      "incompatible_ids": []
+    },
+    "ModDrafts/LuaToolsNative/shared_LuaUltra_Native/modinfo.json": {
+      "path": "ModDrafts/LuaToolsNative/shared_LuaUltra_Native/modinfo.json",
+      "mod_id": "shared_LuaTools_Ultra_Native_Serp",
+      "incompatible_ids": []
+    },
+    "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json": {
+      "path": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+      "mod_id": "Serp_DontTouchTest",
+      "incompatible_ids": []
+    },
+    "ModDrafts/ScrollableBuildTabs/Scrollable Construction Tabs (Serp)/modinfo.json": {
+      "path": "ModDrafts/ScrollableBuildTabs/Scrollable Construction Tabs (Serp)/modinfo.json",
       "mod_id": "Scrollable_Construction_Tabs_Serp",
       "incompatible_ids": [
         "spice_more_construction_tabs"
       ]
+    },
+    "ModDrafts/SessionBuildMenu/example/modinfo.json": {
+      "path": "ModDrafts/SessionBuildMenu/example/modinfo.json",
+      "mod_id": "SessionBuildMenuExample_Serp",
+      "incompatible_ids": []
     },
     "ModDrafts/SessionBuildMenu/out/release/SessionBuildMenu/modinfo.json": {
       "path": "ModDrafts/SessionBuildMenu/out/release/SessionBuildMenu/modinfo.json",
       "mod_id": "SessionBuildMenu_Serp",
       "incompatible_ids": []
     },
+    "ModDrafts/SessionBuildMenu/out/release/SessionBuildMenuExample_Serp/modinfo.json": {
+      "path": "ModDrafts/SessionBuildMenu/out/release/SessionBuildMenuExample_Serp/modinfo.json",
+      "mod_id": "SessionBuildMenuExample_Serp",
+      "incompatible_ids": []
+    },
     "ModDrafts/SessionBuildMenu/prototype/mod/modinfo.json": {
       "path": "ModDrafts/SessionBuildMenu/prototype/mod/modinfo.json",
       "mod_id": "SessionBuildMenu_Serp",
+      "incompatible_ids": []
+    },
+    "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json": {
+      "path": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+      "mod_id": "Serp_DontTouchTest",
+      "incompatible_ids": []
+    },
+    "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json": {
+      "path": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+      "mod_id": "Serp_TakeoverReplayTest",
       "incompatible_ids": []
     },
     "ModDrafts/UiExtensions/out/mod/NativeUiExtensions/modinfo.json": {
@@ -5215,9 +5360,19 @@
       "mod_id": "UiExtensionsTest_Serp",
       "incompatible_ids": []
     },
-    "ModDrafts/UiMerge/native/modinfo.json": {
-      "path": "ModDrafts/UiMerge/native/modinfo.json",
-      "mod_id": "zz_UI_Merge_Serp",
+    "ModDrafts/UiMerge/out/gametest/aa UI Test Copy/modinfo.json": {
+      "path": "ModDrafts/UiMerge/out/gametest/aa UI Test Copy/modinfo.json",
+      "mod_id": "AA_UI_Test_Copy",
+      "incompatible_ids": []
+    },
+    "ModDrafts/UiMerge/out/gametest/aa UI Test Scene 1/modinfo.json": {
+      "path": "ModDrafts/UiMerge/out/gametest/aa UI Test Scene 1/modinfo.json",
+      "mod_id": "AA_UI_Test_Scene_1",
+      "incompatible_ids": []
+    },
+    "ModDrafts/UiMerge/out/gametest/aa UI Test Scene 2/modinfo.json": {
+      "path": "ModDrafts/UiMerge/out/gametest/aa UI Test Scene 2/modinfo.json",
+      "mod_id": "AA_UI_Test_Scene_2",
       "incompatible_ids": []
     },
     "ModDrafts/UiMerge/out/gametest/aa UI Test Shift/modinfo.json": {
@@ -5228,6 +5383,21 @@
     "ModDrafts/UiMerge/out/gametest/aa UI Test Tabs/modinfo.json": {
       "path": "ModDrafts/UiMerge/out/gametest/aa UI Test Tabs/modinfo.json",
       "mod_id": "AA_UI_Test_Tabs",
+      "incompatible_ids": []
+    },
+    "ModDrafts/UiMerge/out/gametest/zy UI Test Hang/modinfo.json": {
+      "path": "ModDrafts/UiMerge/out/gametest/zy UI Test Hang/modinfo.json",
+      "mod_id": "ZY_UI_Test_Hang",
+      "incompatible_ids": []
+    },
+    "ModDrafts/UiMerge/out/gametest/zy UI Test Move/modinfo.json": {
+      "path": "ModDrafts/UiMerge/out/gametest/zy UI Test Move/modinfo.json",
+      "mod_id": "ZY_UI_Test_Move",
+      "incompatible_ids": []
+    },
+    "ModDrafts/UiMerge/out/gametest/zy UI Test Third/modinfo.json": {
+      "path": "ModDrafts/UiMerge/out/gametest/zy UI Test Third/modinfo.json",
+      "mod_id": "ZY_UI_Test_Third",
       "incompatible_ids": []
     },
     "ModDrafts/UiMerge/out/mod/zz UI Merge/modinfo.json": {
@@ -7176,6 +7346,12 @@
           2
         ]
       },
+      "Native/Documentation/reverse-engineering/ui-extensions-20261230.md": {
+        "mod": null,
+        "reference-or-comment": [
+          134
+        ]
+      },
       "Serp Modpack folder/Serp Modpack/Kaiserdom/data/config/export/main/asset/assets.xml": {
         "mod": "Serp Modpack folder/Serp Modpack/Kaiserdom/modinfo.json",
         "reference-or-comment": [
@@ -7346,12 +7522,6 @@
           10
         ]
       },
-      "ModDrafts/UiExtensions/out/build/Testing/Temporary/LastTest.log": {
-        "mod": null,
-        "reference-or-comment": [
-          26
-        ]
-      },
       "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/config/export/main/asset/assets.xml": {
         "mod": "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/modinfo.json",
         "reference-or-comment": [
@@ -7362,6 +7532,12 @@
         "mod": "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/modinfo.json",
         "reference-or-comment": [
           2
+        ]
+      },
+      "Native/Documentation/reverse-engineering/ui-extensions-20261230.md": {
+        "mod": null,
+        "reference-or-comment": [
+          134
         ]
       },
       "Serp Modpack folder/Serp Modpack/Kaiserdom/data/config/export/main/asset/assets.xml": {
@@ -175979,6 +176155,12 @@
           1
         ]
       },
+      "ModDrafts/LuaExtension/test/test.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          982
+        ]
+      },
       "Serp Modpack folder/Serp Modpack/P RewardDestroyPirate (Serp)/shared_LuaLight/data/config/export/main/asset/assets.xml": {
         "mod": "Serp Modpack folder/Serp Modpack/P RewardDestroyPirate (Serp)/shared_LuaLight/modinfo.json",
         "reference-or-comment": [
@@ -176709,6 +176891,12 @@
         "mod": "Anno-1800-Mods/YouKnowWhatYouDo-Mods/P PirateComebackFleetFix (Serp)/shared_PirateDefeatHelpers/shared_ObjectDummies/modinfo.json",
         "reference-or-comment": [
           1095
+        ]
+      },
+      "ModDrafts/LuaToolsNative/out/results-ingame.txt": {
+        "mod": null,
+        "reference-or-comment": [
+          684
         ]
       },
       "Serp Modpack folder/Serp Modpack/Attainments by Research (Serp)/shared_ObjectDummies/data/config/export/main/asset/assets.xml": {
@@ -202204,6 +202392,22 @@
         ]
       }
     },
+    "1500006167": {
+      "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/modinfo.json",
+        "asset-definition": [
+          12
+        ]
+      }
+    },
+    "1500006168": {
+      "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/UiExtensions/out/testmod/zz UI Extensions Test/modinfo.json",
+        "asset-definition": [
+          16
+        ]
+      }
+    },
     "1500009861": {
       "ModDrafts/EnumLab/out/C23/live/probe/NativeEnumExtensions/modding.md": {
         "mod": null,
@@ -203167,7 +203371,7 @@
         ]
       }
     },
-    "1500009980": {
+    "1500009960": {
       "ModDrafts/LuaExtension/README.md": {
         "mod": null,
         "reference-or-comment": [
@@ -203177,13 +203381,13 @@
       "ModDrafts/LuaExtension/lua/serp_luaext.lua": {
         "mod": null,
         "reference-or-comment": [
-          1639
+          895
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/export/main/asset/assets.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "reference-or-comment": [
-          7
+          77
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
@@ -203252,16 +203456,2329 @@
           5
         ]
       },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          77
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          5
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/scripts_serp/luaext.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          895
+        ]
+      },
+      "ModDrafts/LuaExtension/test/test.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          914,
+          915,
+          927,
+          950,
+          973
+        ]
+      }
+    },
+    "1500009961": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          9
+        ]
+      },
+      "ModDrafts/LuaExtension/test/test.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          920
+        ]
+      }
+    },
+    "1500009962": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          13
+        ]
+      }
+    },
+    "1500009963": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          17
+        ]
+      }
+    },
+    "1500009964": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      }
+    },
+    "1500009965": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      }
+    },
+    "1500009966": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      }
+    },
+    "1500009967": {
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          33
+        ]
+      }
+    },
+    "1500009968": {
+      "ModDrafts/LuaExtension/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/lua/serp_luaext.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          895
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "asset-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "asset-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/scripts_serp/luaext.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          895
+        ]
+      },
+      "ModDrafts/LuaExtension/test/test.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          932,
+          933
+        ]
+      }
+    },
+    "1500009971": {
+      "ModDrafts/LuaExtension/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          18
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          47
+        ]
+      },
+      "ModDrafts/LuaExtension/out/cmd/z1.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          3
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          4
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          47
+        ]
+      }
+    },
+    "1500009972": {
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          41
+        ]
+      }
+    },
+    "1500009973": {
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          46
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          12
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          46
+        ]
+      }
+    },
+    "1500009974": {
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          59
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          16
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          59
+        ]
+      }
+    },
+    "1500009975": {
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          75,
+          76
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          21
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          75,
+          76
+        ]
+      }
+    },
+    "1500009976": {
+      "ModDrafts/LuaExtension/example/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          124
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/cmd/z1.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          3
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          124
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          25
+        ]
+      }
+    },
+    "1500009977": {
+      "ModDrafts/LuaExtension/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          18
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          131
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          131
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          29
+        ]
+      }
+    },
+    "1500009980": {
+      "ModDrafts/DontTouch/mod/Serp_DontTouchTest/serp_luaext.lua": {
+        "mod": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+        "reference-or-comment": [
+          1639
+        ]
+      },
+      "ModDrafts/LuaExtension/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/lua/serp_luaext.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          1776
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "reference-or-comment": [
+          7
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
       "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/serp_luaext.lua": {
         "mod": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
         "reference-or-comment": [
           1639
         ]
       },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          7
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          37
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/scripts_serp/luaext.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          1776
+        ]
+      },
       "ModDrafts/LuaExtension/test/test.lua": {
         "mod": null,
         "reference-or-comment": [
-          622
+          653
+        ]
+      },
+      "ModDrafts/RuinState/mod/Serp_DontTouchTest/serp_luaext.lua": {
+        "mod": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+        "reference-or-comment": [
+          1639
+        ]
+      },
+      "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/serp_luaext.lua": {
+        "mod": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+        "reference-or-comment": [
+          1642
+        ]
+      },
+      "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/serp_luaext.lua": {
+        "mod": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+        "reference-or-comment": [
+          1639
+        ]
+      },
+      "ModDrafts/TakeoverReplay/out/serp_luaext.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          1639
         ]
       }
     },
@@ -203275,75 +205792,147 @@
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          9
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          8
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          41
         ]
       },
       "ModDrafts/LuaExtension/test/test.lua": {
         "mod": null,
         "reference-or-comment": [
-          622,
-          623,
-          625
+          653,
+          654,
+          656
         ]
       }
     },
@@ -203357,67 +205946,139 @@
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          13
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          11
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          45
         ]
       }
     },
@@ -203431,73 +206092,145 @@
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          17
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          22
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          49
         ]
       },
       "ModDrafts/LuaExtension/test/test.lua": {
         "mod": null,
         "reference-or-comment": [
-          622
+          653
         ]
       }
     },
@@ -203517,71 +206250,547 @@
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_chinese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_english.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_french.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_german.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_italian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_japanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_korean.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_polish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_russian.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_spanish.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
         ]
       },
       "ModDrafts/LuaExtension/mod/data/config/gui/texts_taiwanese.xml": {
         "mod": "ModDrafts/LuaExtension/mod/modinfo.json",
         "text-definition": [
-          21
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "reference-or-comment": [
+          33
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+        "text-definition": [
+          53
+        ]
+      }
+    },
+    "1500009985": {
+      "ModDrafts/LuaExtension/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          18
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "asset-definition": [
+          68
+        ],
+        "reference-or-comment": [
+          81
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          17,
+          75
+        ]
+      },
+      "ModDrafts/LuaExtension/out/cmd/z1.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          3
+        ]
+      },
+      "ModDrafts/LuaExtension/out/cmd/z2.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          2
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "asset-definition": [
+          68
+        ],
+        "reference-or-comment": [
+          81
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          34
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          17,
+          75
+        ]
+      },
+      "ModDrafts/LuaExtension/test/example.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          34
+        ]
+      }
+    },
+    "1500009986": {
+      "ModDrafts/LuaExtension/example/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "asset-definition": [
+          94
+        ],
+        "reference-or-comment": [
+          108
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "reference-or-comment": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/out/cmd/z1.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          3
+        ]
+      },
+      "ModDrafts/LuaExtension/out/cmd/z2.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          2
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "asset-definition": [
+          94
+        ],
+        "reference-or-comment": [
+          108
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_chinese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_english.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_french.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_german.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_italian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_japanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_korean.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_polish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_russian.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_spanish.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/gui/texts_taiwanese.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "text-definition": [
+          38
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/scripts_serp/luaext_example.lua": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "reference-or-comment": [
+          17
+        ]
+      },
+      "ModDrafts/LuaExtension/test/example.lua": {
+        "mod": null,
+        "reference-or-comment": [
+          37
+        ]
+      }
+    },
+    "1500009987": {
+      "ModDrafts/LuaExtension/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          18
+        ]
+      },
+      "ModDrafts/LuaExtension/example/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/example/modinfo.json",
+        "asset-definition": [
+          11
+        ]
+      },
+      "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+        "asset-definition": [
+          11
         ]
       }
     },
     "1500009990": {
+      "ModDrafts/DontTouch/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          26
+        ]
+      },
+      "ModDrafts/DontTouch/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+        "asset-definition": [
+          8
+        ]
+      },
       "ModDrafts/LuaBridge/README.md": {
         "mod": null,
         "reference-or-comment": [
@@ -203599,11 +206808,119 @@
         "asset-definition": [
           8
         ]
+      },
+      "ModDrafts/RuinState/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          16
+        ]
+      },
+      "ModDrafts/RuinState/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+        "asset-definition": [
+          8
+        ]
+      },
+      "ModDrafts/SessionBuildMenu/out/combo/assets-keep.xml": {
+        "mod": null,
+        "asset-definition": [
+          8
+        ]
+      },
+      "ModDrafts/SessionBuildMenu/out/combo/assets-ruin.xml": {
+        "mod": null,
+        "asset-definition": [
+          8
+        ]
+      },
+      "ModDrafts/TakeoverMultiplayer/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          17
+        ]
+      },
+      "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+        "asset-definition": [
+          8
+        ]
+      },
+      "ModDrafts/TakeoverReplay/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          24
+        ]
+      },
+      "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+        "asset-definition": [
+          8
+        ]
       }
     },
     "1500009991": {
+      "ModDrafts/DontTouch/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          26
+        ]
+      },
+      "ModDrafts/DontTouch/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+        "asset-definition": [
+          43
+        ]
+      },
       "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/data/config/export/main/asset/assets.xml": {
         "mod": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
+        "asset-definition": [
+          43
+        ]
+      },
+      "ModDrafts/RuinState/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          16
+        ]
+      },
+      "ModDrafts/RuinState/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+        "asset-definition": [
+          43
+        ]
+      },
+      "ModDrafts/SessionBuildMenu/out/combo/assets-keep.xml": {
+        "mod": null,
+        "asset-definition": [
+          43
+        ]
+      },
+      "ModDrafts/SessionBuildMenu/out/combo/assets-ruin.xml": {
+        "mod": null,
+        "asset-definition": [
+          43
+        ]
+      },
+      "ModDrafts/TakeoverMultiplayer/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          17
+        ]
+      },
+      "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+        "asset-definition": [
+          43
+        ]
+      },
+      "ModDrafts/TakeoverReplay/README.md": {
+        "mod": null,
+        "reference-or-comment": [
+          24
+        ]
+      },
+      "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/data/config/export/main/asset/assets.xml": {
+        "mod": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
         "asset-definition": [
           43
         ]
@@ -235496,6 +238813,50 @@
       ]
     },
     {
+      "left": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/LuaBridge/Serp_LuaBridgeTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990
+      ]
+    },
+    {
+      "left": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "same-ModID",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "same-ModID",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/DontTouch/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
       "left": "ModDrafts/EnumLab/out/accept-c1/mods/Serp_EnumB2Mod4/modinfo.json",
       "right": "ModDrafts/EnumLab/out/fixed-b2-fixture/Serp_EnumB2Mod4/modinfo.json",
       "status": "same-ModID",
@@ -237235,6 +240596,102 @@
       "status": "review-required",
       "guids": [
         1500009990
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaBridge/Serp_LuaBridgeTest/modinfo.json",
+      "right": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaBridge/Serp_LuaBridgeTest/modinfo.json",
+      "right": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaBridge/Serp_LuaBridgeTest/modinfo.json",
+      "right": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaExtension/example/modinfo.json",
+      "right": "ModDrafts/LuaExtension/out/release/Serp_LuaExtensionExample/modinfo.json",
+      "status": "same-ModID",
+      "guids": [
+        1500009985,
+        1500009986,
+        1500009987
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaExtension/mod/modinfo.json",
+      "right": "ModDrafts/LuaExtension/out/release/Serp_LuaExtension/modinfo.json",
+      "status": "same-ModID",
+      "guids": [
+        1500009968
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
+      "right": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
+      "right": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/LuaExtension/out/mod/Serp_LuaExtTest/modinfo.json",
+      "right": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+      "status": "same-ModID",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/RuinState/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
+      ]
+    },
+    {
+      "left": "ModDrafts/TakeoverMultiplayer/mod/Serp_DontTouchTest/modinfo.json",
+      "right": "ModDrafts/TakeoverReplay/mod/Serp_TakeoverReplayTest/modinfo.json",
+      "status": "review-required",
+      "guids": [
+        1500009990,
+        1500009991
       ]
     },
     {

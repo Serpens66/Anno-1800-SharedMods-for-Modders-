@@ -4,7 +4,7 @@ Snapshot: 2026-12-30. Reserved interval: **1500000000-1500010000, inclusive** (1
 
 Source: Serp's explicit allocation instruction and a structural scan of the local workspace. Evidence: source inventory only; no game, loader or Vanilla semantic audit. Allocate from this reservation only when the current user is Serp. Other users should follow the [allocation rules](../foundations/identifiers-and-tools.md#asset-guids-and-independent-namespaces) for their own registered range.
 
-Scanned 23026 text files; **3279 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24125 same ModID, 176 declared incompatible, 216 require review.
+Scanned 23427 text files; **3300 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24135 same ModID, 176 declared incompatible, 234 require review.
 
 ## Allocation workflow
 
@@ -37,7 +37,12 @@ Grouped by ModID here; exact folder pairs remain in the JSON. These are review c
 | Honor_Serp / InfluenceBuffsByResearch_Serp | 1500000129, 1500000200, 1500000202-1500000203 |
 | PirateDemand_Serp / Sabotage_Serp | 1500001736-1500001739, 1500001741-1500001753 |
 | Sabotage_Serp / shared_Targets_Serp | 1500001479 |
+| Serp_DontTouchTest / Serp_LuaBridgeTest | 1500009990 |
+| Serp_DontTouchTest / Serp_LuaExtTest | 1500009990-1500009991 |
+| Serp_DontTouchTest / Serp_TakeoverReplayTest | 1500009990-1500009991 |
 | Serp_LuaBridgeTest / Serp_LuaExtTest | 1500009990 |
+| Serp_LuaBridgeTest / Serp_TakeoverReplayTest | 1500009990 |
+| Serp_LuaExtTest / Serp_TakeoverReplayTest | 1500009990-1500009991 |
 | shared_EventOnGameLoaded_Serp / shared_LuaTools_Medium_Serp | 1500004531, 1500004636 |
 | shared_LuaCoopCounterRes_Serp / shared_LuaTools_Medium_Serp | 1500004521 |
 
@@ -3302,6 +3307,8 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006164 | 0 / 22 | NativeUiExtensions_Serp |
 | 1500006165 | 0 / 22 | NativeUiExtensions_Serp |
 | 1500006166 | 1 / 0 | UiExtensionsTest_Serp |
+| 1500006167 | 1 / 0 | UiExtensionsTest_Serp |
+| 1500006168 | 1 / 0 | UiExtensionsTest_Serp |
 | 1500009861 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009862 | 4 / 0 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009863 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
@@ -3312,13 +3319,32 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500009892 | 2 / 0 | Serp_EnumC1Quest, unassigned |
 | 1500009893 | 2 / 0 | Serp_EnumC1Quest, unassigned |
 | 1500009894 | 0 / 0 | unassigned |
-| 1500009980 | 0 / 11 | Serp_LuaExtension |
-| 1500009981 | 0 / 11 | Serp_LuaExtension |
-| 1500009982 | 0 / 11 | Serp_LuaExtension |
-| 1500009983 | 0 / 11 | Serp_LuaExtension |
-| 1500009984 | 0 / 11 | Serp_LuaExtension |
-| 1500009990 | 2 / 0 | Serp_LuaBridgeTest, Serp_LuaExtTest |
-| 1500009991 | 1 / 0 | Serp_LuaExtTest |
+| 1500009960 | 0 / 22 | Serp_LuaExtension |
+| 1500009961 | 0 / 22 | Serp_LuaExtension |
+| 1500009962 | 0 / 22 | Serp_LuaExtension |
+| 1500009963 | 0 / 22 | Serp_LuaExtension |
+| 1500009964 | 0 / 22 | Serp_LuaExtension |
+| 1500009965 | 0 / 22 | Serp_LuaExtension |
+| 1500009966 | 0 / 22 | Serp_LuaExtension |
+| 1500009967 | 0 / 22 | Serp_LuaExtension |
+| 1500009968 | 2 / 0 | Serp_LuaExtension |
+| 1500009971 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009972 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009973 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009974 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009975 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009976 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009977 | 0 / 22 | Serp_LuaExtensionExample |
+| 1500009980 | 0 / 22 | Serp_LuaExtension |
+| 1500009981 | 0 / 22 | Serp_LuaExtension |
+| 1500009982 | 0 / 22 | Serp_LuaExtension |
+| 1500009983 | 0 / 22 | Serp_LuaExtension |
+| 1500009984 | 0 / 22 | Serp_LuaExtension |
+| 1500009985 | 2 / 22 | Serp_LuaExtensionExample |
+| 1500009986 | 2 / 22 | Serp_LuaExtensionExample |
+| 1500009987 | 2 / 0 | Serp_LuaExtensionExample |
+| 1500009990 | 8 / 0 | Serp_DontTouchTest, Serp_LuaBridgeTest, Serp_LuaExtTest, Serp_TakeoverReplayTest, unassigned |
+| 1500009991 | 7 / 0 | Serp_DontTouchTest, Serp_LuaExtTest, Serp_TakeoverReplayTest, unassigned |
 | 1500009992 | 1 / 0 | Serp_LuaExtTest |
 | 1500009993 | 1 / 0 | Serp_LuaExtTest |
 | 1500009994 | 1 / 0 | Serp_LuaExtTest |
