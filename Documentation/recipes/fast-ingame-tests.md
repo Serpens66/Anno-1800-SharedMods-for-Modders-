@@ -103,6 +103,8 @@ Used on Ubisoft on 30.12.2026 with identical mods. Equal checksums say nothing a
 - Text commands through the text source manager had no effect on item containers and research. The direct `ts` call worked.
 - A cheat can bypass the code under test. State in the result which part was reached by a cheat.
 - In multiplayer, assume that a cheat desyncs until shown otherwise.
+- The unmodified game can desync when an AI builds a house, already behind the finished loading screen. One desync therefore does not prove a fault in the mod. Compare the reports of both computers first: [Desync when an AI builds a residence](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reverse-engineering/residence-path-desync-20261230.md) (30.12.2026).
+- If the game vanishes without a message, look for `UplayCrashReporter.exe` in `logs/overlay_log.txt` of Ubisoft Connect. Its start marks a crash, even without a dump file (30.12.2026).
 - Short texts at the cursor vanish within two seconds. Take the screenshot right after the click.
 - The main menu can ignore the first click on "Load". Check the screen before the next click. A click meant for the profile list can open the mod browser, which shrinks the game window until the next start.
 - A hidden game window can report itself without display scaling, for example 704 by 382 instead of 1584 by 861. The capture then shows only the upper left part, and clicks need divided coordinates. Compare the capture size before clicking.
