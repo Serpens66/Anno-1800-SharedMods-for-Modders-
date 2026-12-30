@@ -1,10 +1,10 @@
 # Serp workspace GUID register
 
-Snapshot: 2026-12-25. Reserved interval: **1500000000-1500010000, inclusive** (10,001 IDs).
+Snapshot: 2026-12-30. Reserved interval: **1500000000-1500010000, inclusive** (10,001 IDs).
 
 Source: Serp's explicit allocation instruction and a structural scan of the local workspace. Evidence: source inventory only; no game, loader or Vanilla semantic audit. Allocate from this reservation only when the current user is Serp. Other users should follow the [allocation rules](../foundations/identifiers-and-tools.md#asset-guids-and-independent-namespaces) for their own registered range.
 
-The original scan covered 15515 text files. The 2026-12-29 update adds only the nine new EnumLab IDs and their sources. The combined register has **3271 distinct IDs conservatively blocked**. Asset-definition owner pairs: 23555 same ModID, 173 declared incompatible, 168 require review.
+Scanned 23026 text files; **3279 distinct IDs conservatively blocked**. Asset-definition owner pairs: 24125 same ModID, 176 declared incompatible, 216 require review.
 
 ## Allocation workflow
 
@@ -2159,7 +2159,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500004528 | 28 / 0 | shared_NatureParticipant_Serp |
 | 1500004529 | 28 / 0 | shared_NatureParticipant_Serp |
 | 1500004530 | 9 / 0 | shared_OncePerSessionPerSaveLoad_Serp |
-| 1500004531 | 20 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
+| 1500004531 | 32 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
 | 1500004532 | 9 / 0 | PirateDefeatHelpers_Serp |
 | 1500004533 | 9 / 0 | PirateDefeatHelpers_Serp |
 | 1500004535 | 1 / 11 | PirateDemand_Serp |
@@ -2250,7 +2250,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500004633 | 1 / 0 | shared_LuaTools_Ultra_Serp |
 | 1500004634 | 1 / 0 | shared_LuaTools_Ultra_Serp |
 | 1500004635 | 1 / 0 | shared_LuaTools_Ultra_Serp |
-| 1500004636 | 20 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
+| 1500004636 | 32 / 0 | shared_EventOnGameLoaded_Serp, shared_LuaTools_Medium_Serp |
 | 1500004637 | 1 / 1 | Disasters_Serp |
 | 1500004638 | 1 / 0 | Disasters_Serp |
 | 1500004639 | 1 / 0 | Disasters_Serp |
@@ -3295,15 +3295,23 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500006146 | 1 / 0 | CheatKeybinds_Serp |
 | 1500006147 | 0 / 0 | CheatKeybinds_Serp |
 | 1500006149 | 0 / 0 | CheatKeybinds_Serp |
-| 1500009861 | 3 / 6 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
-| 1500009862 | 3 / 0 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
-| 1500009863 | 3 / 6 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500006160 | 0 / 22 | NativeUiExtensions_Serp |
+| 1500006161 | 0 / 22 | NativeUiExtensions_Serp |
+| 1500006162 | 0 / 22 | NativeUiExtensions_Serp |
+| 1500006163 | 0 / 22 | NativeUiExtensions_Serp |
+| 1500006164 | 0 / 22 | NativeUiExtensions_Serp |
+| 1500006165 | 0 / 22 | NativeUiExtensions_Serp |
+| 1500006166 | 1 / 0 | UiExtensionsTest_Serp |
+| 1500009861 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500009862 | 4 / 0 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500009863 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009880 | 1 / 0 | Serp_EnumB4Profiles |
 | 1500009881 | 1 / 0 | Serp_EnumB4Profiles |
-| 1500009890 | 1 / 0 | Serp_EnumC1Quest |
-| 1500009891 | 1 / 0 | Serp_EnumC1Quest |
-| 1500009892 | 1 / 0 | Serp_EnumC1Quest |
-| 1500009893 | 1 / 0 | Serp_EnumC1Quest |
+| 1500009890 | 2 / 0 | Serp_EnumC1Quest, unassigned |
+| 1500009891 | 3 / 0 | Serp_EnumC1Quest, unassigned |
+| 1500009892 | 2 / 0 | Serp_EnumC1Quest, unassigned |
+| 1500009893 | 2 / 0 | Serp_EnumC1Quest, unassigned |
+| 1500009894 | 0 / 0 | unassigned |
 | 1500009980 | 0 / 11 | Serp_LuaExtension |
 | 1500009981 | 0 / 11 | Serp_LuaExtension |
 | 1500009982 | 0 / 11 | Serp_LuaExtension |

@@ -46,7 +46,9 @@ The receipt records hashes, complete-decoding status, re-encoding comparisons, n
     <mod folder>/modinfo.json
     <mod folder>/data/ui/studio/generated/<existing scene name or widget UUID>
 
-New widget references, resources and metadata must all be included. Follow the [ordinary 1800 overlay/loading rules](../foundations/structure-and-loading.md); the reviewed historical 1800 external-file loader also reads unpatched resource replacements from their mod disk paths. This establishes the intended packaging route, not an independently verified runtime acceptance of every newly encoded Phoenix file.
+New widget references, resources and metadata must all be included. Follow the [ordinary 1800 overlay/loading rules](../foundations/structure-and-loading.md); the reviewed historical 1800 external-file loader also reads unpatched resource replacements from their mod disk paths. This establishes the intended packaging route, not an independently verified runtime acceptance of every newly encoded Phoenix file. One replaced widget and one new widget file were displayed correctly in a single-player test on Ubisoft 34203 (2026-12-30).
+
+A new widget made by copying a shipped one needs **new GUIDs for every inner object**, not only a new file name. With the copied GUIDs the game hung before the title screen, without a log entry. Toolbox's `phoenixedit.clone_object` with a `salt` assigns new ones. Details: [scene loader wait](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reverse-engineering/modloader-ui-files-20261230.md).
 
 The recipient of a **plain UI-resource mod** needs Anno 1800 with its normal mod support and any dependencies explicitly shipped/declared by that mod. They do not need Toolbox, Python, `.venv`, ffmpeg, texconv or a development hook DLL. A separate mod feature that introduces a genuine runtime dependency must document it separately. Toolbox's optional Live Link/game-dump integration is for **Anno 117**, not a prerequisite for a normal 1800 UI mod.
 
@@ -57,6 +59,12 @@ UI output is a **whole binary file replacement**, not an XML merge patch for ind
 `UiDoc` checks its decoder/writer against the original bytes and warns about nonexact files. The upstream guide reports only about **93% of 1800 files** round-trip byte-identically; this is an author report, not a local full-game scan. An unedited document retains original bytes; an edited document uses the binary writer.
 
 The format checks and successful earlier startup/indexing of 4,461 scenes/widgets do not establish edited-file loading, appearance, click behavior, save safety or multiplayer behavior. Upstream explicitly says UI-editor changes have not been loaded by a game; its separate codec experiment is not that test. Before distributing a particular UI, inspect its consumers/references and test the built mod in game.
+
+**Codec check on 2026-12-30:** with Toolbox v0.7.0, all 4,112 scene and widget files read from `data20.rda` to `data29.rda` were rewritten byte for byte. The older 93% figure above no longer describes these files. This does not show that the game accepts an edited file.
+
+Visible elements carry their own GUIDs, so an offline three-way merge against the original file can combine changes to different elements or fields. Bindings are linked by list index, so new ones need renumbering. All index fields point into the binding endpoint pool or, for `DataProviderIndex`, into the data provider pool. An unpublished local module applies these rules at game start. Offline it combined random edits of 4440 scenes and widgets without a broken reference. No merged file was tested in the game.
+
+**Construction menu tabs (file inspection on 2026-12-30, not game-tested):** `ConstrBarTabList` in widget `eff2372a-9b6d-44c8-8b18-fb143d7f338f` is a horizontal list of type `0871ad3b-b993-4f99-9539-1f273a73592c` with `VisibleItemCount` 100. That type also declares `FirstVisibleIndex`, `ScrollInfo` and `DisableMouseScrolling`. Each tab is 128 units wide and Vanilla defines at most seven per region category list (`ConstructionMenu` 25000035). In 1800 files, binding constants are custom properties with accessibility 3 and own properties are addressed as a path on the widget itself; the Toolbox helpers for Anno 117 constants do not fit these layouts.
 
 ## Replacement granularity and possible editor improvements
 
@@ -78,7 +86,7 @@ Possible **editor improvements**, not implemented or authorized as a source rewr
 - Record semantic changes by instance UUID plus field/property path, with source hashes/original-value preconditions and conflict detection.
 - Combine several compatible change sets during a build, then encode one shared output binary. This can help a combined project or compatibility mod.
 
-An editor-side change-set format alone cannot make separately installed ordinary binary-replacement mods merge on an end user's machine. That needs a common composition/build step or a Phoenix-aware loader extension. A binary diff also needs an applicator. No loader extension or editor implementation was made here.
+An editor-side change-set format alone cannot make separately installed ordinary binary-replacement mods merge on an end user's machine. That needs a common composition/build step or a Phoenix-aware loader extension. A binary diff also needs an applicator. Whole-file registration and a workable moment for such an extension are described in the native audit [UI files in the loader pass](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reverse-engineering/modloader-ui-files-20261230.md) (local file, not yet published on 2026-12-30).
 
 ## Button behavior and multiplayer boundary
 

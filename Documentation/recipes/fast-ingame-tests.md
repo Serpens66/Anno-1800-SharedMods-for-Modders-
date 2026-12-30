@@ -91,3 +91,8 @@ The island tooltip can identify a festival by its **first effect**. In the local
 - Text commands through the text source manager had no effect on item containers and research. The direct `ts` call worked.
 - A cheat can bypass the code under test. State in the result which part was reached by a cheat.
 - In multiplayer, assume that a cheat desyncs until shown otherwise.
+- Short texts at the cursor vanish within two seconds. Take the screenshot right after the click.
+- The main menu can ignore the first click on "Load". Check the screen before the next click. A click meant for the profile list can open the mod browser, which shrinks the game window until the next start.
+- A hidden game window can report itself without display scaling, for example 704 by 382 instead of 1584 by 861. The capture then shows only the upper left part, and clicks need divided coordinates. Compare the capture size before clicking.
+- To see what AI players build, start a new custom game with the map revealed and click the opponent's colour on the minimap. After 45 seconds at the fastest speed a village with roads stood there (30.12.2026).
+- Ubisoft Connect can bring back old test profiles from the cloud at the first start. Compare the account folder with a backup afterwards.

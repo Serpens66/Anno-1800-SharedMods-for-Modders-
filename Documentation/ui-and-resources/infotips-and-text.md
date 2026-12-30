@@ -89,9 +89,14 @@ This shape is present in vanilla tooltip 500934. Do not flatten nested wrappers 
 
 The loader's FileDB serializer updates **existing** `ChildCount` nodes and export counts. It does not create a missing count. The guide reports types 7 and 8 require one; preserve a count from a traced native container when adding children. The serializer uses the maximum of the applicable sibling InfoElement/VisibilityElement counts, not a recursive descendant total.
 
-The native layout `132172` also contains `WarningType/WarningType=1` once; the other nonempty warnings in this export use 2. The guide reports red highlighting for 2. The visual meaning of 1 was not verified.
+The native layout `132172` also contains `WarningType/WarningType=1` once; the other nonempty warnings in this export use 2. The guide reports red highlighting for 2. The native enum names these values Warning (1) and Error (2). In the PC templates, 1 shows a separate warning icon without the background used by 2. This was read from the UI files, not tested in game.
 
 ## Observed value comparisons
+
+**Native check, 2026-12-30:** the operators, result types, defaults and AND/OR rules below are confirmed in the executable. The [native InfoTip contract](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reverse-engineering/infotip-layouts-20261230.md) owns the details, including field lists for every element type. Two consequences matter for patches:
+
+- Numeric text compared as ResultType 0 is inverted (`0` counts as true). Use ResultType 1 for numbers.
+- Insert new regular layouts beside an existing regular layout. The game separates regular layouts from templates by file position, and the loader does not reorder them.
 
 | Field | Guide / notebook interpretation |
 | --- | --- |
@@ -113,22 +118,22 @@ These meanings are observed format behavior, not an official complete UI specifi
 
 | Type | Reported purpose / restriction |
 | --- | --- |
-| 1 | Bright bold header, wrapping; vertically centered icon |
+| 1 | Bright bold header, wrapping; vertically centered icon; Value is ignored by the PC interface |
 | 2 | Header with extra lower spacing and possible SubText |
 | 3 | Bright wrapping text/value; no icon |
 | 4 | Icon/text/value attribute row; does not wrap long text |
 | 5 | Dark grey descriptive text; no icon/value |
 | 6 | Separator, optionally text; intermittent rendering reported |
-| 7 | Container with same-level Source, iteration contexts |
-| 8 | Container with Sources on child levels |
+| 7 | Loop: repeats its children Source times and supplies `#index0#` |
+| 8 | Plain group; optional ShowDelayed |
 | 9 | Single-line UI/infolayer hint; no icon |
-| 10 | Cost-row container with Source/Columns; guide reports Columns always renders two |
+| 10 | Cost-row container with Source/Columns; the PC interface always uses two columns and ignores Columns, only the console interface reads it |
 | 11 | Cost/material/permit/upgrade row |
-| 12, 13 | Containers; purpose incompletely known |
+| 12, 13 | Tab list and tab (IconGUID); tabs appear in the console UI, otherwise plain groups |
 | 14 | Medium-grey action help; does not grow tooltip to fit |
-| 15 | No established behavior |
+| 15 | Centered separator with Text |
 | 16 | Category tooltip, requires Headline in the guide |
-| 17 | Dark descriptive text without automatic size adaptation |
+| 17 | Category headline; reported as dark text without automatic size adaptation |
 | 18 | Italic item/buff flavor text |
 | 19 | Template inclusion / effect listing via TemplateGUID |
 
@@ -138,7 +143,7 @@ For types with unknown behavior, copy and audit a matching native use instead of
 
 `[RefGuid]` identifies the referenced asset in a tooltip context. `[Selection Object ...]` reads the current selection; it may show information about a previously selected building while hovering a menu icon. `[Selection Picked ...]` is reported to follow a hovered object. `[StaticData ...]` can serve asset/menu contexts, with a narrower API.
 
-Do not substitute `[MetaObjects SessionGameObject([RefOid]) ...]` for Selection without checking the receiving context. The guide reports that checking the bare Walking property through SessionGameObject always fails, whereas a deeper value such as `Walking BaseSpeedWithUpgrades` can work.
+Do not substitute `[MetaObjects SessionGameObject([RefOid]) ...]` for Selection without checking the receiving context. The guide reports that checking the bare Walking property through SessionGameObject always fails, whereas a deeper value such as `Walking BaseSpeedWithUpgrades` can work. The game code confirms this: SessionGameObject marks object results differently from Selection, and conditions accept only the Selection kind as true. End the path at a value.
 
 A bare property expression is not a normally invertible Boolean. In Serp's tests, `[Selection Object Hacienda]` is true when the property exists and false when absent **regardless of the expected Boolean**. Missing properties can also make deeper comparisons fail rather than evaluate as zero. A complementary branch needs a different positively established check.
 

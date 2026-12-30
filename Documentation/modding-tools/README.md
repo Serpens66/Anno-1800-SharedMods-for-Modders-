@@ -78,7 +78,7 @@ The inspected [CLI dispatcher](https://github.com/SunnyM00n/anno-toolbox/blob/ed
 
 ### Keep up with fixes
 
-The locally added **`update.bat`** lives in the clone root. Double-click it, or run `& .\update.bat /nopause` from PowerShell. It locates Git for Windows, requires this upstream's `main` branch, rejects tracked modifications and local commits, fetches `origin` and applies only a fast-forward. On a network error, local edit or diverging history it stops; it does not reset, stash or resolve conflicts. Untracked files are retained; Git refuses a merge that would overwrite one. The helper itself is excluded only through `.git/info/exclude`, without changing upstream files.
+The locally added **`update.bat`** lives in the clone root. Double-click it, or run `& .\update.bat /nopause` from PowerShell. It locates Git for Windows, requires this upstream's `main` branch, rejects tracked modifications and local commits, fetches `origin` and applies only a fast-forward. If upstream rewrote its published history (as before v0.7.0) and the fetch reflog shows that the checkout has no local commits, it keeps the old state as a `backup/upstream-<commit>` branch and switches to the new history. On a network error, local edit or local commits it stops; it does not reset, stash or resolve conflicts. Untracked files are retained; Git refuses a merge that would overwrite one. The helper itself is excluded only through `.git/info/exclude`, without changing upstream files.
 
 Close running Toolbox windows before updating. An editable Python install uses the updated source; if dependencies/package metadata changed, rerun:
 

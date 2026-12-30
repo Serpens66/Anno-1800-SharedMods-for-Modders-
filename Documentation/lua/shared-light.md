@@ -121,7 +121,7 @@ Do not reuse these channels for independent protocols. CompanyName is the local 
 
 HasProperty's comments list unsupported properties even on a flagship: Standard, Object, Text, Drifting, MinimapToken, Cost, Craftable, Locked, ExpeditionAttribute, Stance, WorldMapSound and SoundEmitterCommandBarks. An exposed facade is not proof of native property presence. A fallback such as `nil ~= 0` can also give a misleading true result for an invalid object.
 
-The export also supplies PIDs, ShipNameGUIDs, Languages, DiplomacyState, UITypeState and PropertiesStringToID. These are local observed catalogs. Property IDs, GUIType and UI event-state numbers must not be confused. UITypeState is explicitly incomplete. In particular, the returned UI event numbers are not promised to match dataset GUIType.
+The export also supplies PIDs, ShipNameGUIDs, Languages, DiplomacyState, UITypeState and PropertiesStringToID. These are local observed catalogs. Before version 1.011, 55 PropertiesStringToID numbers from 396 to 450 were wrong (SeasonFeature, Season and SeasonPool stood at the end of that block instead of the start). All 926 entries now match the native factory inventory `Native/Documentation/reference/enum-toolone-property-selectors-20261215.json` [public](https://github.com/Serpens66/Anno-1800-NativeModBase/blob/main/Documentation/reference/enum-toolone-property-selectors-20261215.json). Checked statically, not in the game. Property IDs, GUIType and UI event-state numbers must not be confused. UITypeState is explicitly incomplete. In particular, the returned UI event numbers are not promised to match dataset GUIType.
 
 ## Source defects: do not assume intended behavior
 
