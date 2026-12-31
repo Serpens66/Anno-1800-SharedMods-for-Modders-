@@ -103,7 +103,7 @@ To open the delete dialog in a hidden test window, click a ship so that its pane
 
 Give test profiles a recognizable name and delete them when the test is finished. Delete them in the game, main menu, Load, then the bin on the profile card. This also removed the cloud copy. A folder deleted in Explorer can come back from the cloud.
 
-- The profile list reopens on the page that was open last. Check the page and the name on the card in a fresh screenshot before every deletion.
+- The profile list reopens on the page that was open last. The profile played last moves to the front, so a test profile seen on the last page before is the first card afterwards. Check the page and the name on the card in a fresh screenshot before every deletion.
 - A click on the card itself loads the profile. The bin is in the upper right corner of the card.
 - Do not delete a profile in the same run in which it was loaded. On exit the game wrote a new `Session Backup.a7s` for it, also to the cloud folder. Deleting it after a restart worked (30.12.2026).
 - The bin only appears on the card under the pointer. The remaining cards move up after a deletion.
