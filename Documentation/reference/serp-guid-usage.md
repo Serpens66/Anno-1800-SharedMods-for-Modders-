@@ -3423,6 +3423,7 @@ Every row is blocked for fresh allocation. Owners below are ModIDs; `unassigned`
 | 1500009861 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009862 | 4 / 0 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
 | 1500009863 | 4 / 8 | Serp_EnumB2Mod27, Serp_EnumB2Mod4 |
+| 1500009864 | 4 / 8 | Serp_EnumB2UI |
 | 1500009880 | 1 / 0 | Serp_EnumB4Profiles |
 | 1500009881 | 1 / 0 | Serp_EnumB4Profiles |
 | 1500009890 | 2 / 0 | Serp_EnumC1Quest, unassigned |
